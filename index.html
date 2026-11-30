@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>flapvsjack · OnionS Spoon Alliance</title>
 <meta name="description" content="The Spooners hub, Discord raids and the stream schedule of flapvsjack. Live on Twitch and YouTube.">
-<meta property="og:title" content="flapvsjack · OnionS Spoon Alliance">
+<meta property="og:title" content="flapvsjack · Onions Spoon Alliance">
 <meta property="og:description" content="Spooners hub, Discord raids and the stream schedule.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://flapvsjack.github.io/">
-<meta property="og:image" content="https://flapvsjack.github.io/assets/raid-card-chad.jpg"><!-- link previews (Discord, X) need the full address -->
+<meta property="og:image" content="https://flapvsjack.github.io/assets/share.png"><!-- link previews (Discord, X) need the full address -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1787b4">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=5f539efe">
+<link rel="stylesheet" href="style.css?v=f13ce219">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,6 +29,7 @@
       <a href="#hub" data-open="hub">Spooners Hub</a>
       <a href="#discord" data-open="discord">Discord</a>
       <a href="#schedule" data-open="schedule">Schedule</a>
+      <a href="#about">About</a>
       <a href="#watch">Watch</a>
       <a href="#community">Community</a>
       <a href="#map">Map</a>
@@ -44,6 +45,11 @@
   <!-- THE THREE MAIN ATTRACTIONS: slanted panels; the one you pick opens, the lines slide -->
   <section class="stage3" id="top" aria-label="Spooners Hub, Discord and Schedule">
 
+    <nav class="p3tabs" id="p3tabs" aria-label="Main sections">
+      <button type="button" data-tab="hub" aria-selected="false">Hub</button>
+      <button type="button" data-tab="discord" aria-selected="false">Discord</button>
+      <button type="button" data-tab="schedule" aria-selected="false">Schedule</button>
+    </nav>
     <article class="p3 p3-hub" id="hub" data-key="hub">
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="hub-body">
         <span class="p3-kick">01 · Play</span><span class="p3-title">Spooners <br>Hub</span>
@@ -162,6 +168,17 @@
     </div>
   </section>
 
+  <section class="band" id="about" hidden>
+    <div class="in aboutgrid">
+      <img class="aboutimg" id="aboutImg" src="assets/logo-512.png" alt="" width="220" height="220" loading="lazy">
+      <div>
+        <p class="kicker light">Who's streaming</p>
+        <h2 id="aboutTitle">About</h2>
+        <p class="lead" id="aboutText"></p>
+      </div>
+    </div>
+  </section>
+
   <section class="band" id="watch">
     <div class="in">
       <div class="sec-h"><h2>Watch live</h2>
@@ -182,6 +199,7 @@
         <div class="card" id="goalCard"></div>
         <div class="card yt-goal" id="ytGoalCard" hidden></div>
         <div class="card" id="shoutCard"></div>
+        <div class="card" id="topCard" hidden></div>
       </div>
       <div id="clipsWrap">
         <h3 class="h3">Clips &amp; VODs</h3>
@@ -236,6 +254,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=8ed3e4ee"></script>
+<script src="app.js?v=297fe57a"></script>
 </body>
 </html>

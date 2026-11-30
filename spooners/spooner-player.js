@@ -645,6 +645,8 @@
         sx: 1, sy: 1, alpha: 1, px: pv.x, py: pv.y, ps: +(o.scale * baseSize * (ATTACH_SIZE[at] ?? .6) / Math.max(it.w, it.h)).toFixed(4), z: (ATTACH_Z[at] ?? 5) + (o.z || 0) + n * .01, item: it.id };
       if (m.spring) L.spring = { on: true, stiff: .5, damp: .35, amt: m.spring, dir: /^bottom/.test(at) ? 1 : -1 };
       if (m.pulse || m.spin || m.bob || m.orbit) L.fx = { pulse: m.pulse || 0, spin: m.spin || 0, bob: m.bob || 0, orbit: m.orbit || 0, orbitSpeed: m.orbitSpeed || 1.2, phase: n * 1.7 };
+      const rf = it.rarityFx;                                          // rarity glow (Cutroom › Game kit): Legendary / Mythic items shine
+      if (rf && rf.glow > 0 && !((typeof window !== "undefined" ? window : globalThis).SpoonerPlayer || {}).rarityGlowOff) { L.glow = rf.glow; L.look = Object.assign({}, L.look, { glowColor: rf.color || "#ffd84a", glowSize: rf.size || 16 }); }
       def.layers.push(L);
     }
     return def;

@@ -44,20 +44,13 @@
       "notes": ""
     }
   ],
-  "games": [
-    {
-      "id": "g1",
-      "name": "Soulframe",
-      "status": "Up next",
-      "notes": ""
-    }
-  ],
+  "games": [],
   "patreon": {
     "blurb": "Patrons keep the streams, raids and the Spooners game going. Every tier gets the Supporter role in the Discord.",
     "tiers": [
       {
         "name": "Spoon",
-        "price": "Free",
+        "price": "1",
         "perks": "Supporter role in Discord, your name in the stream credits"
       },
       {
@@ -238,7 +231,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-11-25T15:11:14",
+  "updated": "2026-11-30T16:04:47",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",

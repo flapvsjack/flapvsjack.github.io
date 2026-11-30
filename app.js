@@ -90,6 +90,26 @@
     r.setProperty("--a", a); r.setProperty("--a-deep", shade(a, 0.78)); r.setProperty("--b", b);
     const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = a;
   }
+  // Look & style (Cutroom › Webpage › Look & style): slant, shadow depth, corners, heading font, dark and accent colours
+  const FONTS = { "Chakra Petch": "", "Barlow Condensed": "Barlow+Condensed:ital,wght@0,700;1,700", "Oswald": "Oswald:wght@700", "Russo One": "Russo+One",
+    "Orbitron": "Orbitron:wght@800", "Bangers": "Bangers", "Exo 2": "Exo+2:ital,wght@0,800;1,800", "Bebas Neue": "Bebas+Neue" };
+  let slantK = 1;
+  function applyStyle() {
+    const st = S.style || {}, r = document.documentElement;
+    const pct = (v) => { const n = Number(v); return v === "" || v == null || !isFinite(n) ? 1 : Math.max(0, Math.min(200, n)) / 100; };
+    slantK = pct(st.slant);
+    r.style.setProperty("--slant", slantK); r.style.setProperty("--depth", pct(st.depth));
+    r.dataset.corners = st.corners === "soft" ? "soft" : "square";
+    if (st.italic === false) r.dataset.upright = "1"; else delete r.dataset.upright;
+    const hex = (v) => (/^#[0-9a-f]{6}$/i.test(v || "") ? v : "");
+    if (hex(st.ink)) r.style.setProperty("--ink", st.ink); else r.style.removeProperty("--ink");
+    if (hex(st.accent)) r.style.setProperty("--neon-p", st.accent); else r.style.removeProperty("--neon-p");
+    const f = st.font in FONTS ? st.font : "Chakra Petch", id = "font-" + f.replace(/\W/g, "");
+    if (FONTS[f] && !document.getElementById(id)) {
+      const l = document.createElement("link"); l.id = id; l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=" + FONTS[f] + "&display=swap"; document.head.appendChild(l);
+    }
+    r.style.setProperty("--display", `"${f}",ui-sans-serif,system-ui,sans-serif`);
+  }
 
   // ---------------------------------------------------------------- links
   const LINKS = [["discord", "Discord", "#5865f2"], ["twitch", "Twitch", "#9146ff"], ["youtube", "YouTube", "#ff0000"], ["patreon", "Patreon", "#ff424d"],
@@ -114,7 +134,7 @@
   const wide = () => matchMedia("(min-width:860px)").matches;
   function geometry() {
     const W = stage.clientWidth, H = stage.clientHeight;
-    const s = Math.round(Math.min(110, H * 0.12));      // half the slant of each line
+    const s = Math.round(Math.min(110, H * 0.12) * slantK);      // half the slant of each line (Look & style › Slant)
     const c = Math.round(Math.max(76, Math.min(120, W * 0.085)));   // width of a closed strip
     return { W, H, s, c };
   }
@@ -163,23 +183,43 @@
     kids.forEach((el, i) => el.style.setProperty("--i", i));
     p.classList.remove("enter"); void p.offsetWidth; p.classList.add("enter");
   }
+  const ORDER = ["hub", "discord", "schedule"];
   function openPanel(key, scroll) {
-    openKey = key && openKey !== key ? key : (key && scroll ? key : "");
+    const phone = !wide();
+    let dir = "";
+    if (phone) {                       // phones: one panel is always open; tabs and swipes move between them
+      if (!panels[key]) return;
+      dir = ORDER.indexOf(key) >= ORDER.indexOf(openKey) ? "r" : "l";
+      if (key === openKey) dir = "";
+      openKey = key;
+    } else openKey = key && openKey !== key ? key : (key && scroll ? key : "");
     hoverKey = "";
     stage.classList.toggle("has-open", !!openKey);
     for (const [k, p] of Object.entries(panels)) {
       const on = k === openKey;
       p.classList.toggle("open", on);
-      if (on) stagger(p); else p.classList.remove("enter");
+      if (on && dir) p.dataset.slide = dir; else delete p.dataset.slide;
+      if (on && !phone) stagger(p); else p.classList.remove("enter");
       p.querySelector(".p3-head").setAttribute("aria-expanded", on ? "true" : "false");
       p.querySelector(".p3-body").setAttribute("aria-hidden", on ? "false" : "true");
     }
     document.querySelectorAll(".mainnav a[data-open]").forEach((a) => a.classList.toggle("on", a.dataset.open === openKey));
+    document.querySelectorAll("#p3tabs [data-tab]").forEach((t) => t.setAttribute("aria-selected", t.dataset.tab === openKey ? "true" : "false"));
     layout(true);
     if (openKey === "schedule") replayCascade();
-    if (openKey && !wide()) panels[openKey].scrollIntoView({ behavior: "smooth", block: "start" });
-    else if (scroll) stage.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (scroll) stage.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+  function ensurePhonePanel() { if (!wide() && !openKey) openPanel("schedule"); }
+  document.querySelectorAll("#p3tabs [data-tab]").forEach((t) => t.addEventListener("click", () => openPanel(t.dataset.tab)));
+  let swX = 0, swY = 0;
+  stage.addEventListener("touchstart", (e) => { const t = e.changedTouches[0]; swX = t.clientX; swY = t.clientY; }, { passive: true });
+  stage.addEventListener("touchend", (e) => {
+    if (wide()) return;
+    const t = e.changedTouches[0], dx = t.clientX - swX, dy = t.clientY - swY;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.8 || e.target.closest("input,select,.swatches,.chips,.week,.shelves")) return;
+    const next = ORDER[ORDER.indexOf(openKey) + (dx < 0 ? 1 : -1)];
+    if (next) openPanel(next);
+  }, { passive: true });
   const canHover = () => matchMedia("(hover: hover) and (pointer: fine)").matches;
   Object.entries(panels).forEach(([k, p]) => {
     p.addEventListener("pointerenter", () => { if (!openKey && wide() && canHover() && hoverKey !== k) { hoverKey = k; layout(true, "hover"); } });
@@ -194,7 +234,7 @@
   });
   document.querySelectorAll("[data-open]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); openPanel(a.dataset.open, true); }));
   addEventListener("keydown", (e) => { if (e.key === "Escape" && openKey) openPanel(""); });
-  addEventListener("resize", () => layout(false));
+  addEventListener("resize", () => { ensurePhonePanel(); layout(false); });
 
   // ---------------------------------------------------------------- hub
   const HATS = ["none", "crown", "cap", "beanie", "halo", "horns", "headphones"];
@@ -350,7 +390,10 @@
     }).join("");
     renderCascade(lbl, w, dates);
     $("shelves").innerHTML = SHELVES.map((st) => {
-      const gs = (S.games || []).filter((g) => g.status === st);
+      const mine = (S.games || []).filter((g) => g.status === st);
+      const seen = st === "Now playing" && (S.auto || {}).games !== false ? ((A && A.games) || []) : [];     // games you went live with lately (Cutroom fills these in)
+      const gs = mine.concat(seen.filter((g) => g && g.name && !(S.games || []).some((x) => String(x.name || "").toLowerCase() === String(g.name).toLowerCase()))
+        .map((g) => ({ name: g.name, notes: g.last ? "Last streamed " + monthDay(g.last) : "" })));
       return `<div class="shelf"><div class="shelf-h"><span>${st}</span><span>${gs.length}</span></div>` +
         (gs.length ? gs.map((g) => `<div class="game"><b>${esc(g.name)}</b>${g.notes ? `<span>${esc(g.notes)}</span>` : ""}</div>`).join("") : '<span class="small">Nothing here yet</span>') + "</div>";
     }).join("");
@@ -514,9 +557,18 @@
     $("shoutCard").innerHTML = `<span class="label">${esc(so.title || "Spooner of the week")}</span><div class="bigname">${esc(so.name)}</div>` +
       (so.reason ? `<p style="margin:0">${esc(so.reason)}</p>` : "") +
       ((so.extra || []).length ? `<div class="extra">${so.extra.map((x) => `<span>${esc(x.label)}: <b>${esc(x.name)}</b></span>`).join("")}</div>` : "");
-    const clips = (S.clips || []).filter((c) => safeUrl(c.url));
+    const top = (S.auto || {}).top === false ? [] : ((A && A.top) || []).filter((t) => t && t.name).slice(0, 5);   // from your Spooners coins data
+    $("topCard").hidden = !top.length;
+    $("topCard").innerHTML = `<span class="label">Top Spooners</span><h3>${esc((A && A.topBy) || "Leaders")}</h3><ol class="toplist">` +
+      top.map((t) => `<li><b>${esc(t.name)}</b><span>${esc(t.stat || "")}</span></li>`).join("") + "</ol>";
+    const manual = (S.clips || []).filter((c) => safeUrl(c.url)).map((c) => ({ url: safeUrl(c.url), title: c.title, note: c.note, kind: c.kind, vid: ytId(c.url) }));
+    const have = new Set(manual.map((c) => c.vid).filter(Boolean));
+    const vids = (S.auto || {}).videos === false ? [] : ((A && A.videos) || []).filter((v) => v && /^[\w-]{11}$/.test(v.id || "") && !have.has(v.id));   // newest uploads
+    const clips = manual.concat(vids.map((v) => ({ url: `https://www.youtube.com/${v.short ? "shorts/" : "watch?v="}${v.id}`, title: v.title, note: v.date ? monthDay(v.date) : "", kind: v.short ? "short" : "video", vid: v.id }))).slice(0, 6);
+    const KIND = { vod: "VOD", short: "Short", video: "Video", clip: "Clip" };
     $("clipsWrap").hidden = !clips.length;
-    $("clips").innerHTML = clips.map((c) => `<a class="clip" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener"><div class="thumb${c.kind === "short" ? " vertical" : ""}">${esc(c.kind === "vod" ? "VOD" : c.kind === "short" ? "Short" : "Clip")}</div>` +
+    $("clips").innerHTML = clips.map((c) => `<a class="clip" href="${esc(c.url)}" target="_blank" rel="noopener"><div class="thumb${c.kind === "short" && !c.vid ? " vertical" : ""}">` +
+      (c.vid ? `<img src="https://i.ytimg.com/vi/${c.vid}/mqdefault.jpg" alt="" loading="lazy"><span class="kindtag">${KIND[c.kind] || "Clip"}</span>` : esc(KIND[c.kind] || "Clip")) + "</div>" +
       `<div class="cb"><b>${esc(c.title || "Watch")}</b>${c.note ? `<span class="small">${esc(c.note)}</span>` : ""}</div></a>`).join("");
   }
 
@@ -622,6 +674,7 @@
   function renderLive() {
     const lv = liveNow(), bar = $("liveBanner"); if (!bar) return;
     bar.hidden = !lv; document.body.classList.toggle("is-live", !!lv);
+    applyLayout();
     if (!lv) return;
     const url = safeUrl(lv.url) || safeUrl((S.links || {}).twitch);
     bar.innerHTML = `<span class="lb-dot"></span><b>LIVE NOW</b><span class="lb-t">${esc(lv.title || "")}${lv.game ? `<span class="lb-g"> · ${esc(lv.game)}</span>` : ""}</span>` +
@@ -637,14 +690,16 @@
       return { kind: "stream", title: e.name || "Stream", text: e.notes || "", link: safeUrl(e.link), date: todayStr(w),
         when: `${DAYS_LONG[+e.day] || ""}, ${monthDay(e.date)} · ${fmt(e.start)}${e.end ? " – " + fmt(e.end) : ""} ${lbl}` };
     });
-    return own.concat(ev).sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 6);
+    const pipe = ((A && A.news) || []).filter((p) => p && (p.title || p.text)).map((p) => ({ kind: "news", title: p.title || "", text: p.text || "",
+      date: /^\d{4}-\d{2}-\d{2}$/.test(p.date || "") ? p.date : "", when: p.when || "", img: /^assets\/news\/[\w.-]+$/.test(p.img || "") ? p.img : "" }));   // Discord #pipeline
+    return own.concat(pipe, ev).sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 6);
   }
   const monthDay = (ymd) => { const [y, m, d] = String(ymd || "").split("-").map(Number); return y ? new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : ""; };
   function renderNews() {
     const box = $("newsGrid"), band = $("news"); if (!box || !band) return;
     const posts = newsPosts(); band.hidden = !posts.length;
     const LABEL = { stream: "New stream", update: "Spooners update", news: "News" };
-    box.innerHTML = posts.map((p) => `<article class="news news-${p.kind}"><div class="news-top"><span class="pill${p.kind === "stream" ? "" : " pill-soft"}">${LABEL[p.kind]}</span>` +
+    box.innerHTML = posts.map((p) => `<article class="news news-${p.kind}">${p.img ? `<img class="news-img" src="${esc(p.img)}" alt="" loading="lazy">` : ""}<div class="news-top"><span class="pill${p.kind === "stream" ? "" : " pill-soft"}">${LABEL[p.kind]}</span>` +
       `${p.date ? `<span class="news-date">${esc(monthDay(p.date))}</span>` : ""}</div><h3>${esc(p.title)}</h3>` +
       (p.when ? `<p class="news-when">${esc(p.when)}</p>` : "") + (p.text ? `<p class="news-text">${esc(p.text)}</p>` : "") +
       (p.link ? `<a class="btn btn-a" href="${esc(p.link)}" target="_blank" rel="noopener">${p.kind === "stream" ? "Open the Discord event" : "Read more"}</a>` : "") + "</article>").join("");
@@ -657,11 +712,112 @@
       ? `<figure class="gal"><video src="${esc(x.src)}" controls preload="metadata" playsinline></video>${x.title ? `<figcaption>${esc(x.title)}</figcaption>` : ""}</figure>`
       : `<figure class="gal"><a href="${esc(x.src)}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="${esc(x.title || "")}" loading="lazy"></a>${x.title ? `<figcaption>${esc(x.title)}</figcaption>` : ""}</figure>`).join("");
   }
+  // ---------------------------------------------------------------- your own sections, About, panel art, section order
+  const ytId = (u) => { const m = String(u || "").match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/); return m ? m[1] : ""; };
+  const safeImg = (v) => { const p = String(v || "").trim(); return /^assets\/[\w.\/ -]+\.(png|jpe?g|webp|gif)$/i.test(p) && !p.includes("..") ? p : safeUrl(p); };
+  function renderBlocks() {          // Cutroom › Webpage › Your own sections
+    const main = $("main"); main.querySelectorAll("section.block").forEach((x) => x.remove());
+    (S.blocks || []).forEach((b) => {
+      if (!b || !b.id) return;
+      const sec = document.createElement("section");
+      sec.className = "band block"; sec.id = "block-" + String(b.id).replace(/[^\w-]/g, ""); sec.dataset.key = "block:" + b.id;
+      const img = safeImg(b.img);
+      const btns = [1, 2, 3, 4].map((i) => (safeUrl(b["b" + i + "Url"]) && b["b" + i + "Label"] ? `<a class="btn btn-white" href="${esc(safeUrl(b["b" + i + "Url"]))}" target="_blank" rel="noopener">${esc(b["b" + i + "Label"])}</a>` : "")).join("");
+      let inner = "";
+      if (b.type === "video") {
+        const id = ytId(b.video);
+        inner = (b.text ? `<p class="lead">${esc(b.text)}</p>` : "") + (id ? `<div class="player"><iframe title="${esc(b.title || "Video")}" src="https://www.youtube-nocookie.com/embed/${id}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>` : "") + (btns ? `<div class="row blockbtns">${btns}</div>` : "");
+      } else if (b.type === "faq") {
+        const qa = String(b.faq || "").split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).map((x) => { const l = x.split("\n"); return [l[0], l.slice(1).join("\n")]; });
+        inner = (b.text ? `<p class="lead">${esc(b.text)}</p>` : "") + `<div class="faqs">${qa.map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div>`;
+      } else {
+        inner = `<div class="blockgrid${img ? (b.imgSide === "left" ? " img-left" : " img-right") : ""}"><div class="blocktext">${b.text ? `<p class="lead">${esc(b.text)}</p>` : ""}${btns ? `<div class="row blockbtns">${btns}</div>` : ""}</div>` +
+          (img ? `<img class="blockimg" src="${esc(img)}" alt="" loading="lazy">` : "") + "</div>";
+      }
+      sec.innerHTML = `<div class="in">${b.title ? `<div class="sec-h"><h2>${esc(b.title)}</h2></div>` : ""}${inner}</div>`;
+      main.appendChild(sec);
+    });
+  }
+  function renderAbout() {
+    const a = S.about || {}, sec = $("about"); if (!sec) return;
+    const text = a.text || S.tagline || "";
+    sec.hidden = a.show === false || !text;
+    $("aboutTitle").textContent = a.title || `About ${S.channel || "the stream"}`;
+    $("aboutText").textContent = text;
+    $("aboutImg").src = safeImg(a.img) || "assets/logo-512.png";
+  }
+  function renderPanelArt() {        // a picture behind each of the three panels (yours, or one picked for you)
+    const p = S.panels || {}, vid = ((A && A.videos) || []).find((v) => v && !v.short && /^[\w-]{11}$/.test(v.id || ""));
+    const def = { hub: "assets/lobby-bg-horde.webp", discord: "assets/raid-card-chad.jpg", schedule: vid ? `https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg` : "assets/raid-card-knight.jpg" };
+    for (const [k, el] of Object.entries(panels)) {
+      let bg = el.querySelector(":scope > .p3-bg");
+      if (!bg) { bg = document.createElement("div"); bg.className = "p3-bg"; bg.setAttribute("aria-hidden", "true"); el.prepend(bg); }
+      const src = p.art === false ? "" : (safeImg((p[k] || {}).img) || def[k]);
+      bg.style.backgroundImage = src ? `url("${src.replace(/"/g, "%22")}")` : "none";
+    }
+  }
+  const BUILTIN = ["news", "about", "watch", "community", "map", "support"];
+  function layoutList() {            // Cutroom › Webpage › Page layout: the order of the sections and which ones show
+    const all = BUILTIN.concat((S.blocks || []).filter((b) => b && b.id).map((b) => "block:" + b.id)), seen = new Set(), out = [];
+    (Array.isArray(S.layout) ? S.layout : []).forEach((x) => { if (x && all.includes(x.key) && !seen.has(x.key)) { seen.add(x.key); out.push({ key: x.key, show: x.show !== false }); } });
+    all.forEach((k) => { if (!seen.has(k)) out.push({ key: k, show: true }); });
+    return out;
+  }
+  function applyLayout() {
+    const main = $("main"); if (!main || !S) return;
+    const find = (k) => (k.startsWith("block:") ? [...main.querySelectorAll("section.block")].find((x) => x.dataset.key === k) : $(k));
+    layoutList().forEach((x) => { const e = find(x.key); if (!e) return; main.appendChild(e); e.classList.toggle("sec-off", !x.show); });
+    const lv = liveNow(), watch = $("watch");
+    if (watch) {                     // live: the player jumps above everything
+      if (lv && !watch.classList.contains("sec-off")) main.insertBefore(watch, main.firstElementChild);
+      const h = watch.querySelector("h2"); if (h) h.textContent = lv ? "Live now" : "Watch live";
+    }
+    let n = 0;
+    [...main.children].forEach((e) => { if (!e.classList.contains("band") || e.classList.contains("band-a") || e.classList.contains("sec-off") || e.hidden) return; e.classList.toggle("band-b", n++ % 2 === 1); });
+    document.querySelectorAll('.mainnav a[href^="#"]:not([data-open])').forEach((a) => { const t = $(a.getAttribute("href").slice(1)); a.hidden = !t || t.hidden || t.classList.contains("sec-off"); });
+  }
+  // numbers on the goal cards count up the first time they scroll into view
+  const counted = new Set();
+  function countUp() {
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.querySelectorAll("#community .card .goalnums span:first-child").forEach((el) => {
+      const card = el.closest(".card"), key = card.id; if (counted.has(key)) return;
+      const m = el.textContent.match(/^(about )?([\d,.\s]+)( \/ .*)$/); if (!m) return;
+      const end = +m[2].replace(/\D/g, ""), bar = card.querySelector(".bar i"), w = bar ? bar.style.width : "";
+      const io = new IntersectionObserver((es) => {
+        if (!es[0].isIntersecting) return; io.disconnect();
+        if (counted.has(key) || !el.isConnected) return; counted.add(key);
+        if (bar) { bar.style.transition = "none"; bar.style.width = "0%"; void bar.offsetWidth; bar.style.transition = ""; bar.style.width = w; }
+        const t0 = performance.now();
+        const step = (now) => { const k = Math.min(1, (now - t0) / 900), e = 1 - Math.pow(1 - k, 3); if (!el.isConnected) return;
+          el.textContent = (m[1] || "") + Math.round(end * e).toLocaleString() + m[3]; if (k < 1) requestAnimationFrame(step); };
+        requestAnimationFrame(step);
+      }, { threshold: 0.4 });
+      io.observe(card);
+    });
+  }
+  // inside Cutroom's preview: an Edit chip on every section jumps to its fields in the editor
+  const inEditor = (() => { try { return window.parent !== window && /^\/webpage/.test(window.parent.location.pathname); } catch (e) { return false; } })();
+  function editChips() {
+    if (!inEditor) return;
+    document.documentElement.classList.add("in-editor");
+    const add = (el, key) => {
+      if (!el || el.querySelector(":scope > .editchip")) return;
+      const b = document.createElement("button"); b.type = "button"; b.className = "editchip"; b.textContent = "✎ Edit";
+      b.addEventListener("click", (e) => { e.stopPropagation(); e.preventDefault(); window.parent.postMessage({ type: "edit-section", key }, location.origin); });
+      el.appendChild(b);
+    };
+    Object.entries(panels).forEach(([k, p]) => add(p.querySelector(".p3-scroll"), k));
+    BUILTIN.forEach((k) => add($(k), k));
+    document.querySelectorAll("section.block").forEach((x) => add(x, x.dataset.key));
+  }
   function renderAll() {
-    applyTheme();
+    applyTheme(); applyStyle();
     document.title = `${S.channel || "flapvsjack"} · ${S.community || "OnionS Spoon Alliance"}`;
     $("brandName").textContent = S.channel || "flapvsjack"; $("footName").textContent = `${S.channel || ""} · ${S.community || ""}`;
     renderLinks(); renderHub(); renderDiscord(); renderSchedule(); renderPlayer(); renderCommunity(); renderMap(); renderSupport(); renderLive(); renderGallery(); renderNews();
+    renderBlocks(); renderAbout(); renderPanelArt(); applyLayout(); editChips(); countUp();
+    ensurePhonePanel();
     layout(false);
   }
   function start(data) {
@@ -681,6 +837,6 @@
     if (panels[want]) openPanel(want);
     setInterval(() => { if (document.hidden) return; fetch("data/site.json?t=" + Date.now(), { cache: "no-store" }).then((r) => r.json())
       .then((n) => { if (JSON.stringify(n.live || null) !== JSON.stringify(S.live || null)) { S.live = n.live; renderLive(); renderNext(); } }).catch(() => {});
-      loadAuto().then((a2) => { if (a2 && JSON.stringify(a2) !== JSON.stringify(A)) { A = a2; renderSchedule(); renderCommunity(); renderNews(); } }); }, 120000);
+      loadAuto().then((a2) => { if (a2 && JSON.stringify(a2) !== JSON.stringify(A)) { A = a2; renderSchedule(); renderCommunity(); renderNews(); renderPanelArt(); applyLayout(); } }); }, 120000);
   }).catch(() => { document.body.insertAdjacentHTML("afterbegin", '<p style="padding:12px;background:#fde8e8;margin:0">The schedule couldn\'t load. Refresh the page to try again.</p>'); });
 })();

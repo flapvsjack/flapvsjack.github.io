@@ -348,7 +348,7 @@ footer a { color:#fff; }
     const p = SPD && SPD.parts && SPD.parts[id];
     return p ? `<img class="th" src="spooners/${esc(p.src)}" alt="" loading="lazy">` : `<span class="th blank" aria-hidden="true">✨</span>`;
   }
-  const TIER_ORDER = ["common", "uncommon", "rare", "legendary"];
+  const TIER_ORDER = ["common", "uncommon", "rare", "legendary", "mythic"];
   function tierOf(it) { return ECON && ECON.tiers && ECON.tiers[it.tier] ? ECON.tiers[it.tier] : null; }
   function lockOf(it) {
     const t = tierOf(it); if (!t || !user) return "";
@@ -390,7 +390,7 @@ footer a { color:#fff; }
   }
   function creatorHtml() {
     if (!user) return needSignIn("dress your Spooner");
-    const zones = bodyZones(), mine = shop.filter(it => owned[it.id]).concat(Object.keys(owned).filter(id => !shop.some(s => s.id === id)).map(id => ({ id, name: id })));
+    const zones = bodyZones(), mine = shop.filter(it => owned[it.id]).concat(Object.keys(owned).filter(id => !shop.some(s => s.id === id)).map(id => ({ id, name: ((SPD && SPD.items || []).find(i => i.id === id) || {}).name || id, chest: true })));   // from a treasure chest (not sold in the shop)
     let h = "";
     if (zones.length) h += `<div class="kick" style="margin-top:16px">BODY COLOUR</div>` + zones.map(z => `<div class="cz"><span>${esc(z.name)}</span>${swatches("data-paint", z.id, look.paint[z.id])}</div>`).join("");
     h += `<div class="kick" style="margin-top:16px">WEARING</div>`;
@@ -576,7 +576,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=15bdfb45"); await loadScript("spooners/spooners-data.js?v=2bec3745"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=520f455c"); await loadScript("spooners/spooners-data.js?v=442d1195"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }

@@ -1,0 +1,6 @@
+# Backups and temp files Cutroom or other tools leave here: never publish them
+*.bak*
+*.tmp
+*.orig
+Thumbs.db
+desktop.ini
