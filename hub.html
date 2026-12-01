@@ -343,13 +343,20 @@ footer a { color:#fff; }
   function leadersHtml() {
     const d = LB.data[LB.scope], tabs = (obj, cur, attr) => `<div class="lbt">${Object.entries(obj).map(([k, v]) => `<button type="button" data-${attr}="${k}" aria-pressed="${k === cur}">${Array.isArray(v) ? v[0] : v}</button>`).join("")}</div>`;
     let h = tabs(LB_SCOPES, LB.scope, "lbs") + tabs(LB_BOARDS, LB.board, "lbb");
+    const pz = d && d.prizes, pays = pz && pz.active && (pz.boards || []).includes(LB.board) && (pz.coins || []).some(c => c > 0);
+    if (pz && pz.active && LB.scope !== "all") h += `<p class="note">${pays ? `🏆 Weekly prizes on this board: 1st 🪙 ${nf(pz.coins[0])} · 2nd 🪙 ${nf(pz.coins[1])} · 3rd 🪙 ${nf(pz.coins[2])}. Paid every Monday.` : "No weekly prize on this board."}</p>`;
     if (!d) { loadLeaders(); return h + `<p class="note">Loading…</p>`; }
     if (d.error) return h + `<p class="note">${d.error === "offline" ? "The leaderboard couldn't load right now." : "The leaderboard opens soon."}</p>`;
     const rows = (d.boards || {})[LB.board] || [], unit = LB_BOARDS[LB.board][1], mine = d.me;
     if (!rows.length) h += `<p class="note">Nobody on this board yet${LB.scope === "week" ? " this week" : ""}. Play while signed in to be first.</p>`;
-    else h += `<div class="list lb">${rows.map(r => `<div class="item${r.rank === 1 ? " top" : ""}${mine && mine.name === r.name && mine[LB.board] === r.value ? " you" : ""}"><span class="rk">${r.rank}</span><div><b>${esc(r.name)}</b>${r.aura ? `<br><small>Aura rank ${r.aura}</small>` : ""}</div><b>${nf(r.value)} <small>${unit}</small></b></div>`).join("")}</div>`;
+    else h += `<div class="list lb">${rows.map(r => `<div class="item${r.rank === 1 ? " top" : ""}${mine && mine.name === r.name && mine[LB.board] === r.value ? " you" : ""}"><span class="rk">${r.rank}</span><div><b>${r.champ ? `<span title="Took a 1st place last week">👑</span> ` : ""}${esc(r.name)}</b>${r.aura ? `<br><small>Aura rank ${r.aura}</small>` : ""}</div><b>${nf(r.value)} <small>${unit}</small></b></div>`).join("")}</div>`;
     if (mine && mine[LB.board] > 0) h += `<p class="note">You: #${mine["r_" + LB.board]} with ${nf(mine[LB.board])} ${unit}.</p>`;
     else if (!user) h += `<p class="note">Sign in inside the game (Online menu) with this account to get on the board.</p>`;
+    if (pz && pz.week && (pz.winners || []).length) {
+      const wk = new Date(pz.week + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" });
+      const firsts = pz.winners.filter(w => w.place === 1 && LB_BOARDS[w.board]);
+      h += `<p class="note">👑 Winners for the week of ${wk}: ${firsts.map(w => `<b>${esc(w.name)}</b> (${LB_BOARDS[w.board][0].toLowerCase()})`).join(" · ")}${pz.mine > 0 ? `<br>You won 🪙 ${nf(pz.mine)} that week!` : ""}</p>`;
+    }
     return h + `<p class="note">${nf(d.players || 0)} Spooner${d.players === 1 ? "" : "s"} played${LB.scope === "all" ? " so far" : LB.scope === "last" ? " last week" : " this week"}. Weeks start Monday.</p>` + ctaLink("PLAY", "play.html");
   }
   setInterval(() => { const vis = ENTRIES.filter(e => e.show !== false); if (vis[sel] && vis[sel].key === "leaders" && !document.hidden) loadLeaders(true); }, 60000);
@@ -682,7 +689,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=3fad788a"); await loadScript("spooners/spooners-data.js?v=4e06d2ad"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=3fad788a"); await loadScript("spooners/spooners-data.js?v=8a97fd29"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }
