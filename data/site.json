@@ -231,7 +231,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-11-30T16:05:41",
+  "updated": "2026-11-30T20:19:50",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
@@ -239,5 +239,36 @@
     "target": 6000,
     "reward": "3 Big Treasure Chest for everyone",
     "auto": "youtube"
+  },
+  "layout": [
+    {
+      "key": "news",
+      "show": true
+    },
+    {
+      "key": "about",
+      "show": false
+    },
+    {
+      "key": "watch",
+      "show": true
+    },
+    {
+      "key": "community",
+      "show": true
+    },
+    {
+      "key": "map",
+      "show": true
+    },
+    {
+      "key": "support",
+      "show": true
+    }
+  ],
+  "bg": {
+    "topbar": {
+      "img": "assets/uploads/hangoutback-1433eb.webp"
+    }
   }
 }

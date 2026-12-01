@@ -740,3 +740,24 @@ body.is-live #watch h2::before{content:"";display:inline-block;width:14px;height
 .in-editor :is(.band,.p3-scroll):hover > .editchip,.in-editor .editchip:focus-visible{opacity:1}
 html,body{overflow-x:clip}
 @media (max-width:859px){.win-badge{justify-self:start}}
+
+/* ---- goal cards: the number leads; offline Watch card; Hub panel name box and colour dots ---- */
+.goalbig{font-variant-numeric:tabular-nums}
+.band .card h3.goalbig{font-size:34px}
+.goalbig small{font-size:.5em;opacity:.85;text-shadow:none;letter-spacing:.02em}
+.goalwin{margin:0;font-size:14px;line-height:1.4;color:#d6eef8}
+.goalwin b{color:#fff}
+.card > .btn{align-self:flex-start;margin-top:2px}
+.player .off{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:#fff;background:var(--navy) center/cover no-repeat}
+.player .off::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,30,42,.74),rgba(8,30,42,.9))}
+.player .off > div{position:relative;display:grid;gap:12px;justify-items:center;max-width:720px}
+.player .off .offtag{font:700 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#fff;border:1px solid rgba(255,255,255,.5);padding:7px 11px}
+.player .off .btn{border-radius:0;transform:skewX(calc(-8deg * var(--slant,1)));font:700 italic 15px/1 var(--display);text-transform:uppercase;padding:12px 18px}
+.player .off .btn-white{box-shadow:calc(5px * var(--depth,1)) calc(5px * var(--depth,1)) 0 var(--a)}
+.player .off h3{margin:0;color:#fff;font:700 italic clamp(22px,3.6vw,42px)/1.05 var(--display);text-transform:uppercase;text-shadow:3px 3px 0 var(--a)}
+.player .off p{margin:0;color:#d6eef8;max-width:52ch}
+.player .off .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:4px}
+@media (max-width:600px){.player:has(.off){aspect-ratio:4/3}.player .off{padding:14px}.player .off > div{gap:8px}}
+.p3-hub .hctl .swatches{gap:5px}
+.p3-hub .hctl .swatches button{width:23px;height:23px}
+.p3-hub .hctl input{flex:1;min-width:0;padding:8px 10px;border-radius:6px;font:inherit;font-size:14px}

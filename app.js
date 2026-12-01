@@ -514,9 +514,30 @@
   window.__siteIcs = () => ics();   // used by tests
 
   // ---------------------------------------------------------------- watch
-  let playerKind = "twitch";
+  let playerKind = "twitch", forcePlayer = false, wasLive = null;
+  // Your newest uploads, one per stream: "Title | HORIZONTAL" and "Title | VERTICAL" are the same stream (the landscape one is kept)
+  function streamVids() {
+    const tail = /\s*[|·\-–—]\s*(horizontal|vertical|landscape|portrait)\s*$/i, seen = new Map(), out = [];
+    ((A && A.videos) || []).forEach((v) => {
+      if (!v || !/^[\w-]{11}$/.test(v.id || "")) return;
+      const m = String(v.title || "").match(tail), title = String(v.title || "").replace(tail, "").trim(), key = title.toLowerCase() || v.id;
+      const row = Object.assign({}, v, { title: title || v.title, tall: !!(m && /vertical|portrait/i.test(m[1])) });
+      if (!seen.has(key)) { seen.set(key, out.length); out.push(row); }
+      else if (out[seen.get(key)].tall && !row.tall) out[seen.get(key)] = row;
+    });
+    return out;
+  }
   function renderPlayer() {
     const box = $("player"), host = location.hostname, wv = S.watch || {};
+    if (!liveNow() && !forcePlayer) {            // offline: the newest video and when the next stream is, not an empty player
+      const v = (S.auto || {}).videos === false ? null : streamVids()[0], next = ($("schedTeaser") || {}).textContent || "";
+      const link = safeUrl(S.links && S.links[playerKind]);
+      box.innerHTML = `<div class="off"${v ? ` style="background-image:url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)"` : ""}><div><span class="offtag">Offline right now</span>` +
+        `<h3>${esc(next || "Back soon")}</h3>${v ? `<p>Latest: ${esc(v.title)}</p>` : ""}<div class="row">` +
+        (v ? `<a class="btn btn-white" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Watch the latest video</a>` : link ? `<a class="btn btn-white" href="${esc(link)}" target="_blank" rel="noopener">Open ${playerKind === "twitch" ? "Twitch" : "YouTube"}</a>` : "") +
+        `<button class="btn btn-outline-w" type="button" data-showplayer>Show the player anyway</button></div></div></div>`;
+      return;
+    }
     if (playerKind === "twitch") {
       const ch = String(wv.twitchChannel || "").replace(/[^\w]/g, "");
       if (ch && host) box.innerHTML = `<iframe title="Twitch player" src="https://player.twitch.tv/?channel=${ch}&parent=${encodeURIComponent(host)}&muted=true&autoplay=false" allowfullscreen></iframe>`;
@@ -527,6 +548,7 @@
       else box.innerHTML = `<div class="ph"><div><h3>YouTube</h3><p>Catch the live stream and every video on the channel.</p>${safeUrl(S.links.youtube) ? `<a class="btn btn-a" href="${esc(S.links.youtube)}" target="_blank" rel="noopener">Open YouTube</a>` : ""}</div></div>`;
     }
   }
+  $("player").addEventListener("click", (e) => { if (e.target.closest("[data-showplayer]")) { forcePlayer = true; renderPlayer(); } });
   document.querySelector("#watch .tabs").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-player]"); if (!b || b.dataset.player === playerKind) return;
     playerKind = b.dataset.player;
@@ -536,34 +558,38 @@
 
   // ---------------------------------------------------------------- community
   function renderCommunity() {
-    const goalHtml = (g, autoCount, fallback, about) => {
+    const goalHtml = (g, autoCount, fallback, about, unit) => {     // the number is the headline; what it unlocks sits under the bar
       const cur = Math.max(0, autoCount != null ? +autoCount : +g.current || 0), tgt = Math.max(1, +g.target || 1), pct = Math.min(100, Math.round((cur / tgt) * 100));
-      return `<span class="label">${esc(g.label || fallback)}</span><h3>${esc(g.reward ? "Unlocks: " + g.reward : "")}</h3>` +
+      return `<span class="label">${esc(g.label || fallback)}</span>` +
+        `<h3 class="goalbig">${about && autoCount != null ? "~" : ""}${cur.toLocaleString()} <small>/ ${tgt.toLocaleString()}${unit ? " " + esc(unit) : ""}</small></h3>` +
         `<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${tgt}" aria-valuenow="${cur}"><i style="width:${pct}%"></i></div>` +
-        `<div class="goalnums"><span>${about && autoCount != null ? "about " : ""}${cur.toLocaleString()} / ${tgt.toLocaleString()}</span><span>${tgt - cur > 0 ? (tgt - cur).toLocaleString() + " to go" : "Goal reached!"}</span></div>`;
+        `<div class="goalnums"><span>${pct}%</span><span>${tgt - cur > 0 ? (tgt - cur).toLocaleString() + " to go" : "Goal reached!"}</span></div>` +
+        (g.reward ? `<p class="goalwin"><b>Unlocks:</b> ${esc(g.reward)}</p>` : "");
     };
     const g = S.goal || {};
     $("goalCard").hidden = g.show === false;
     const auto = g.auto && A && A.followers && A.followers.count != null;     // Cutroom keeps the follower count up to date
-    $("goalCard").innerHTML = goalHtml(g, auto ? A.followers.count : null, "Community goal");
+    const gUnit = g.auto ? (/youtube/.test(g.auto) ? "followers + subs" : "followers") : "";
+    $("goalCard").innerHTML = goalHtml(g, auto ? A.followers.count : null, "Community goal", false, gUnit) +
+      (g.auto && safeUrl(S.links && S.links.twitch) ? `<a class="btn btn-a" href="${esc(safeUrl(S.links.twitch))}" target="_blank" rel="noopener">Follow on Twitch</a>` : "");
     // YouTube subscriber goal (Cutroom fills the count in by itself when "Count" is YouTube subscribers)
     const yg = S.ytGoal || {};
     $("ytGoalCard").hidden = yg.show === false || !(+yg.target > 0);
     const ya = yg.auto && A && A.youtubeSubs != null ? A.youtubeSubs : null;
-    $("ytGoalCard").innerHTML = goalHtml(yg, ya, "YouTube sub goal", true) +
+    $("ytGoalCard").innerHTML = goalHtml(yg, ya, "YouTube sub goal", true, "subscribers") +
       (safeUrl(S.links && S.links.youtube) ? `<a class="btn btn-a" href="${esc(safeUrl(S.links.youtube))}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>` : "");
     const so = S.shoutout || {};
     $("shoutCard").hidden = so.show === false || !so.name;
     $("shoutCard").innerHTML = `<span class="label">${esc(so.title || "Spooner of the week")}</span><div class="bigname">${esc(so.name)}</div>` +
       (so.reason ? `<p style="margin:0">${esc(so.reason)}</p>` : "") +
       ((so.extra || []).length ? `<div class="extra">${so.extra.map((x) => `<span>${esc(x.label)}: <b>${esc(x.name)}</b></span>`).join("")}</div>` : "");
-    const top = (S.auto || {}).top === false ? [] : ((A && A.top) || []).filter((t) => t && t.name).slice(0, 5);   // from your Spooners coins data
-    $("topCard").hidden = !top.length;
+    const top = (S.auto || {}).top === false ? [] : ((A && A.top) || []).filter((t) => t && t.name && String(t.name).toLowerCase() !== String(S.channel || "").toLowerCase()).slice(0, 5);   // from your Spooners coins data, without you
+    $("topCard").hidden = top.length < 3;                    // a board with one or two names looks empty
     $("topCard").innerHTML = `<span class="label">Top Spooners</span><h3>${esc((A && A.topBy) || "Leaders")}</h3><ol class="toplist">` +
       top.map((t) => `<li><b>${esc(t.name)}</b><span>${esc(t.stat || "")}</span></li>`).join("") + "</ol>";
     const manual = (S.clips || []).filter((c) => safeUrl(c.url)).map((c) => ({ url: safeUrl(c.url), title: c.title, note: c.note, kind: c.kind, vid: ytId(c.url) }));
     const have = new Set(manual.map((c) => c.vid).filter(Boolean));
-    const vids = (S.auto || {}).videos === false ? [] : ((A && A.videos) || []).filter((v) => v && /^[\w-]{11}$/.test(v.id || "") && !have.has(v.id));   // newest uploads
+    const vids = (S.auto || {}).videos === false ? [] : streamVids().filter((v) => !have.has(v.id));   // newest uploads, one per stream
     const clips = manual.concat(vids.map((v) => ({ url: `https://www.youtube.com/${v.short ? "shorts/" : "watch?v="}${v.id}`, title: v.title, note: v.date ? monthDay(v.date) : "", kind: v.short ? "short" : "video", vid: v.id }))).slice(0, 6);
     const KIND = { vod: "VOD", short: "Short", video: "Video", clip: "Clip" };
     $("clipsWrap").hidden = !clips.length;
@@ -674,6 +700,7 @@
   function renderLive() {
     const lv = liveNow(), bar = $("liveBanner"); if (!bar) return;
     bar.hidden = !lv; document.body.classList.toggle("is-live", !!lv);
+    if (wasLive !== !!lv) { const first = wasLive === null; wasLive = !!lv; if (!first) renderPlayer(); }   // going live swaps the offline card for the player
     applyLayout();
     if (!lv) return;
     const url = safeUrl(lv.url) || safeUrl((S.links || {}).twitch);
@@ -813,6 +840,7 @@
   }
   function renderAll() {
     applyTheme(); applyStyle();
+    if (window.SiteCustom) window.SiteCustom.apply(S);          // your own words and backgrounds (Cutroom › Webpage › Words & backgrounds)
     document.title = `${S.channel || "flapvsjack"} · ${S.community || "OnionS Spoon Alliance"}`;
     $("brandName").textContent = S.channel || "flapvsjack"; $("footName").textContent = `${S.channel || ""} · ${S.community || ""}`;
     renderLinks(); renderHub(); renderDiscord(); renderSchedule(); renderPlayer(); renderCommunity(); renderMap(); renderSupport(); renderLive(); renderGallery(); renderNews();

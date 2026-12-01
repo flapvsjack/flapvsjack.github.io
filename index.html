@@ -17,25 +17,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=f13ce219">
+<link rel="stylesheet" href="style.css?v=821cea20">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="topbar">
+<header class="topbar" data-bg="topbar">
   <div class="topbar-in">
     <a class="brand" href="#top"><img class="brand-logo" src="assets/logo.png" alt="" width="36" height="36"><span id="brandName">flapvsjack</span></a>
     <nav class="mainnav" aria-label="Sections">
-      <a href="#hub" data-open="hub">Spooners Hub</a>
-      <a href="#discord" data-open="discord">Discord</a>
-      <a href="#schedule" data-open="schedule">Schedule</a>
-      <a href="#about">About</a>
-      <a href="#watch">Watch</a>
-      <a href="#community">Community</a>
-      <a href="#map">Map</a>
-      <a href="#support">Support</a>
+      <a href="#hub" data-open="hub" data-t="nav-hub">Spooners Hub</a>
+      <a href="#discord" data-open="discord" data-t="nav-discord">Discord</a>
+      <a href="#schedule" data-open="schedule" data-t="nav-schedule">Schedule</a>
+      <a href="#about" data-t="nav-about">About</a>
+      <a href="#watch" data-t="nav-watch">Watch</a>
+      <a href="#community" data-t="nav-community">Community</a>
+      <a href="#map" data-t="nav-map">Map</a>
+      <a href="#support" data-t="nav-support">Support</a>
     </nav>
-    <a class="btn btn-discord" id="topDiscord" href="#" target="_blank" rel="noopener">Join the Discord</a>
+    <a class="btn btn-discord" id="topDiscord" href="#" target="_blank" rel="noopener" data-t="top-discord">Join the Discord</a>
   </div>
 </header>
 
@@ -46,22 +46,22 @@
   <section class="stage3" id="top" aria-label="Spooners Hub, Discord and Schedule">
 
     <nav class="p3tabs" id="p3tabs" aria-label="Main sections">
-      <button type="button" data-tab="hub" aria-selected="false">Hub</button>
-      <button type="button" data-tab="discord" aria-selected="false">Discord</button>
-      <button type="button" data-tab="schedule" aria-selected="false">Schedule</button>
+      <button type="button" data-tab="hub" aria-selected="false" data-t="tab-hub">Hub</button>
+      <button type="button" data-tab="discord" aria-selected="false" data-t="tab-discord">Discord</button>
+      <button type="button" data-tab="schedule" aria-selected="false" data-t="tab-schedule">Schedule</button>
     </nav>
     <article class="p3 p3-hub" id="hub" data-key="hub">
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="hub-body">
-        <span class="p3-kick">01 · Play</span><span class="p3-title">Spooners <br>Hub</span>
+        <span class="p3-kick" data-t="hub-kick">01 · Play</span><span class="p3-title" data-t="hub-title">Spooners <br>Hub</span>
         <span class="p3-teaser" id="hubTeaser">Make your Spooner, shop and raid online.</span>
         <span class="p3-cta">Open</span>
       </button>
-      <div class="p3-body" id="hub-body">
+      <div class="p3-body" id="hub-body" data-bg="hub">
         <div class="p3-scroll">
           <div class="hubtop">
             <span class="pill" id="spStatus">In development</span>
             <p class="hubsub" id="spBlurb"></p>
-            <a class="hubbtn" href="hub.html"><span>Open the Spooners Hub</span><b aria-hidden="true">→</b></a>
+            <a class="hubbtn" href="hub.html"><span data-t="hub-open">Open the Spooners Hub</span><b aria-hidden="true">→</b></a>
           </div>
           <!-- a mini Spooners Hub: same menu, Spooner and info card as hub.html -->
           <div class="hgame">
@@ -69,22 +69,22 @@
             <div class="hstage">
               <div class="hglow" aria-hidden="true"></div><div class="hring" aria-hidden="true"></div>
               <div class="stage" id="spStage"></div>
-              <div class="hplate"><div class="n" id="hPlateName">GUEST</div><div class="r">SIGN IN AT THE HUB</div></div>
+              <div class="hplate"><div class="n" id="hPlateName">GUEST</div><div class="r" data-t="hub-plate">SIGN IN AT THE HUB</div></div>
               <div class="creator-ctl hctl" aria-label="Try a look">
-                <div class="ctl"><span class="label">Colour</span><div class="swatches" id="spColors"></div></div>
-                <div class="ctl"><span class="label">Hat</span><div class="chips" id="spHats"></div></div>
-                <div class="ctl"><span class="label">Name</span><input id="spName" maxlength="16" placeholder="Your name" autocomplete="off"></div>
+                <div class="ctl"><span class="label" data-t="hub-colour">Colour</span><div class="swatches" id="spColors"></div></div>
+                <div class="ctl"><span class="label" data-t="hub-hat">Hat</span><div class="chips" id="spHats"></div></div>
+                <div class="ctl"><span class="label" data-t="hub-name">Name</span><input id="spName" maxlength="16" placeholder="Your name" autocomplete="off"></div>
               </div>
             </div>
             <section class="hdetail" aria-live="polite"><div class="hcard" id="hDetail"></div></section>
           </div>
           <ul class="features" id="spFeatures" hidden></ul>
           <div class="shop">
-            <div class="shop-h"><h3>Spoon shop</h3><span class="pill pill-soft">Open now</span></div>
+            <div class="shop-h"><h3 data-t="shop-title">Spoon shop</h3><span class="pill pill-soft" data-t="shop-badge">Open now</span></div>
             <a class="shopcard" href="hub.html#shop">
               <span class="sc-coin" aria-hidden="true">🪙</span>
-              <span class="sc-txt"><b>Spend your raid coins</b><span>Beat a raid boss and everyone gets 3 big chests of coins. Buy colours, add-ons and companions in the Hub, then level them up to raise your Aura.</span></span>
-              <span class="sc-go">Shop in the Hub →</span>
+              <span class="sc-txt"><b data-t="shop-card-title">Spend your raid coins</b><span data-t="shop-card-text">Beat a raid boss and everyone gets 3 big chests of coins. Buy colours, add-ons and companions in the Hub, then level them up to raise your Aura.</span></span>
+              <span class="sc-go" data-t="shop-go">Shop in the Hub →</span>
             </a>
             <div class="shopgrid" id="shopGrid" hidden></div>
           </div>
@@ -94,25 +94,25 @@
 
     <article class="p3 p3-discord" id="discord" data-key="discord">
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="discord-body">
-        <span class="p3-kick">02 · Hang out</span><span class="p3-title">Discord</span>
+        <span class="p3-kick" data-t="dc-kick">02 · Hang out</span><span class="p3-title" data-t="dc-title">Discord</span>
         <span class="p3-teaser" id="dcTeaser">Raids, Horde Mode and the OnionS Spoon Alliance.</span>
         <span class="p3-cta">Open</span>
       </button>
-      <div class="p3-body" id="discord-body">
+      <div class="p3-body" id="discord-body" data-bg="discord">
         <div class="p3-scroll">
           <div class="dc-top">
             <div>
               <p class="kicker light" id="dcServer">OnionS Spoon Alliance</p>
-              <h2>Discord</h2>
+              <h2 data-t="dc-heading">Discord</h2>
               <p class="lead light" id="dcLead">Chat between streams, get pinged when we go live, and play the raid with your Spooner.</p>
               <div class="row">
-                <a class="btn btn-white" id="dcJoin" href="#" target="_blank" rel="noopener">Join the Discord</a>
-                <a class="btn btn-outline-w" href="#map" id="dcMapLink">Pin yourself on the map</a>
+                <a class="btn btn-white" id="dcJoin" href="#" target="_blank" rel="noopener" data-t="dc-join">Join the Discord</a>
+                <a class="btn btn-outline-w" href="#map" id="dcMapLink" data-t="dc-map">Pin yourself on the map</a>
               </div>
             </div>
             <div class="dc-live" id="dcLive" hidden></div>
           </div>
-          <div class="raid-h"><h3>Raids &amp; Horde Mode</h3><span class="raidwhen" id="raidWhen"></span></div>
+          <div class="raid-h"><h3 data-t="raid-title">Raids &amp; Horde Mode</h3><span class="raidwhen" id="raidWhen"></span></div>
           <div class="raidgrid" id="raidModes"></div>
           <p class="raidhow" id="raidHow"></p>
         </div>
@@ -121,30 +121,30 @@
 
     <article class="p3 p3-sched" id="schedule" data-key="schedule">
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="schedule-body">
-        <span class="p3-kick">03 · Tune in</span><span class="p3-title">Schedule</span>
+        <span class="p3-kick" data-t="sched-kick">03 · Tune in</span><span class="p3-title" data-t="sched-title">Schedule</span>
         <span class="p3-teaser" id="schedTeaser">Next stream</span>
         <span class="p3-cta">Open</span>
       </button>
-      <div class="p3-body" id="schedule-body">
+      <div class="p3-body" id="schedule-body" data-bg="schedule">
         <div class="p3-scroll">
           <div class="sched-top">
             <div class="nextcard" id="nextCard"></div>
             <div class="sched-side">
-              <h2>Schedule</h2>
+              <h2 data-t="sched-heading">Schedule</h2>
               <div class="tabs" role="tablist" aria-label="Schedule views">
-                <button role="tab" id="stab-week" aria-selected="true" data-view="week">This week</button>
-                <button role="tab" id="stab-games" aria-selected="false" data-view="games">Game lineup</button>
-                <button role="tab" id="stab-patreon" aria-selected="false" data-view="patreon">Patreon</button>
+                <button role="tab" id="stab-week" aria-selected="true" data-view="week" data-t="sched-week">This week</button>
+                <button role="tab" id="stab-games" aria-selected="false" data-view="games" data-t="sched-games">Game lineup</button>
+                <button role="tab" id="stab-patreon" aria-selected="false" data-view="patreon" data-t="sched-patreon">Patreon</button>
               </div>
-              <button class="btn btn-a" id="icsBtn" type="button">Add to my calendar</button>
+              <button class="btn btn-a" id="icsBtn" type="button" data-t="sched-ics">Add to my calendar</button>
               <p class="small" id="tzNote"></p>
             </div>
           </div>
           <p class="weeknote" id="weekNote" hidden></p>
           <div id="view-week">
             <div class="viewtoggle" role="group" aria-label="Show the week as">
-              <button type="button" data-mode="cascade" aria-pressed="true">Windows</button>
-              <button type="button" data-mode="grid" aria-pressed="false">Week grid</button>
+              <button type="button" data-mode="cascade" aria-pressed="true" data-t="sched-windows">Windows</button>
+              <button type="button" data-mode="grid" aria-pressed="false" data-t="sched-grid">Week grid</button>
             </div>
             <div class="cascade" id="cascade"></div>
             <p class="offdays" id="offDays"></p>
@@ -157,34 +157,34 @@
       </div>
     </article>
 
-    <div class="p3-hint" id="p3Hint" aria-hidden="true">Pick one to open it</div>
+    <div class="p3-hint" id="p3Hint" aria-hidden="true" data-t="hint-pick">Pick one to open it</div>
   </section>
 
   <!-- BELOW THE FOLD -->
-  <section class="band band-a" id="news" hidden>
+  <section class="band band-a" id="news" hidden data-bg="news">
     <div class="in">
-      <div class="sec-h"><h2>News</h2><span class="small">New streams post themselves from the Discord.</span></div>
+      <div class="sec-h"><h2 data-t="news-title">News</h2><span class="small" data-t="news-sub">New streams post themselves from the Discord.</span></div>
       <div class="newsgrid" id="newsGrid"></div>
     </div>
   </section>
 
-  <section class="band" id="about" hidden>
+  <section class="band" id="about" hidden data-bg="about">
     <div class="in aboutgrid">
       <img class="aboutimg" id="aboutImg" src="assets/logo-512.png" alt="" width="220" height="220" loading="lazy">
       <div>
-        <p class="kicker light">Who's streaming</p>
+        <p class="kicker light" data-t="about-kicker">Who's streaming</p>
         <h2 id="aboutTitle">About</h2>
         <p class="lead" id="aboutText"></p>
       </div>
     </div>
   </section>
 
-  <section class="band" id="watch">
+  <section class="band" id="watch" data-bg="watch">
     <div class="in">
-      <div class="sec-h"><h2>Watch live</h2>
+      <div class="sec-h"><h2 data-t="watch-title">Watch live</h2>
         <div class="tabs" role="tablist" aria-label="Platform">
-          <button role="tab" id="tab-tw" aria-selected="true" data-player="twitch">Twitch</button>
-          <button role="tab" id="tab-yt" aria-selected="false" data-player="youtube">YouTube</button>
+          <button role="tab" id="tab-tw" aria-selected="true" data-player="twitch" data-t="watch-twitch">Twitch</button>
+          <button role="tab" id="tab-yt" aria-selected="false" data-player="youtube" data-t="watch-youtube">YouTube</button>
         </div>
       </div>
       <div class="player" id="player"></div>
@@ -192,9 +192,9 @@
     </div>
   </section>
 
-  <section class="band band-b" id="community">
+  <section class="band band-b" id="community" data-bg="community">
     <div class="in">
-      <div class="sec-h"><h2>Community</h2></div>
+      <div class="sec-h"><h2 data-t="community-title">Community</h2></div>
       <div class="commgrid">
         <div class="card" id="goalCard"></div>
         <div class="card yt-goal" id="ytGoalCard" hidden></div>
@@ -202,35 +202,35 @@
         <div class="card" id="topCard" hidden></div>
       </div>
       <div id="clipsWrap">
-        <h3 class="h3">Clips &amp; VODs</h3>
+        <h3 class="h3" data-t="clips-title">Clips &amp; VODs</h3>
         <div class="clips" id="clips"></div>
       </div>
       <div id="galleryWrap" hidden>
-        <h3 class="h3">Videos &amp; pictures</h3>
+        <h3 class="h3" data-t="gallery-title">Videos &amp; pictures</h3>
         <div class="gallery" id="gallery"></div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="map">
+  <section class="band" id="map" data-bg="map">
     <div class="in">
-      <div class="sec-h"><h2>Spooners around the world</h2></div>
+      <div class="sec-h"><h2 data-t="map-title">Spooners around the world</h2></div>
       <p class="lead" id="mapBlurb"></p>
       <div class="mapgrid">
         <div class="mapframe" id="mapFrame"></div>
         <form class="card pinform" id="pinForm" novalidate>
-          <h3>Pin yourself</h3>
-          <button class="btn btn-ghost" type="button" id="pinLocate">Fill in from my location</button>
+          <h3 data-t="pin-title">Pin yourself</h3>
+          <button class="btn btn-ghost" type="button" id="pinLocate" data-t="pin-locate">Fill in from my location</button>
           <label for="pinName">Discord or chat name <span class="opt">(optional)</span></label>
           <input id="pinName" maxlength="40" autocomplete="nickname">
-          <label for="pinContinent">Continent</label>
+          <label for="pinContinent" data-t="pin-continent">Continent</label>
           <select id="pinContinent" required></select>
-          <label for="pinCountry">Country</label>
+          <label for="pinCountry" data-t="pin-country">Country</label>
           <input id="pinCountry" list="countryList" required autocomplete="country-name">
           <datalist id="countryList"></datalist>
-          <label for="pinState">State, province or region</label>
+          <label for="pinState" data-t="pin-state">State, province or region</label>
           <input id="pinState" autocomplete="address-level1">
-          <button class="btn btn-a" type="submit" id="pinSubmit">Add me to the map</button>
+          <button class="btn btn-a" type="submit" id="pinSubmit" data-t="pin-submit">Add me to the map</button>
           <p class="formmsg" id="pinMsg" role="status"></p>
         </form>
       </div>
@@ -238,22 +238,23 @@
     </div>
   </section>
 
-  <section class="band band-a" id="support">
+  <section class="band band-a" id="support" data-bg="support">
     <div class="in">
-      <div class="sec-h"><h2>Support the stream</h2></div>
+      <div class="sec-h"><h2 data-t="support-title">Support the stream</h2></div>
       <div class="supportgrid" id="supportGrid"></div>
     </div>
   </section>
 </main>
 
-<footer class="foot">
+<footer class="foot" data-bg="footer">
   <div class="in foot-in">
     <span id="footName">flapvsjack</span>
     <div class="linkrow small-links" id="footLinks"></div>
-    <span class="small">Times in Central Time. Schedule can change; the Discord always has the latest.</span>
+    <span class="small" data-t="foot-note">Times in Central Time. Schedule can change; the Discord always has the latest.</span>
   </div>
 </footer>
 
-<script src="app.js?v=297fe57a"></script>
+<script src="site-custom.js?v=66bb7ef1"></script>
+<script src="app.js?v=b1b13503"></script>
 </body>
 </html>
