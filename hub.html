@@ -95,6 +95,13 @@ nav.menu { display:flex; flex-direction:column; gap:12px; }
 .sw:focus-visible { outline:3px solid var(--cyan); outline-offset:2px; }
 .cz { display:grid; grid-template-columns:90px 1fr; align-items:center; gap:8px; margin-top:8px; font-size:17px; font-weight:700; }
 .item .buy[aria-pressed="true"] { background:var(--cyan); }
+.lbt { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.lbt button { all:unset; cursor:pointer; padding:5px 12px; font-weight:800; font-size:14px; letter-spacing:1px; border:2px solid rgba(255,255,255,.35); color:var(--pale); transform:skewX(-12deg); }
+.lbt button[aria-pressed="true"] { background:var(--white); color:#0a1a4d; border-color:var(--white); }
+.lb .item { grid-template-columns:44px 1fr auto; }
+.lb .rk { font-size:24px; font-weight:800; text-align:center; color:var(--pale); }
+.lb .item.top .rk { color:#ffd84a; }
+.lb .item.you { border-color:var(--cyan); }
 .lv i { flex:1; height:6px; background:rgba(255,255,255,.15); } .lv i.on { background:var(--cyan); }
 .code { font-family:Bangers, cursive; font-size:54px; letter-spacing:8px; text-align:center; color:var(--ink); background:var(--gold); border:3px solid var(--ink); margin-top:14px; padding:4px 0; }
 .note { font-size:17px; color:var(--pale); margin-top:12px; line-height:1.3; }
@@ -285,13 +292,15 @@ footer a { color:#fff; }
     loot: "M3 10h18v10H3zM3 10l2-5h14l2 5M12 10v4M10 14h4",
     link: "M10 14a4 4 0 005.66 0l3-3a4 4 0 00-5.66-5.66l-1 1M14 10a4 4 0 00-5.66 0l-3 3a4 4 0 005.66 5.66l1-1",
     discord: "M4 5h16v11H9l-5 4z",
-    schedule: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"
+    schedule: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
+    leaders: "M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4"
   };
   // default menu (Cutroom › Webpage › Spooners Hub menu changes these)
   const DEFAULT_ENTRIES = [
     { key: "play", name: "PLAY", tag: "New", kicker: "THE SPOONERS GAME", desc: "Jump into the boss fight in your browser with keyboard, controller or touch. Team up, beat the boss and open treasure chests.", show: true },
     { key: "raids", name: "RAIDS", tag: "Live", kicker: "TEAM UP IN CHAT", desc: "Join the stream raid and fight the boss together with chat commands. Beat it and everyone gets 3 big chests of coins.", show: true },
     { key: "horde", name: "HORDE", tag: "Live", kicker: "SURVIVE THE WAVES", desc: "Spoonlings swarm the arena after every boss win. Six waves that grow and mix, a chest every third wave, and a bonus chest for clearing them all.", show: true },
+    { key: "leaders", name: "LEADERBOARD", tag: "", kicker: "TOP SPOONERS", desc: "The best Spooners in the game this week: most damage, most Spoonlings beaten, boss wins and the furthest horde wave. Sign in when you play to get on the board.", show: true },
     { key: "character", name: "CHARACTER", tag: "", kicker: "BUILD YOUR SPOONER", desc: "Pick what your Spooner wears and colour it. Save, and your stream avatar wears it too.", show: true },
     { key: "shop", name: "SHOP", tag: "Coins", kicker: "SPEND YOUR COINS", desc: "Buy colours, add-ons and companions. Each cosmetic levels up to 10 as you chat, battle and use emotes, and every level raises your Aura.", show: true },
     { key: "loot", name: "LOOT", tag: "", kicker: "RAID REWARDS", desc: "Every boss you help beat drops 3 big chests of coins. Sign in to collect them.", show: true },
@@ -312,6 +321,36 @@ footer a { color:#fff; }
     if (GAME) GAME.live = !!(GAME.online && GAME.address && Date.now() / 1000 - (GAME.at || 0) < 150);
     if ($("menu") && ENTRIES.some(e => e.key === "play")) renderMenu();
   }
+  // the game leaderboard (Supabase part 11: game_leaderboard; the game's room server records every fight)
+  const LB = { scope: "week", board: "damage", data: {}, at: {}, busy: false };
+  const LB_BOARDS = { damage: ["DAMAGE", "damage"], kills: ["SPOONLINGS", "beaten"], wins: ["BOSS WINS", "wins"], waves: ["BEST WAVE", "waves"], fights: ["FIGHTS", "fights"] };
+  const LB_SCOPES = { week: "THIS WEEK", last: "LAST WEEK", all: "ALL TIME" };
+  async function loadLeaders(force) {
+    const sc = LB.scope; if (LB.busy || (!force && LB.data[sc] && Date.now() - LB.at[sc] < 60000)) return;
+    const on = SITE.online || {}; if (!on.url || !on.anonKey) { LB.data[sc] = { error: "offline" }; return; }
+    LB.busy = true;
+    try {
+      let d, err;
+      if (sb) ({ data: d, error: err } = await sb.rpc("game_leaderboard", { p_scope: sc, p_limit: 10 }));
+      else { const r = await fetch(on.url.replace(/\/$/, "") + "/rest/v1/rpc/game_leaderboard", { method: "POST", headers: { apikey: on.anonKey, Authorization: "Bearer " + on.anonKey, "Content-Type": "application/json" }, body: JSON.stringify({ p_scope: sc, p_limit: 10 }) }); d = r.ok ? await r.json() : null; err = r.ok ? null : r.status; }
+      LB.data[sc] = err || !d ? { error: "missing" } : d; LB.at[sc] = Date.now();
+    } catch (e) { LB.data[sc] = { error: "offline" }; }
+    LB.busy = false;
+    const vis = ENTRIES.filter(e => e.show !== false); if (vis[sel] && vis[sel].key === "leaders") renderDetail();
+  }
+  function leadersHtml() {
+    const d = LB.data[LB.scope], tabs = (obj, cur, attr) => `<div class="lbt">${Object.entries(obj).map(([k, v]) => `<button type="button" data-${attr}="${k}" aria-pressed="${k === cur}">${Array.isArray(v) ? v[0] : v}</button>`).join("")}</div>`;
+    let h = tabs(LB_SCOPES, LB.scope, "lbs") + tabs(LB_BOARDS, LB.board, "lbb");
+    if (!d) { loadLeaders(); return h + `<p class="note">Loading…</p>`; }
+    if (d.error) return h + `<p class="note">${d.error === "offline" ? "The leaderboard couldn't load right now." : "The leaderboard opens soon."}</p>`;
+    const rows = (d.boards || {})[LB.board] || [], unit = LB_BOARDS[LB.board][1], mine = d.me;
+    if (!rows.length) h += `<p class="note">Nobody on this board yet${LB.scope === "week" ? " this week" : ""}. Play while signed in to be first.</p>`;
+    else h += `<div class="list lb">${rows.map(r => `<div class="item${r.rank === 1 ? " top" : ""}${mine && mine.name === r.name && mine[LB.board] === r.value ? " you" : ""}"><span class="rk">${r.rank}</span><div><b>${esc(r.name)}</b>${r.aura ? `<br><small>Aura rank ${r.aura}</small>` : ""}</div><b>${nf(r.value)} <small>${unit}</small></b></div>`).join("")}</div>`;
+    if (mine && mine[LB.board] > 0) h += `<p class="note">You: #${mine["r_" + LB.board]} with ${nf(mine[LB.board])} ${unit}.</p>`;
+    else if (!user) h += `<p class="note">Sign in inside the game (Online menu) with this account to get on the board.</p>`;
+    return h + `<p class="note">${nf(d.players || 0)} Spooner${d.players === 1 ? "" : "s"} played${LB.scope === "all" ? " so far" : LB.scope === "last" ? " last week" : " this week"}. Weeks start Monday.</p>` + ctaLink("PLAY", "play.html");
+  }
+  setInterval(() => { const vis = ENTRIES.filter(e => e.show !== false); if (vis[sel] && vis[sel].key === "leaders" && !document.hidden) loadLeaders(true); }, 60000);
   function toast(t, ms = 2600) { const el = $("toast"); el.textContent = t; el.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("on"), ms); }
   const nf = n => Number(n || 0).toLocaleString();
 
@@ -351,7 +390,8 @@ footer a { color:#fff; }
       const live = GAME && GAME.live;
       body = `<div class="facts">${fact("Status", live ? "🟢 Game is live" : "Offline right now")}${fact("When", "After every boss win")}${fact("Waves", "6, bigger and mixed each time")}${fact("Enemies", "Grunts · Hoppers · Spitters")}${fact("Every 3rd wave", "A chest for everyone standing")}${fact("Clear all 6", "Bonus chest")}${fact("Lose", "Everyone down = the horde wins")}</div>` +
         `<a class="cta" href="play.html${live ? "?go=1" : ""}"><span class="comic">${live ? "PLAY NOW" : "PLAY PAGE"}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>`;
-    } else if (e.key === "shop") body = shopHtml();
+    } else if (e.key === "leaders") body = leadersHtml();
+    else if (e.key === "shop") body = shopHtml();
     else if (e.key === "loot") body = lootHtml();
     else if (e.key === "link") body = linkHtml();
     else if (e.key === "discord") body = `<div class="facts">${fact("Server", esc(SITE.community || "OnionS Spoon Alliance"))}${(SITE.discord || {}).voiceChannel ? fact("Raid voice channel", esc(SITE.discord.voiceChannel)) : ""}</div>` + ctaLink("OPEN DISCORD", (SITE.links || {}).discord);
@@ -453,7 +493,9 @@ footer a { color:#fff; }
     return list + cta("GET MY CODE", 'data-act="code"');
   }
   $("detail").addEventListener("click", async ev => {
-    const b = ev.target.closest("[data-act],[data-buy],[data-wear],[data-color],[data-paint]"); if (!b) return;
+    const b = ev.target.closest("[data-act],[data-buy],[data-wear],[data-color],[data-paint],[data-lbs],[data-lbb]"); if (!b) return;
+    if (b.dataset.lbs) { LB.scope = b.dataset.lbs; renderDetail(); loadLeaders(); return; }
+    if (b.dataset.lbb) { LB.board = b.dataset.lbb; renderDetail(); return; }
     if (b.dataset.act === "signin") openSignIn();
     if (b.dataset.act === "claim") claim(true);
     if (b.dataset.act === "checkin") checkin(b);
@@ -594,7 +636,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=520f455c"); await loadScript("spooners/spooners-data.js?v=3447d9f5"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=3fad788a"); await loadScript("spooners/spooners-data.js?v=e43249da"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }

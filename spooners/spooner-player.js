@@ -10,7 +10,7 @@
  * (hair, ears, beards swing on their own). Clips are keyframes per layer: x, y, rot, sx, sy, alpha, z and img
  * (swap the picture, e.g. eye expressions). Clips can call events (e.g. "hit" at 0.3 s) for the game.
  *
- * Moves melt into each other (play(name, {blend: seconds})), and a clip can play on top of another:
+ * Moves melt into each other (play(name, {blend: seconds}); a clip can carry its own time as clip.blend), and a clip can play on top of another:
  * puppet.layer("chat") talks while it walks, puppet.unlayer("chat") stops. On a clip's "hit" moment it freezes
  * for a few frames, shakes and leaves a neon trail (clip.impact). Every copy breathes, blinks and fidgets on its
  * own timing (def.life). SpoonerPlayer.lifeOff = true turns the built-in life off everywhere.
@@ -441,7 +441,8 @@
       opts = opts || {};
       if (!this.has(name)) return false;
       if (this.clip === name && !opts.restart) return true;
-      const d = opts.blend ?? (this.def.blend ?? .15);
+      const cb = ((this.def.clips || {})[name] || {}).blend;                // this clip's own melt-in time (Puppet › Blend in), else the character's, else 0.15 s
+      const d = opts.blend ?? (cb ?? (this.def.blend ?? .15));
       if (this.pose && this.clip && d > 0) this.blend = { from: clonePose(this.pose), t: 0, d, k: 0 };
       this.clip = name; this.t = 0; this.then = opts.then || "idle"; this.fired = new Set(); this.glance = null;
       return true;
