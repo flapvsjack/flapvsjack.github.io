@@ -293,6 +293,7 @@ footer a { color:#fff; }
     link: "M10 14a4 4 0 005.66 0l3-3a4 4 0 00-5.66-5.66l-1 1M14 10a4 4 0 00-5.66 0l-3 3a4 4 0 005.66 5.66l1-1",
     discord: "M4 5h16v11H9l-5 4z",
     schedule: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
+    abilities: "M13 2L4 14h7l-1 8 9-12h-7z",
     leaders: "M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4"
   };
   // default menu (Cutroom › Webpage › Spooners Hub menu changes these)
@@ -300,6 +301,7 @@ footer a { color:#fff; }
     { key: "play", name: "PLAY", tag: "New", kicker: "THE SPOONERS GAME", desc: "Jump into the boss fight in your browser with keyboard, controller or touch. Team up, beat the boss and open treasure chests.", show: true },
     { key: "raids", name: "RAIDS", tag: "Live", kicker: "TEAM UP IN CHAT", desc: "Join the stream raid and fight the boss together with chat commands. Beat it and everyone gets 3 big chests of coins.", show: true },
     { key: "horde", name: "HORDE", tag: "Live", kicker: "SURVIVE THE WAVES", desc: "Spoonlings swarm the arena after every boss win. Six waves that grow and mix, a chest every third wave, and a bonus chest for clearing them all.", show: true },
+    { key: "abilities", name: "ABILITIES", tag: "New", kicker: "NEW MOVES", desc: "Take a special move into the Spooners game. Spoon Throw is free for everyone; buy Dash Strike and Ground Pound with your coins, then pick the one you bring to the fight.", show: true },
     { key: "leaders", name: "LEADERBOARD", tag: "", kicker: "TOP SPOONERS", desc: "The best Spooners in the game this week: most damage, most Spoonlings beaten, boss wins and the furthest horde wave. Sign in when you play to get on the board.", show: true },
     { key: "character", name: "CHARACTER", tag: "", kicker: "BUILD YOUR SPOONER", desc: "Pick what your Spooner wears and colour it. Save, and your stream avatar wears it too.", show: true },
     { key: "shop", name: "SHOP", tag: "Coins", kicker: "SPEND YOUR COINS", desc: "Buy colours, add-ons and companions. Each cosmetic levels up to 10 as you chat, battle and use emotes, and every level raises your Aura.", show: true },
@@ -351,6 +353,35 @@ footer a { color:#fff; }
     return h + `<p class="note">${nf(d.players || 0)} Spooner${d.players === 1 ? "" : "s"} played${LB.scope === "all" ? " so far" : LB.scope === "last" ? " last week" : " this week"}. Weeks start Monday.</p>` + ctaLink("PLAY", "play.html");
   }
   setInterval(() => { const vis = ENTRIES.filter(e => e.show !== false); if (vis[sel] && vis[sel].key === "leaders" && !document.hidden) loadLeaders(true); }, 60000);
+  // game abilities (Supabase part 12): buy with coins, pick one to take into the game
+  const AB = { list: null, owned: new Set(), pick: "", busy: false };
+  const AB_ICON = { throw: "🥄", dash: "💨", pound: "💥" };
+  async function loadAbilities() {
+    if (!sb || AB.busy) return; AB.busy = true;
+    const c = await sb.from("game_abilities").select("id,name,description,price,sort").eq("active", true).order("sort");
+    AB.list = c.error ? [] : c.data || [];
+    if (user && !c.error) {
+      const [o, p] = await Promise.all([sb.from("owned_abilities").select("ability"), sb.from("players").select("ability").eq("id", user.id).maybeSingle()]);
+      AB.owned = new Set((o.data || []).map(r => r.ability)); AB.pick = (p.data || {}).ability || "";
+    }
+    AB.busy = false;
+    const vis = ENTRIES.filter(e => e.show !== false); if (vis[sel] && vis[sel].key === "abilities") renderDetail();
+  }
+  function abilitiesHtml() {
+    if (!sb) return `<p class="note">Abilities open soon.</p>`;
+    if (!AB.list) { loadAbilities(); return `<p class="note">Loading…</p>`; }
+    if (!AB.list.length) return `<p class="note">Abilities open soon.</p>`;
+    const have = a => a.price === 0 || AB.owned.has(a.id), cur = AB.list.find(a => a.id === AB.pick && have(a)) || AB.list.find(a => a.price === 0);
+    return `<div class="list">${AB.list.map(a => {
+      const own = have(a), on = cur && cur.id === a.id;
+      const btn = !user ? `<small>${a.price ? "🪙 " + nf(a.price) : "FREE"}</small>`
+        : on ? `<button class="buy" type="button" aria-pressed="true" disabled>IN USE</button>`
+        : own ? `<button class="buy" type="button" data-abpick="${esc(a.id)}">USE</button>`
+        : `<button class="buy" type="button" data-abbuy="${esc(a.id)}" ${(me.coins ?? 0) < a.price ? "disabled" : ""}>🪙 ${nf(a.price)}</button>`;
+      return `<div class="item"><span class="th blank" aria-hidden="true">${AB_ICON[a.id] || "✨"}</span><div><b>${esc(a.name)}</b><br><small>${esc(a.description || "")}${own && a.price ? " · OWNED" : !a.price ? " · FREE" : ""}</small></div>${btn}</div>`;
+    }).join("")}</div><p class="note">In the game: press L or Q (controller Y, the SKILL button on phones). You can also switch abilities from the Ability menu at the top of the game.</p>` +
+      (user ? "" : needSignIn("buy abilities")) + ctaLink("PLAY", "play.html");
+  }
   function toast(t, ms = 2600) { const el = $("toast"); el.textContent = t; el.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("on"), ms); }
   const nf = n => Number(n || 0).toLocaleString();
 
@@ -391,6 +422,7 @@ footer a { color:#fff; }
       body = `<div class="facts">${fact("Status", live ? "🟢 Game is live" : "Offline right now")}${fact("When", "After every boss win")}${fact("Waves", "6, bigger and mixed each time")}${fact("Enemies", "Grunts · Hoppers · Spitters")}${fact("Every 3rd wave", "A chest for everyone standing")}${fact("Clear all 6", "Bonus chest")}${fact("Lose", "Everyone down = the horde wins")}</div>` +
         `<a class="cta" href="play.html${live ? "?go=1" : ""}"><span class="comic">${live ? "PLAY NOW" : "PLAY PAGE"}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>`;
     } else if (e.key === "leaders") body = leadersHtml();
+    else if (e.key === "abilities") body = abilitiesHtml();
     else if (e.key === "shop") body = shopHtml();
     else if (e.key === "loot") body = lootHtml();
     else if (e.key === "link") body = linkHtml();
@@ -493,7 +525,21 @@ footer a { color:#fff; }
     return list + cta("GET MY CODE", 'data-act="code"');
   }
   $("detail").addEventListener("click", async ev => {
-    const b = ev.target.closest("[data-act],[data-buy],[data-wear],[data-color],[data-paint],[data-lbs],[data-lbb]"); if (!b) return;
+    const b = ev.target.closest("[data-act],[data-buy],[data-wear],[data-color],[data-paint],[data-lbs],[data-lbb],[data-abbuy],[data-abpick]"); if (!b) return;
+    if (b.dataset.abbuy) {
+      const a = (AB.list || []).find(x => x.id === b.dataset.abbuy); if (!a || !user) return;
+      if (!window.confirm(`Buy ${a.name} for ${nf(a.price)} coins?`)) return;
+      b.disabled = true;
+      const { error } = await sb.rpc("buy_ability", { p_ability: a.id });
+      if (error) { toast(error.message, 3500); b.disabled = false; return; }
+      toast(`${a.name} is yours! It's ready in the game.`); await loadMe(); await loadAbilities(); return;
+    }
+    if (b.dataset.abpick) {
+      b.disabled = true;
+      const { error } = await sb.rpc("set_ability", { p_ability: b.dataset.abpick });
+      if (error) { toast(error.message, 3500); b.disabled = false; return; }
+      AB.pick = b.dataset.abpick; toast("You'll bring it to your next fight"); renderDetail(); return;
+    }
     if (b.dataset.lbs) { LB.scope = b.dataset.lbs; renderDetail(); loadLeaders(); return; }
     if (b.dataset.lbb) { LB.board = b.dataset.lbb; renderDetail(); return; }
     if (b.dataset.act === "signin") openSignIn();
@@ -636,7 +682,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=3fad788a"); await loadScript("spooners/spooners-data.js?v=e43249da"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=3fad788a"); await loadScript("spooners/spooners-data.js?v=4e06d2ad"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }
@@ -685,7 +731,7 @@ footer a { color:#fff; }
     if (on.url && on.anonKey && window.supabase) {
       sb = window.supabase.createClient(on.url, on.anonKey, { auth: { persistSession: true, detectSessionInUrl: true, flowType: "pkce" } });
       const s = (await sb.auth.getSession()).data.session; user = s ? s.user : null;
-      sb.auth.onAuthStateChange((ev, s2) => { const was = user; user = s2 ? s2.user : null; if (user && !was) { $("signin").hidden = true; claim(false); } });
+      sb.auth.onAuthStateChange((ev, s2) => { const was = user; user = s2 ? s2.user : null; if (user && !was) { $("signin").hidden = true; claim(false); AB.list = null; } });
       const ec = await sb.from("economy_config").select("config").eq("id", 1).maybeSingle();
       ECON = ec && !ec.error && ec.data ? ec.data.config : null;
       let res = await sb.from("shop_items").select(ECON ? "id,name,category,price,max_level,tier,min_level,unlocks,description" : "id,name,category,price,max_level").eq("active", true).order("price");
