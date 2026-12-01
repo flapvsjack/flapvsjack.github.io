@@ -291,7 +291,7 @@ footer a { color:#fff; }
   const DEFAULT_ENTRIES = [
     { key: "play", name: "PLAY", tag: "New", kicker: "THE SPOONERS GAME", desc: "Jump into the boss fight in your browser with keyboard, controller or touch. Team up, beat the boss and open treasure chests.", show: true },
     { key: "raids", name: "RAIDS", tag: "Live", kicker: "TEAM UP IN CHAT", desc: "Join the stream raid and fight the boss together with chat commands. Beat it and everyone gets 3 big chests of coins.", show: true },
-    { key: "horde", name: "HORDE", tag: "Live", kicker: "SURVIVE THE WAVES", desc: "Robot waves grow every round. Hold the line together: survive every third wave and everyone still standing gets a big chest of coins.", show: true },
+    { key: "horde", name: "HORDE", tag: "Live", kicker: "SURVIVE THE WAVES", desc: "Spoonlings swarm the arena after every boss win. Six waves that grow and mix, a chest every third wave, and a bonus chest for clearing them all.", show: true },
     { key: "character", name: "CHARACTER", tag: "", kicker: "BUILD YOUR SPOONER", desc: "Pick what your Spooner wears and colour it. Save, and your stream avatar wears it too.", show: true },
     { key: "shop", name: "SHOP", tag: "Coins", kicker: "SPEND YOUR COINS", desc: "Buy colours, add-ons and companions. Each cosmetic levels up to 10 as you chat, battle and use emotes, and every level raises your Aura.", show: true },
     { key: "loot", name: "LOOT", tag: "", kicker: "RAID REWARDS", desc: "Every boss you help beat drops 3 big chests of coins. Sign in to collect them.", show: true },
@@ -348,8 +348,9 @@ footer a { color:#fff; }
       body = fact("When", esc(r.when || "Weekends on Discord")) + (r.modes || []).slice(0, 4).map(m => fact("Mode", esc(m.name))).join("") + fact("Victory reward", "3 big chests each");
       body = `<div class="facts">${body}</div>` + ctaLink("JOIN THE RAID", (SITE.links || {}).discord);
     } else if (e.key === "horde") {
-      const r = SITE.raids || {}, hm = (r.modes || []).find(m => /horde/i.test(m.name || ""));
-      body = `<div class="facts">${fact("When", esc(r.when || "Weekends on Discord"))}${fact("Waves", "Bigger every round")}${fact("Commands", "!shoot · !slash · !grenade")}${fact("Survive a wave", "+2 points")}${fact("Every 3rd wave", "1 big chest each")}${hm && hm.text ? fact("Lose", "Everyone down = back to wave 1") : ""}</div>` + ctaLink("JOIN THE RAID", (SITE.links || {}).discord);
+      const live = GAME && GAME.live;
+      body = `<div class="facts">${fact("Status", live ? "🟢 Game is live" : "Offline right now")}${fact("When", "After every boss win")}${fact("Waves", "6, bigger and mixed each time")}${fact("Enemies", "Grunts · Hoppers · Spitters")}${fact("Every 3rd wave", "A chest for everyone standing")}${fact("Clear all 6", "Bonus chest")}${fact("Lose", "Everyone down = the horde wins")}</div>` +
+        `<a class="cta" href="play.html${live ? "?go=1" : ""}"><span class="comic">${live ? "PLAY NOW" : "PLAY PAGE"}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>`;
     } else if (e.key === "shop") body = shopHtml();
     else if (e.key === "loot") body = lootHtml();
     else if (e.key === "link") body = linkHtml();
@@ -593,7 +594,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=520f455c"); await loadScript("spooners/spooners-data.js?v=08aaa0d9"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=520f455c"); await loadScript("spooners/spooners-data.js?v=3447d9f5"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }

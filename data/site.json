@@ -179,9 +179,9 @@
       {
         "key": "horde",
         "name": "HORDE",
-        "tag": "Soon",
+        "tag": "Live",
         "kicker": "SURVIVE THE WAVES",
-        "desc": "Hold the line against wave after wave. Coming after raids.",
+        "desc": "Spoonlings swarm the arena after every boss win. Six waves that grow and mix, a chest every third wave, and a bonus chest for clearing them all. Everyone down = the horde wins.",
         "show": true
       },
       {
@@ -239,7 +239,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-12-01T00:27:40",
+  "updated": "2026-12-01T00:46:11",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
