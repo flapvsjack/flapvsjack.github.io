@@ -277,6 +277,7 @@ footer a { color:#fff; }
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ICON = {
+    play: "M6 11h4M8 9v4M15 12h.01M18 10h.01M17.32 5H6.68a4 4 0 0 0-3.98 3.59l-.9 7.27A2.5 2.5 0 0 0 4.28 18.7c.98 0 1.86-.6 2.22-1.5L7.5 15h9l1 2.2c.36.9 1.24 1.5 2.22 1.5a2.5 2.5 0 0 0 2.48-2.84l-.9-7.27A4 4 0 0 0 17.32 5z",
     raids: "M14.5 17.5L3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2",
     horde: "M12 3a7 7 0 00-7 7v3l2 2v3h3v-2h4v2h3v-3l2-2v-3a7 7 0 00-7-7zM9 11h.01M15 11h.01",
     character: "M12 12a4 4 0 100-8 4 4 0 000 8zM4 21a8 8 0 0116 0",
@@ -288,6 +289,7 @@ footer a { color:#fff; }
   };
   // default menu (Cutroom › Webpage › Spooners Hub menu changes these)
   const DEFAULT_ENTRIES = [
+    { key: "play", name: "PLAY", tag: "New", kicker: "THE SPOONERS GAME", desc: "Jump into the boss fight in your browser with keyboard, controller or touch. Team up, beat the boss and open treasure chests.", show: true },
     { key: "raids", name: "RAIDS", tag: "Live", kicker: "TEAM UP IN CHAT", desc: "Join the stream raid and fight the boss together with chat commands. Beat it and everyone gets 3 big chests of coins.", show: true },
     { key: "horde", name: "HORDE", tag: "Live", kicker: "SURVIVE THE WAVES", desc: "Robot waves grow every round. Hold the line together: survive every third wave and everyone still standing gets a big chest of coins.", show: true },
     { key: "character", name: "CHARACTER", tag: "", kicker: "BUILD YOUR SPOONER", desc: "Pick what your Spooner wears and colour it. Save, and your stream avatar wears it too.", show: true },
@@ -302,6 +304,14 @@ footer a { color:#fff; }
   let ECON = null;   // Supabase part 7: tiers, ranks, check-in (Cutroom › Spooners › Economy)
   let SITE = {}, ENTRIES = DEFAULT_ENTRIES, sel = 0, sb = null, user = null, me = { coins: null, aura: 0 }, shop = [], owned = {}, loot = [], links = [], code = null, codeTimer = null;
 
+  // the Spooners game: is it live? (spooners-server.py posts status.json; play.html is the permanent Play link)
+  let GAME = null;
+  async function gameStatus() {
+    const url = (SITE.online || {}).url; if (!url) return;
+    try { const r = await fetch(url.replace(/\/$/, "") + "/storage/v1/object/public/spooners-game/status.json?t=" + Date.now(), { cache: "no-store" }); GAME = r.ok ? await r.json() : null; } catch (e) { GAME = null; }
+    if (GAME) GAME.live = !!(GAME.online && GAME.address && Date.now() / 1000 - (GAME.at || 0) < 150);
+    if ($("menu") && ENTRIES.some(e => e.key === "play")) renderMenu();
+  }
   function toast(t, ms = 2600) { const el = $("toast"); el.textContent = t; el.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("on"), ms); }
   const nf = n => Number(n || 0).toLocaleString();
 
@@ -318,6 +328,7 @@ footer a { color:#fff; }
     if (e.key === "loot" && user && ECON && !checkedIn()) return "CHECK IN";
     if (e.key === "loot" && loot.length) return loot.length + " won";
     if (e.key === "link" && links.length) return links.length + " linked";
+    if (e.key === "play" && GAME && GAME.live) return "LIVE";
     return e.tag || "";
   }
   $("menu").addEventListener("click", ev => { const b = ev.target.closest(".mb"); if (!b) return; sel = +b.dataset.i; renderMenu(); });
@@ -328,7 +339,11 @@ footer a { color:#fff; }
   function renderDetail() {
     const e = ENTRIES.filter(x => x.show !== false)[sel]; if (!e) return;
     let body = "";
-    if (e.key === "raids") {
+    if (e.key === "play") {
+      const live = GAME && GAME.live;
+      body = `<div class="facts">${fact("Status", live ? "🟢 Live now" : "Offline right now")}${live ? fact("Fighting", nf(GAME.players) + " Spooner" + (GAME.players === 1 ? "" : "s")) + (GAME.boss ? fact("Boss", esc(GAME.boss)) : "") : fact("When", esc((SITE.raids || {}).when || "Raid nights on stream"))}${fact("Controls", "Keyboard · controller · touch")}${fact("Rewards", "Chests of coins and items")}</div>` +
+        `<a class="cta" href="play.html${live ? "?go=1" : ""}"><span class="comic">${live ? "PLAY NOW" : "PLAY PAGE"}</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>`;
+    } else if (e.key === "raids") {
       const r = SITE.raids || {};
       body = fact("When", esc(r.when || "Weekends on Discord")) + (r.modes || []).slice(0, 4).map(m => fact("Mode", esc(m.name))).join("") + fact("Victory reward", "3 big chests each");
       body = `<div class="facts">${body}</div>` + ctaLink("JOIN THE RAID", (SITE.links || {}).discord);
@@ -578,7 +593,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=520f455c"); await loadScript("spooners/spooners-data.js?v=a7e14279"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=520f455c"); await loadScript("spooners/spooners-data.js?v=08aaa0d9"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }
@@ -622,6 +637,7 @@ footer a { color:#fff; }
     try { SITE = await (await fetch("data/site.json", { cache: "no-cache" })).json(); } catch (e) { SITE = {}; }
     applySite();
     { const h = location.hash.slice(1), i = ENTRIES.filter(e => e.show !== false).findIndex(e => e.key === h); if (i >= 0) sel = i; }   // hub.html#shop opens the shop
+    gameStatus(); setInterval(gameStatus, 30000);                 // PLAY: is the Spooners game live right now?
     const on = SITE.online || {};
     if (on.url && on.anonKey && window.supabase) {
       sb = window.supabase.createClient(on.url, on.anonKey, { auth: { persistSession: true, detectSessionInUrl: true, flowType: "pkce" } });

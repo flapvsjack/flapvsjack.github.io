@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Spooners</title>
+<!-- The permanent Play link for the Spooners game. Put this file on your website (E:\Stream\website) and publish.
+     It reads the game server's live status (address, players, boss) from Supabase and sends players to the game,
+     whatever the server's address is today. Written by spooners-server.py; ?go=1 jumps straight in, ?room=ABCD a private room. -->
+<style>
+  :root { --blue:#1f6feb; --blue2:#0b3d91; --ink:#0d1b33; --muted:#5b6b85; --line:#d6e2f5; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; font:16px/1.5 system-ui, "Segoe UI", sans-serif; color:var(--ink);
+         background:linear-gradient(160deg, #e9f1ff 0%, #ffffff 55%, #dfeaff 100%); }
+  .card { width:min(520px, 92vw); background:#fff; border:1px solid var(--line); border-radius:22px; padding:32px 28px; text-align:center;
+          box-shadow:0 18px 50px rgba(15,60,140,.14); }
+  h1 { margin:0 0 4px; font-size:30px; color:var(--blue2); letter-spacing:.5px; }
+  .sub { color:var(--muted); margin:0 0 22px; }
+  .status { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border-radius:999px; font-weight:700; font-size:14px; background:#eef3fb; color:var(--muted); }
+  .dot { width:10px; height:10px; border-radius:50%; background:#9aa9c2; }
+  .live .status { background:#e6f7ee; color:#11734a; } .live .dot { background:#20c070; box-shadow:0 0 0 4px rgba(32,192,112,.2); animation:p 1.4s infinite; }
+  @keyframes p { 50% { box-shadow:0 0 0 8px rgba(32,192,112,.05); } }
+  .facts { margin:16px 0 22px; color:var(--muted); min-height:24px; }
+  .facts b { color:var(--ink); }
+  a.play { display:inline-block; padding:16px 44px; border-radius:14px; background:var(--blue); color:#fff; font-size:22px; font-weight:800; text-decoration:none;
+           box-shadow:0 8px 22px rgba(31,111,235,.35); transition:transform .1s, background .1s; }
+  a.play:hover { background:#1859c4; transform:translateY(-1px); }
+  a.play.off { background:#c7d3e6; box-shadow:none; pointer-events:none; }
+  .row { margin-top:14px; font-size:14px; color:var(--muted); }
+  .row input { font:inherit; padding:7px 10px; border:1px solid var(--line); border-radius:9px; width:120px; text-transform:uppercase; }
+  .small { margin-top:18px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <h1>🥄 Spooners</h1>
+  <p class="sub">Team up with the community against a raid boss: in your browser, with keyboard, controller or touch.</p>
+  <div class="status"><span class="dot"></span><span id="state">Checking…</span></div>
+  <div class="facts" id="facts"></div>
+  <a class="play off" id="play" href="#">Play</a>
+  <div class="row">Private room (optional): <input id="room" maxlength="8" placeholder="MAIN"></div>
+  <div class="small">Sign in inside the game with the same account as this website to keep your coins and chests.</div>
+</div>
+<script>
+"use strict";
+const STATUS_URL = "https://zicjnfkbrhbkifvpicns.supabase.co/storage/v1/object/public/spooners-game/status.json";
+const q = new URLSearchParams(location.search);
+const $ = id => document.getElementById(id);
+$("room").value = (q.get("room") || "").toUpperCase();
+let addr = "";
+function link() {
+  if (!addr) return "#";
+  const p = new URLSearchParams(); const room = $("room").value.trim(); if (room) p.set("room", room); if (q.get("name")) p.set("name", q.get("name"));
+  return addr.replace(/\/$/, "") + "/" + (p.toString() ? "?" + p : "");
+}
+async function check() {
+  let s = null;
+  try { const r = await fetch(STATUS_URL + "?t=" + Date.now(), { cache: "no-store" }); if (r.ok) s = await r.json(); } catch (e) { s = null; }
+  const fresh = s && s.online && s.address && Date.now() / 1000 - (s.at || 0) < 150;    // the server checks in every minute (closing its window can't say goodbye)
+  addr = fresh ? s.address : "";
+  $("card").classList.toggle("live", !!fresh);
+  $("state").textContent = fresh ? "Live now" : "Offline right now";
+  $("facts").innerHTML = fresh ? `<b>${s.players || 0}</b> Spooner${s.players === 1 ? "" : "s"} fighting${s.boss ? ` · boss: <b>${String(s.boss).replace(/[<&]/g, "")}</b>` : ""}` :
+    "The game opens on raid nights. Check the schedule or Discord.";
+  $("play").classList.toggle("off", !fresh); $("play").href = link();
+  if (fresh && q.get("go") === "1") location.href = link();
+}
+$("room").addEventListener("input", () => { $("play").href = link(); });
+check(); setInterval(check, 30000);
+</script>
+</body>
+</html>

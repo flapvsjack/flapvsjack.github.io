@@ -161,6 +161,14 @@
     "title": "SPOONERS",
     "entries": [
       {
+        "key": "play",
+        "name": "PLAY",
+        "tag": "New",
+        "kicker": "THE SPOONERS GAME",
+        "desc": "Jump into the boss fight in your browser with keyboard, controller or touch. Team up, beat the boss and open treasure chests.",
+        "show": true
+      },
+      {
         "key": "raids",
         "name": "RAIDS",
         "tag": "Live",
@@ -231,7 +239,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-11-30T20:57:51",
+  "updated": "2026-12-01T00:27:40",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
