@@ -626,7 +626,8 @@
     const anchors = {}; for (const a of base.anchors || []) anchors[a.id] = a;
     const root = base.layers.find(l => !l.parent) || base.layers[0];
     const rim = root && images && images[root.part];
-    const baseSize = rim ? Math.max(rim.naturalWidth || rim.width, rim.naturalHeight || rim.height) * (root.ps || 1) : 170;
+    const baseSize = +base.baseSize > 0 ? +base.baseSize                                   // set with the pins (Cutroom › Game › Avatars): rigs whose root is an empty pivot
+      : rim ? Math.max(rim.naturalWidth || rim.width, rim.naturalHeight || rim.height) * (root.ps || 1) : 170;
     for (const L of def.layers) if (paint && paint[L.id]) L.part = recolor(images, L.part, paint[L.id]);   // body colour zones
     let n = 0;
     for (const eq of equipped || []) {
