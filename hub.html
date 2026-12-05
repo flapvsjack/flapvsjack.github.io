@@ -584,6 +584,8 @@ footer a { color:#fff; }
   function paintMe() {
     $("coins").textContent = me.coins == null ? "–" : nf(me.coins);
     $("aura").textContent = user ? String(me.aura || 0) : "–";
+    $("aura").title = user && me.aura_max ? `${Math.round(1000 * (me.aura || 0) / me.aura_max) / 10}% of everything owned at its top level` : "";
+    if (user && me.aura_max) $("aura").textContent += ` · ${Math.round(1000 * (me.aura || 0) / me.aura_max) / 10}%`;
     $("whoTxt").textContent = user ? "SIGN OUT" : "SIGN IN";
     $("pname").textContent = user ? nameOf(user).toUpperCase().slice(0, 18) : "GUEST";
     if (ECON && me.rank_name != null) {
@@ -607,6 +609,10 @@ footer a { color:#fff; }
       sb.from("linked_accounts").select("platform,login")
     ]);
     if (a.data) me = Object.assign({}, a.data);
+    try {                                   // part 14: the most Aura possible (everything in the shop at its top level)
+      const mx = await sb.rpc("aura_max");
+      if (!mx.error && mx.data > 0) me.aura_max = mx.data;
+    } catch (e) { /* older database: no percentage */ }
     if (!lookDirty) {
       owned = Object.fromEntries((o.data || []).map(x => [x.item_id, x]));
       const pl = await sb.from("players").select("look").eq("id", user.id).maybeSingle();
