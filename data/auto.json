@@ -50,6 +50,13 @@
       "short": false
     }
   ],
+  "top": [
+    {
+      "name": "flapvsjack",
+      "stat": "1,329 coins"
+    }
+  ],
+  "topBy": "Coin leaders",
   "events": [],
   "followers": {
     "count": 150,
@@ -57,5 +64,5 @@
     "youtube": null
   },
   "youtubeSubs": 5040,
-  "updated": "2026-12-06T23:41:21"
+  "updated": "2026-12-06T23:42:55"
 }
