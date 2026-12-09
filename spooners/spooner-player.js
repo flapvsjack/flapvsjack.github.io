@@ -698,7 +698,7 @@
     const images = {};
     return Promise.all(ids.map(id => new Promise(res => {
       const info = data.parts[id]; if (!info) return res();
-      const im = new Image(); im.onload = im.onerror = () => res(); im.src = (base || "") + info.src; images[id] = im;
+      const im = new Image(); im.onload = im.onerror = () => res(); im.src = (base || "") + info.src + (info.v ? "?v=" + info.v : ""); images[id] = im;
     }))).then(() => images);
   }
 
