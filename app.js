@@ -251,7 +251,66 @@
       default: return "";
     }
   }
+  // The real Spooner (Cutroom > Webpage > Hub page > Spooner shown): drawn in place of the stand-in drawing once its files load.
+  const sp2 = { data: null, puppet: null, box: null, canvas: null, key: "", started: false, run: 0 };
+  const spScript = (src) => new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  function spBaseId() {
+    const ch = sp2.data.characters || {}, want = (S.hub || {}).base;
+    if (want && ch[want]) return want;
+    return Object.keys(ch).find((k) => ch[k].base) || Object.keys(ch)[0];
+  }
+  async function spLoad() {
+    if (sp2.started) return; sp2.started = true;
+    const v = "?v=" + Math.floor(Date.now() / 36e5);
+    try { if (!window.SpoonerPlayer) await spScript("spooners/spooner-player.js" + v); if (!window.SPOONERS_DATA) await spScript("spooners/spooners-data.js" + v); } catch (e) { return; }
+    sp2.data = window.SPOONERS_DATA || null; if (!sp2.data || !window.SpoonerPlayer) return;
+    await spDress(); requestAnimationFrame(spLoop);
+  }
+  async function spDress() {
+    if (!sp2.data) return;
+    const base = spBaseId(); if (!base) return;
+    const def0 = sp2.data.characters[base], shells = (def0.layers || []).filter((L) => /shell/i.test(L.name || ""));
+    const paint = me.color === COLORS[0] ? {} : Object.fromEntries(shells.map((L) => [L.id, { color: me.color }]));
+    const key = base + "|" + JSON.stringify(paint); if (key === sp2.key) return; sp2.key = key;
+    const run = ++sp2.run;
+    try {
+      const SP = window.SpoonerPlayer, p = await SP.loadOutfit(sp2.data, { base, equipped: [], paint }, "spooners/");
+      if (run !== sp2.run) return;
+      const def = p.def, clip = (def.clips || {}).idle ? "idle" : Object.keys(def.clips || {})[0], pose = SP.poseAt(def, clip, 0), W = SP.world(def, pose, null);
+      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+      for (const L of def.layers) {
+        if (L.hidden || /^hitbox$/i.test(L.name || "")) continue;
+        const g = p.images[pose[L.id].img], m = W[L.id]; if (!g || !m) continue;
+        const gw = g.naturalWidth || g.width, gh = g.naturalHeight || g.height; if (!gw) continue;
+        const ps = L.ps || 1, w = gw * ps, h = gh * ps, ox = -(L.px || 0) * ps, oy = -(L.py || 0) * ps;
+        for (const [x, y] of [[ox, oy], [ox + w, oy], [ox, oy + h], [ox + w, oy + h]]) { const X = m[0] * x + m[2] * y + m[4], Y = m[1] * x + m[3] * y + m[5]; x0 = Math.min(x0, X); x1 = Math.max(x1, X); y0 = Math.min(y0, Y); y1 = Math.max(y1, Y); }
+      }
+      sp2.box = x0 > x1 ? { cx: 0, bottom: 0, w: 200, h: 200 } : { cx: (x0 + x1) / 2, bottom: y1, w: x1 - x0, h: y1 - y0 };
+      sp2.puppet = p;
+      if (!sp2.canvas) {
+        const c = document.createElement("canvas"); c.width = 420; c.height = 420; c.style.cssText = "width:190px;height:190px;cursor:pointer"; c.setAttribute("role", "img");
+        c.addEventListener("click", () => { if (sp2.puppet && sp2.puppet.has("cheer")) sp2.puppet.play("cheer", { restart: true }); });
+        sp2.canvas = c; $("spStage").innerHTML = ""; $("spStage").appendChild(c); $("spStage").style.placeItems = "center";
+        const hats = $("spHats").closest(".ctl"); if (hats) hats.style.display = "none";          // the stand-in's hats: the real ones are in the Hub shop
+        if (!shells.length) { const cols = $("spColors").closest(".ctl"); if (cols) cols.style.display = "none"; }
+      }
+      sp2.canvas.setAttribute("aria-label", (me.name.trim() || "Spooner") + ", your Spooner");
+    } catch (e) { console.warn("Spooner didn't load", e); }
+  }
+  let sp2Last = 0;
+  function spLoop(t) {
+    requestAnimationFrame(spLoop);
+    const c = sp2.canvas;
+    if (!sp2.puppet || !c || document.hidden || !c.offsetParent) { sp2Last = t; return; }
+    const dt = Math.min(.05, (t - (sp2Last || t)) / 1000); sp2Last = t;
+    sp2.puppet.update(dt);
+    const x = c.getContext("2d"), b = sp2.box, k = Math.min((c.height - 50) / Math.max(1, b.h), (c.width - 40) / Math.max(1, b.w));
+    x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, c.width, c.height);
+    sp2.puppet.draw(x, c.width / 2 - b.cx * k, c.height - 16 - b.bottom * k, k, false);
+  }
   function drawSpooner() {
+    if (sp2.canvas) { spDress(); return; }
+    spLoad();
     const name = me.name.trim() || "Spooner";
     $("spStage").innerHTML = `<svg viewBox="0 0 160 180" role="img" aria-label="${esc(name)}, a Spooner with a ${esc(me.hat)} hat">
       <ellipse cx="80" cy="168" rx="40" ry="7" fill="rgba(0,0,0,.35)"/>
