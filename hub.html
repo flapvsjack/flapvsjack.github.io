@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="vendor/supabase-js-2.45.4/supabase.js?v=34035ac7"></script>
 <style>
 :root { --ink:#0a0f1f; --navy:#050b1f; --blue:#1f56d6; --bright:#1f6bff; --cyan:#7fe9ff; --pale:#9fd8ff; --white:#fff; --gold:#ffd34d; --bad:#ff7a8a; }
 * { box-sizing:border-box; }
@@ -218,7 +218,7 @@ header.topbar { position:sticky; top:0; z-index:40; background:var(--a-deep); bo
 /* sign-in, toast, chests, latest update */
 .signin { background:rgba(11,37,51,.72); }
 .signin .card { border:2px solid #fff; box-shadow:10px 10px 0 var(--a); }
-.signin h1.comic { font-size:34px !important; text-shadow:3px 3px 0 var(--a) !important; }
+.signin h2.comic { font-size:34px !important; text-shadow:3px 3px 0 var(--a) !important; }
 .prov { border:2px solid #fff; box-shadow:5px 5px 0 var(--a); font-size:18px; }
 .x { font-family:var(--mono); font-size:12px; }
 .toast { color:var(--ink); border:2px solid var(--ink); box-shadow:6px 6px 0 var(--a-deep); font-size:18px; }
@@ -270,7 +270,7 @@ footer a { color:#fff; }
 
 <div class="signin" id="signin" hidden><div class="card"><div class="in">
   <button class="x" type="button" id="signClose" data-t="hubp-close">CLOSE ✕</button>
-  <div class="kick" data-t="hubp-sign-kick">SIGN IN</div><h1 data-t="hubp-sign-title" class="comic" style="margin:0;font-size:44px;text-shadow:4px 4px 0 var(--blue)">COLLECT YOUR COINS</h1>
+  <div class="kick" data-t="hubp-sign-kick">SIGN IN</div><h2 data-t="hubp-sign-title" class="comic" style="margin:0;font-size:44px;text-shadow:4px 4px 0 var(--blue)">COLLECT YOUR COINS</h2>
   <p class="note" style="margin:0" data-t="hubp-sign-note">Use the account you play raids with. YouTube viewers: sign in with any of these, then use a <b>!link</b> code.</p>
   <div id="provs" style="display:flex;flex-direction:column;gap:12px"></div>
 </div></div></div>
