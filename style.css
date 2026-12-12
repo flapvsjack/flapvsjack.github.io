@@ -761,3 +761,16 @@ html,body{overflow-x:clip}
 .p3-hub .hctl .swatches{gap:5px}
 .p3-hub .hctl .swatches button{width:23px;height:23px}
 .p3-hub .hctl input{flex:1;min-width:0;padding:8px 10px;border-radius:6px;font:inherit;font-size:14px}
+
+/* ===== the OBS intro's slanted bars behind the three panels (no countdown) ===== */
+.p3-bg.anim{overflow:hidden;mix-blend-mode:normal;opacity:1}
+.p3-discord .p3-bg.anim{opacity:1}
+.p3.open .p3-bg.anim,.p3-discord.open .p3-bg.anim{opacity:.35}
+.stage3:not(.has-open) .p3:hover .p3-bg.anim,.stage3:not(.has-open) .p3-discord:hover .p3-bg.anim{opacity:1}
+.p3-bg.anim .bars{position:absolute;left:-45%;top:-10%;width:190%;height:120%;transform:skewX(-25deg);animation:ib-bars 10s linear infinite;will-change:transform;
+  background:repeating-linear-gradient(90deg,transparent 0 144px,rgba(22,127,156,.22) 144px 200px,transparent 200px 256px,rgba(255,255,255,.22) 256px 264px,transparent 264px 288px)}
+.p3-bg.anim .bars.b2{opacity:.7;animation:ib-bars2 26s linear infinite;
+  background:repeating-linear-gradient(90deg,transparent 0 320px,rgba(31,163,199,.16) 320px 464px,transparent 464px 656px,rgba(255,255,255,.14) 656px 672px,transparent 672px 768px)}
+@keyframes ib-bars{from{transform:skewX(-25deg) translateX(0)}to{transform:skewX(-25deg) translateX(288px)}}
+@keyframes ib-bars2{from{transform:skewX(-25deg) translateX(0)}to{transform:skewX(-25deg) translateX(-768px)}}
+@media (prefers-reduced-motion:reduce){.p3-bg.anim .bars{animation:none}}

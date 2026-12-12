@@ -833,13 +833,16 @@
     $("aboutImg").src = safeImg(a.img) || "assets/logo-512.png";
   }
   function renderPanelArt() {        // a picture behind each of the three panels (yours, or one picked for you)
-    const p = S.panels || {}, vid = ((A && A.videos) || []).find((v) => v && !v.short && /^[\w-]{11}$/.test(v.id || ""));
-    const def = { hub: "assets/lobby-bg-horde.webp", discord: "assets/raid-card-chad.jpg", schedule: vid ? `https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg` : "assets/raid-card-knight.jpg" };
+    const p = S.panels || {};
     for (const [k, el] of Object.entries(panels)) {
       let bg = el.querySelector(":scope > .p3-bg");
       if (!bg) { bg = document.createElement("div"); bg.className = "p3-bg"; bg.setAttribute("aria-hidden", "true"); el.prepend(bg); }
-      const src = p.art === false ? "" : (safeImg((p[k] || {}).img) || def[k]);
-      bg.style.backgroundImage = src ? `url("${src.replace(/"/g, "%22")}")` : "none";
+      const own = p.art === false ? "" : safeImg((p[k] || {}).img);      // a picture you set yourself still wins
+      const anim = p.art !== false && !own;                               // otherwise the OBS intro's slanted bars drift behind the panel
+      bg.classList.toggle("anim", anim);
+      if (anim && !bg.firstChild) bg.innerHTML = '<i class="bars"></i><i class="bars b2"></i>';
+      if (!anim) bg.textContent = "";
+      bg.style.backgroundImage = own ? `url("${own.replace(/"/g, "%22")}")` : "none";
     }
   }
   const BUILTIN = ["news", "about", "watch", "community", "map", "support"];
