@@ -204,8 +204,8 @@
   "game": {
     "spooners": {
       "done": 14,
-      "total": 69,
-      "pct": 20
+      "total": 57,
+      "pct": 25
     },
     "raids": {
       "done": 8,
@@ -222,8 +222,8 @@
       {
         "name": "Queuing up",
         "done": 3,
-        "total": 32,
-        "pct": 9
+        "total": 20,
+        "pct": 15
       },
       {
         "name": "Arena",
@@ -233,5 +233,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 16:59"
+  "updated": "2026-12-15 17:08"
 }
