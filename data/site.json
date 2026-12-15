@@ -178,7 +178,7 @@
         "tag": "Live",
         "kicker": "SURVIVE THE WAVES",
         "desc": "Spoonlings swarm the arena after every boss win. Six waves that grow and mix, a chest every third wave, and a bonus chest for clearing them all. Everyone down = the horde wins.",
-        "show": true
+        "show": false
       },
       {
         "key": "abilities",
@@ -186,15 +186,7 @@
         "tag": "New",
         "kicker": "NEW MOVES",
         "desc": "Take a special move into the Spooners game. Spoon Throw is free for everyone; buy Dash Strike and Ground Pound with your coins, then pick the one you bring to the fight.",
-        "show": true
-      },
-      {
-        "key": "leaders",
-        "name": "LEADERBOARD",
-        "tag": "",
-        "kicker": "TOP SPOONERS",
-        "desc": "The best Spooners in the game this week: most damage, most Spoonlings beaten, boss wins and the furthest horde wave. Sign in when you play to get on the board.",
-        "show": true
+        "show": false
       },
       {
         "key": "character",
@@ -243,6 +235,14 @@
         "kicker": "NEXT STREAM",
         "desc": "See when the next stream and raid go live.",
         "show": true
+      },
+      {
+        "key": "leaders",
+        "name": "LEADERBOARD",
+        "tag": "",
+        "kicker": "TOP SPOONERS",
+        "desc": "The best Spooners in the game this week: most damage, most Spoonlings beaten, boss wins and the furthest horde wave. Sign in when you play to get on the board.",
+        "show": true
       }
     ],
     "base": "spooner-v2-plain"
@@ -252,7 +252,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-12-15T14:05:35",
+  "updated": "2026-12-15T14:56:05",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
