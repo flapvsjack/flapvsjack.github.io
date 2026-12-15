@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Spooners Hub</title>
-<meta name="description" content="Spooners Hub: raid coins, the shop and your Spooner.">
+<title>Spooners</title>
+<meta name="description" content="Spooners: raid coins, the shop and your Spooner.">
 <meta name="theme-color" content="#0f6a8f">
 <link rel="apple-touch-icon" href="assets/logo.png">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -579,7 +579,7 @@ footer a { color:#fff; }
     if (!user) return openSignIn();
     if (confirmOut()) { await sb.auth.signOut(); user = null; me = { coins: null, aura: 0 }; owned = {}; loot = []; links = []; code = null; look = { paint: {} }; lookDirty = false; paintMe(); renderMenu(); dressUp(); }
   };
-  function confirmOut() { return window.confirm("Sign out of the Spooners Hub?"); }
+  function confirmOut() { return window.confirm("Sign out of Spooners?"); }
   function nameOf(u) { const m = (u && u.user_metadata) || {}; return m.custom_claims?.global_name || m.full_name || m.name || m.user_name || (u && u.email ? u.email.split("@")[0] : "Spooner"); }
   function paintMe() {
     $("coins").textContent = me.coins == null ? "–" : nf(me.coins);
@@ -695,7 +695,7 @@ footer a { color:#fff; }
   let SPD = null, puppet = null, spBox = null, dressKey = "";
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
-    try { await loadScript("spooners/spooner-player.js?v=1f5f3add"); await loadScript("spooners/spooners-data.js?v=10cedc22"); } catch (e) { return; }
+    try { await loadScript("spooners/spooner-player.js?v=1f5f3add"); await loadScript("spooners/spooners-data.js?v=6b3f7649"); } catch (e) { return; }
     SPD = window.SPOONERS_DATA || null; if (!SPD || !window.SpoonerPlayer) return;
     await dressUp(); renderDetail();
   }

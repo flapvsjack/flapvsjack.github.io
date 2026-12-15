@@ -256,7 +256,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-12-15T08:16:10",
+  "updated": "2026-12-15T11:22:38",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
@@ -298,5 +298,16 @@
   },
   "about": {
     "show": false
+  },
+  "autoRaids": {
+    "on": true,
+    "days": "Fri Sat Sun",
+    "every": "30",
+    "from": "",
+    "to": "",
+    "where": "Discord: #live🔴 chat + Live🔴 voice"
+  },
+  "text": {
+    "nav-hub": ""
   }
 }

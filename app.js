@@ -436,6 +436,19 @@
     return "";
   }
   function fmtTags(f) { return f === "Both" ? '<span class="tag">Landscape</span><span class="tag">Vertical</span>' : f ? `<span class="tag">${esc(f)}</span>` : ""; }
+  // Automatic raids (Cutroom › Webpage › Schedule): the Spoon Raid lobby runs by itself on these days, a raid every N minutes
+  function autoRaidOn(i) {
+    const a = S.autoRaids || {}; if (!a.on) return false;
+    const want = String(a.days || "").toLowerCase();
+    return DAYS.some((d, k) => k === i && want.includes(d.toLowerCase()));
+  }
+  function autoRaidSlot(i, lbl) {
+    if (!autoRaidOn(i)) return "";
+    const a = S.autoRaids || {}, url = safeUrl(S.links && S.links.discord);
+    const when = a.from && a.to ? `${fmt(a.from)} – ${fmt(a.to)} ${esc(lbl)}` : "All day";
+    return `<div class="slot confirmed auto-raid"><span class="slot-time">${when}</span><span class="slot-game">⚔ Automatic raids${a.every ? ` · every ${esc(a.every)} min` : ""}</span>` +
+      `<div class="tags"><span class="tag">Discord</span></div><span class="slot-notes">${esc(a.where || "In the Discord")}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">join</a>` : ""}</span></div>`;
+  }
   function renderSchedule() {
     const lbl = S.tzLabel || "CT", w = wall(new Date()), dates = weekDates();
     $("weekNote").textContent = S.weekNote || ""; $("weekNote").hidden = !S.weekNote;
@@ -445,7 +458,7 @@
       return `<div class="day${i === w.day ? " today" : ""}"><div class="day-h"><span class="day-name">${d}</span>${i === w.day ? '<span class="today-tag">TODAY</span>' : `<span class="day-date">${dt}</span>`}</div>` +
         (ss.length ? ss.map((s) => `<div class="slot ${esc(s.status)}"><span class="slot-time">${fmt(s.start)}${s.end ? " – " + fmt(s.end) : ""} ${esc(lbl)}</span>` +
           `<span class="slot-game">${esc(s.game || "TBA")}</span><div class="tags">${platTags(s.platform)}${fmtTags(s.format)}${s.status === "tentative" ? '<span class="tag st">Maybe</span>' : s.status === "cancelled" ? '<span class="tag">Cancelled</span>' : ""}</div>` +
-          (s.notes ? `<span class="slot-notes">${esc(s.notes)}</span>` : "") + "</div>").join("") : '<span class="offday">No stream</span>') + "</div>";
+          (s.notes ? `<span class="slot-notes">${esc(s.notes)}</span>` : "") + "</div>").join("") : (autoRaidOn(i) ? "" : '<span class="offday">No stream</span>')) + autoRaidSlot(i, lbl) + "</div>";
     }).join("");
     renderCascade(lbl, w, dates);
     $("shelves").innerHTML = SHELVES.map((st) => {
