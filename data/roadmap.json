@@ -85,6 +85,26 @@
       "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
+      "note": "Nightshade - Arena 3 sections",
+      "updated": 1797368770,
+      "steps": [
+        {
+          "note": "Adds new arena look features and updates comic look settings",
+          "at": 1797368770,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
+          "at": 1797351579,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Bob the Bot",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
       "note": "Bob the Bot",
       "updated": 1797368770,
       "steps": [
@@ -120,28 +140,19 @@
     },
     {
       "name": "New feature",
-      "area": "Cutroom",
+      "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
-      "note": "",
+      "note": "slap contest",
       "updated": 0,
       "steps": []
     },
     {
       "name": "New feature",
-      "area": "Cutroom",
+      "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
-      "note": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "New feature",
-      "area": "Cutroom",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
+      "note": "Lunaro",
       "updated": 0,
       "steps": []
     },
@@ -220,5 +231,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 15:55"
+  "updated": "2026-12-15 15:58"
 }
