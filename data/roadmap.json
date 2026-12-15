@@ -81,6 +81,26 @@
       ]
     },
     {
+      "name": "Blib",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Blib - Arean 1-3 sections",
+      "updated": 1797368770,
+      "steps": [
+        {
+          "note": "Adds new arena look features and updates comic look settings",
+          "at": 1797368770,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
+          "at": 1797351579,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "planned",
@@ -119,15 +139,6 @@
           "where": "Cutroom"
         }
       ]
-    },
-    {
-      "name": "New feature",
-      "area": "Cutroom",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
-      "updated": 0,
-      "steps": []
     },
     {
       "name": "Slap Contest",
@@ -222,5 +233,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 16:24"
+  "updated": "2026-12-15 16:25"
 }
