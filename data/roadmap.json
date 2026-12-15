@@ -1,0 +1,224 @@
+{
+  "by": "Cutroom › Build › Roadmap",
+  "features": [
+    {
+      "name": "Arenas & lighting",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Boss arenas with day, dusk and night looks.",
+      "updated": 1797368770,
+      "steps": [
+        {
+          "note": "Adds new arena look features and updates comic look settings",
+          "at": 1797368770,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
+          "at": 1797351579,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "updated": 1797352588,
+      "steps": [
+        {
+          "note": "Cutroom overhaul: Game = Spooners / Raids / Economy, Overview groups, Parts as characters, Editor in Video, Build strip, automatic raids on ",
+          "at": 1797352588,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Game overview",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every part of the game with how far along it is, and the music for each screen.",
+      "updated": 1797368997,
+      "steps": [
+        {
+          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
+          "at": 1797368997,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Cutroom overhaul: Game = Spooners / Raids / Economy, Overview groups, Parts as characters, Editor in Video, Build strip, automatic raids on ",
+          "at": 1797352588,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Sound lab",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Make the game's music on this PC, edit it with undo and redo.",
+      "updated": 1797368997,
+      "steps": [
+        {
+          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
+          "at": 1797368997,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "New feature",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Bob the Bot",
+      "updated": 1797368770,
+      "steps": [
+        {
+          "note": "Adds new arena look features and updates comic look settings",
+          "at": 1797368770,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
+          "at": 1797351579,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "New feature",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "New feature",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "New feature",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "New feature",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "New feature",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Riding 1-3",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Mini game during queue",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Fishing",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Mini game during queue",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Tablet",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
+      "updated": 1797257798,
+      "steps": [
+        {
+          "note": "Adds tablet features and API endpoints for game tools",
+          "at": 1797257798,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Website",
+      "area": "Website",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "This site: the Spooners hub, schedule and community.",
+      "updated": 0,
+      "steps": []
+    }
+  ],
+  "game": {
+    "spooners": {
+      "done": 11,
+      "total": 69,
+      "pct": 16
+    },
+    "raids": {
+      "done": 8,
+      "total": 24,
+      "pct": 33
+    },
+    "groups": [
+      {
+        "name": "Menu",
+        "done": 5,
+        "total": 7,
+        "pct": 71
+      },
+      {
+        "name": "Queuing up",
+        "done": 0,
+        "total": 32,
+        "pct": 0
+      },
+      {
+        "name": "Arena",
+        "done": 6,
+        "total": 30,
+        "pct": 20
+      }
+    ]
+  },
+  "updated": "2026-12-15 15:55"
+}
