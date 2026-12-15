@@ -775,3 +775,8 @@ html,body{overflow-x:clip}
 @keyframes ib-bars{from{transform:skewX(-25deg) translateX(0)}to{transform:skewX(-25deg) translateX(288px)}}
 @keyframes ib-bars2{from{transform:skewX(-25deg) translateX(0)}to{transform:skewX(-25deg) translateX(-768px)}}
 @media (prefers-reduced-motion:reduce){.p3-bg.anim .bars{animation:none}}
+
+/* ===== solid colours: no diagonal stripes; the intro bars still drift behind the three top panels (15 Dec 2026) ===== */
+.p3::before,.band::before,.foot::before,.band-a#support::before{background:none!important}
+.bar i{background:var(--a)}
+.yt-goal .bar i{background:#ff2a2a}

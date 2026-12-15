@@ -17,10 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=5e538593">
+<link rel="stylesheet" href="style.css?v=2a6d501f">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-t="i-skip-to-content">Skip to content</a>
 
 <header class="topbar" data-bg="topbar">
   <div class="topbar-in">
@@ -42,27 +42,27 @@
 <div class="livebar" id="liveBanner" hidden role="status"></div>
 
 <main id="main">
-<h1 class="sr-only">flapvsjack: streams, raids and the Spooners game</h1>
-  <!-- THE THREE MAIN ATTRACTIONS: slanted panels; the one you pick opens, the lines slide -->
+<h1 class="sr-only" data-t="i-page-heading">flapvsjack: streams, raids and the Spooners game</h1>
+  <!-- THE THREE MAIN ATTRACTIONS: slanted panels; the one you pick opens -->
   <section class="stage3" id="top" aria-label="Spooners, Discord and Schedule">
 
     <nav class="p3tabs" id="p3tabs" aria-label="Main sections">
-      <button type="button" data-tab="hub" aria-selected="false" data-t="tab-hub">Hub</button>
+      <button type="button" data-tab="hub" aria-selected="false" data-t="tab-hub">Spooners</button>
       <button type="button" data-tab="discord" aria-selected="false" data-t="tab-discord">Discord</button>
       <button type="button" data-tab="schedule" aria-selected="false" data-t="tab-schedule">Schedule</button>
     </nav>
     <article class="p3 p3-hub" id="hub" data-key="hub">
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="hub-body">
-        <span class="p3-kick" data-t="hub-kick">01 · Play</span><span class="p3-title" data-t="hub-title">Spooners <br>Hub</span>
+        <span class="p3-kick" data-t="hub-kick">01 · Play</span><span class="p3-title" data-t="hub-title">Spooners</span>
         <span class="p3-teaser" id="hubTeaser">Make your Spooner, shop and raid online.</span>
-        <span class="p3-cta">Open</span>
+        <span class="p3-cta" data-t="hub-cta">Open</span>
       </button>
       <div class="p3-body" id="hub-body" data-bg="hub">
         <div class="p3-scroll">
           <div class="hubtop">
             <span class="pill" id="spStatus">In development</span>
             <p class="hubsub" id="spBlurb"></p>
-            <a class="hubbtn" href="hub.html"><span data-t="hub-open">Open Spooners</span><b aria-hidden="true">→</b></a>
+            <a class="hubbtn" href="hub.html"><span data-t="hub-open">Open Spooners</span><b aria-hidden="true" data-t="i-arrow">→</b></a>
           </div>
           <!-- a mini Spooners page: same menu, Spooner and info card as hub.html -->
           <div class="hgame">
@@ -83,7 +83,7 @@
           <div class="shop">
             <div class="shop-h"><h3 data-t="shop-title">Spoon shop</h3><span class="pill pill-soft" data-t="shop-badge">Open now</span></div>
             <a class="shopcard" href="hub.html#shop">
-              <span class="sc-coin" aria-hidden="true">🪙</span>
+              <span class="sc-coin" aria-hidden="true" data-t="i-coin">🪙</span>
               <span class="sc-txt"><b data-t="shop-card-title">Spend your raid coins</b><span data-t="shop-card-text">Beat a raid boss and everyone gets 3 big chests of coins. Buy colours, add-ons and companions in the Hub, then level them up to raise your Aura.</span></span>
               <span class="sc-go" data-t="shop-go">Shop in the Hub →</span>
             </a>
@@ -97,7 +97,7 @@
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="discord-body">
         <span class="p3-kick" data-t="dc-kick">02 · Hang out</span><span class="p3-title" data-t="dc-title">Discord</span>
         <span class="p3-teaser" id="dcTeaser">Raids, Horde Mode and the OnionS Spoon Alliance.</span>
-        <span class="p3-cta">Open</span>
+        <span class="p3-cta" data-t="dc-cta">Open</span>
       </button>
       <div class="p3-body" id="discord-body" data-bg="discord">
         <div class="p3-scroll">
@@ -124,7 +124,7 @@
       <button class="p3-head" type="button" aria-expanded="false" aria-controls="schedule-body">
         <span class="p3-kick" data-t="sched-kick">03 · Tune in</span><span class="p3-title" data-t="sched-title">Schedule</span>
         <span class="p3-teaser" id="schedTeaser">Next stream</span>
-        <span class="p3-cta">Open</span>
+        <span class="p3-cta" data-t="sched-cta">Open</span>
       </button>
       <div class="p3-body" id="schedule-body" data-bg="schedule">
         <div class="p3-scroll">
@@ -150,7 +150,7 @@
             <div class="cascade" id="cascade"></div>
             <p class="offdays" id="offDays"></p>
             <div class="week" id="week" hidden></div>
-            <div class="legend"><span><b class="lg ok"></b>Confirmed</span><span><b class="lg maybe"></b>Maybe</span><span><b class="lg off"></b>Cancelled</span></div>
+            <div class="legend"><span><b class="lg ok"></b><span data-t="i-confirmed">Confirmed</span></span><span><b class="lg maybe"></b><span data-t="i-maybe">Maybe</span></span><span><b class="lg off"></b><span data-t="i-cancelled">Cancelled</span></span></div>
           </div>
           <div id="view-games" hidden><div class="shelves" id="shelves"></div></div>
           <div id="view-patreon" hidden><div id="patreonView"></div></div>
@@ -222,7 +222,7 @@
         <form class="card pinform" id="pinForm" novalidate>
           <h3 data-t="pin-title">Pin yourself</h3>
           <button class="btn btn-ghost" type="button" id="pinLocate" data-t="pin-locate">Fill in from my location</button>
-          <label for="pinName">Discord or chat name <span class="opt">(optional)</span></label>
+          <label for="pinName"><span data-t="i-discord-or-chat-name">Discord or chat name</span> <span class="opt" data-t="i-optional">(optional)</span></label>
           <input id="pinName" maxlength="40" autocomplete="nickname">
           <label for="pinContinent" data-t="pin-continent">Continent</label>
           <select id="pinContinent" required></select>
@@ -255,7 +255,7 @@
   </div>
 </footer>
 
-<script src="site-custom.js?v=66bb7ef1"></script>
+<script src="site-custom.js?v=67bdb9b2"></script>
 <script src="app.js?v=6852c591"></script>
 </body>
 </html>

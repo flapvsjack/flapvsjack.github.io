@@ -252,7 +252,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-12-15T13:12:59",
+  "updated": "2026-12-15T14:05:35",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
@@ -289,7 +289,7 @@
   ],
   "bg": {
     "topbar": {
-      "img": "assets/uploads/hangoutback-1433eb.webp"
+      "img": ""
     }
   },
   "about": {
@@ -305,5 +305,10 @@
   },
   "text": {
     "nav-hub": ""
-  }
+  },
+  "panels": {
+    "art": true
+  },
+  "textHide": {},
+  "textAdd": {}
 }
