@@ -837,6 +837,28 @@
       main.appendChild(sec);
     });
   }
+  // Roadmap (15 Dec 2026): data/roadmap.json is kept up to date by Cutroom › Build › Roadmap by itself
+  let RM = null;
+  function renderRoadmap() {
+    const sec = $("roadmap"); if (!sec) return;
+    if (RM === null) {
+      RM = false;
+      fetch("data/roadmap.json?t=" + Date.now(), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null)
+        .then((j) => { RM = j || {}; renderRoadmap(); });
+      return;
+    }
+    if (!RM) return;
+    const feats = Array.isArray(RM.features) ? RM.features : [], g = RM.game || {};
+    sec.hidden = !feats.length && !g.spooners;
+    const ago = (s) => { if (!s) return ""; const m = Math.round((Date.now() / 1000 - s) / 60); return m < 60 ? "just now" : m < 1440 ? Math.round(m / 60) + " h ago" : m < 2880 ? "yesterday" : Math.round(m / 1440) + " days ago"; };
+    $("rmGame").innerHTML = [["spooners", "Spooners game"], ["raids", "Raids"]].filter(([k]) => g[k] && g[k].total)
+      .map(([k, n]) => `<div class="rmbar"><span class="rmn">${esc(n)}</span><div class="bar"><i style="width:${Math.max(0, Math.min(100, +g[k].pct || 0))}%"></i></div><b>${esc(g[k].pct)}%</b></div>`).join("");
+    $("rmGrid").innerHTML = feats.map((f) => `<article class="card rmcard rm-${esc(f.status)}">
+      <div class="rmtop"><span class="rmst">${esc(f.statusLabel || f.status)}</span><span class="rmarea">${esc(f.area)}</span></div>
+      <h3>${esc(f.name)}</h3>${f.note ? `<p>${esc(f.note)}</p>` : ""}
+      ${(f.steps || []).length ? `<ul class="rmsteps">${f.steps.map((s) => `<li><span>${esc(s.note)}</span><time>${esc(ago(s.at))}</time></li>`).join("")}</ul>` : ""}
+    </article>`).join("");
+  }
   function renderAbout() {
     const a = S.about || {}, sec = $("about"); if (!sec) return;
     const text = a.text || S.tagline || "";
@@ -858,7 +880,7 @@
       bg.style.backgroundImage = own ? `url("${own.replace(/"/g, "%22")}")` : "none";
     }
   }
-  const BUILTIN = ["news", "about", "watch", "community", "map", "support"];
+  const BUILTIN = ["news", "about", "watch", "community", "map", "roadmap", "support"];
   function layoutList() {            // Cutroom › Webpage › Page layout: the order of the sections and which ones show
     const all = BUILTIN.concat((S.blocks || []).filter((b) => b && b.id).map((b) => "block:" + b.id)), seen = new Set(), out = [];
     (Array.isArray(S.layout) ? S.layout : []).forEach((x) => { if (x && all.includes(x.key) && !seen.has(x.key)) { seen.add(x.key); out.push({ key: x.key, show: x.show !== false }); } });
@@ -919,7 +941,7 @@
     document.title = `${S.channel || "flapvsjack"} · ${S.community || "OnionS Spoon Alliance"}`;
     $("brandName").textContent = S.channel || "flapvsjack"; $("footName").textContent = `${S.channel || ""} · ${S.community || ""}`;
     renderLinks(); renderHub(); renderDiscord(); renderSchedule(); renderPlayer(); renderCommunity(); renderMap(); renderSupport(); renderLive(); renderGallery(); renderNews();
-    renderBlocks(); renderAbout(); renderPanelArt(); applyLayout(); editChips(); countUp();
+    renderBlocks(); renderAbout(); renderRoadmap(); renderPanelArt(); applyLayout(); editChips(); countUp();
     ensurePhonePanel();
     layout(false);
   }

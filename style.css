@@ -780,3 +780,18 @@ html,body{overflow-x:clip}
 .p3::before,.band::before,.foot::before,.band-a#support::before{background:none!important}
 .bar i{background:var(--a)}
 .yt-goal .bar i{background:#ff2a2a}
+
+/* ===== Roadmap (15 Dec 2026): filled from Cutroom › Build › Roadmap ===== */
+.rmgame{display:flex;gap:24px;flex-wrap:wrap;margin:0 0 26px}
+.rmbar{display:flex;align-items:center;gap:12px;flex:1;min-width:260px;max-width:520px}
+.rmbar .rmn{font:700 italic 18px/1 var(--display);text-transform:uppercase;white-space:nowrap}
+.rmbar .bar{flex:1;height:14px;background:rgba(255,255,255,.15);border:2px solid #fff;border-radius:0;transform:skewX(calc(-12deg * var(--slant,1)))}
+.rmbar .bar i{border-radius:0;background:#fff}
+.rmgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:28px;padding:0 14px 10px}
+.rmcard p{margin:6px 0 0;opacity:.9}
+.rmtop{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}
+.rmst{font:700 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:#fff;color:var(--ink);padding:5px 8px}
+.rm-building .rmst{background:var(--a);color:#fff}.rm-done .rmst{background:#22c55e;color:#062}
+.rmarea{font:600 12px/1 var(--mono);opacity:.75;text-transform:uppercase;letter-spacing:.08em}
+.rmsteps{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid rgba(255,255,255,.25);display:grid;gap:7px;font-size:14px}
+.rmsteps li{display:flex;gap:10px;justify-content:space-between}.rmsteps time{opacity:.65;white-space:nowrap;font-size:12.5px}
