@@ -66,21 +66,6 @@
       ]
     },
     {
-      "name": "Sound lab",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Make the game's music on this PC, edit it with undo and redo.",
-      "updated": 1797368997,
-      "steps": [
-        {
-          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
-          "at": 1797368997,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "planned",
@@ -177,6 +162,21 @@
       "steps": []
     },
     {
+      "name": "Sound lab",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Make the game's music on this PC, edit it with undo and redo.",
+      "updated": 1797368997,
+      "steps": [
+        {
+          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
+          "at": 1797368997,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Tablet",
       "area": "Cutroom",
       "status": "done",
@@ -203,9 +203,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 14,
+      "done": 15,
       "total": 57,
-      "pct": 25
+      "pct": 26
     },
     "raids": {
       "done": 8,
@@ -227,11 +227,11 @@
       },
       {
         "name": "Arena",
-        "done": 6,
+        "done": 7,
         "total": 30,
-        "pct": 20
+        "pct": 23
       }
     ]
   },
-  "updated": "2026-12-15 17:08"
+  "updated": "2026-12-15 17:26"
 }
