@@ -243,16 +243,24 @@
         "kicker": "TOP SPOONERS",
         "desc": "The best Spooners in the game this week: most damage, most Spoonlings beaten, boss wins and the furthest horde wave. Sign in when you play to get on the board.",
         "show": true
+      },
+      {
+        "key": "roadmap",
+        "name": "ROADMAP",
+        "tag": "Live",
+        "kicker": "WHAT'S BEING BUILT",
+        "desc": "Everything being made for Spooners right now, from planned to done. It updates as the game gets built.",
+        "show": true
       }
     ],
-    "base": "spooner-v2-plain"
+    "base": "spooner-v2"
   },
   "online": {
     "url": "https://zicjnfkbrhbkifvpicns.supabase.co",
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-12-15T17:26:50",
+  "updated": "2026-12-16T07:19:44",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",

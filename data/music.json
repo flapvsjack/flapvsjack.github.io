@@ -1,0 +1,26 @@
+{
+  "by": "Cutroom (the game's music list)",
+  "first": "assets/music/Menu.mp3",
+  "tracks": [
+    {
+      "src": "assets/music/Menu-more1-more1-cut1.mp3",
+      "name": "Menu",
+      "group": "menu"
+    },
+    {
+      "src": "assets/music/Menu.mp3",
+      "name": "Menu",
+      "group": "menu"
+    },
+    {
+      "src": "assets/music/Menu2.mp3",
+      "name": "Menu2",
+      "group": "menu"
+    },
+    {
+      "src": "assets/music/Underwater-S1-loop.ogg",
+      "name": "Underwater S1",
+      "group": "exploring"
+    }
+  ]
+}
