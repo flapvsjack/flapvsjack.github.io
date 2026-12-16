@@ -2,6 +2,27 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797390052,
+      "steps": [
+        {
+          "note": "Fishing pond 1: waiting room before a match, fishing for coins and Common items, boss head in the pond",
+          "at": 1797390052,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Cutroom overhaul: Game = Spooners / Raids / Economy, Overview groups, Parts as characters, Editor in Video, Build strip, automatic raids on ",
+          "at": 1797352588,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Animation",
       "area": "Cutroom",
       "status": "building",
@@ -34,22 +55,6 @@
         {
           "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
           "at": 1797351579,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797352588,
-      "steps": [
-        {
-          "note": "Cutroom overhaul: Game = Spooners / Raids / Economy, Overview groups, Parts as characters, Editor in Video, Build strip, automatic raids on ",
-          "at": 1797352588,
           "where": "Cutroom"
         }
       ]
@@ -264,5 +269,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 20:23"
+  "updated": "2026-12-15 21:01"
 }
