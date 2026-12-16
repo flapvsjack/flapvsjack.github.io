@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797433529,
+      "updated": 1797434251,
       "steps": [
+        {
+          "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
+          "at": 1797434251,
+          "where": "Spooners game"
+        },
         {
           "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
           "at": 1797433529,
@@ -19,11 +24,6 @@
           "note": "After: title in the game's look (logo flips in the centre and slower, intro bars behind the title, 3D comic Spooners with drop shadows) | Ad",
           "at": 1797432526,
           "where": "Spooners game"
-        },
-        {
-          "note": "Adds new arena look features and updates comic look settings",
-          "at": 1797368770,
-          "where": "Cutroom"
         }
       ]
     },
@@ -102,8 +102,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797433529,
+      "updated": 1797434251,
       "steps": [
+        {
+          "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
+          "at": 1797434251,
+          "where": "Spooners game"
+        },
         {
           "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
           "at": 1797433529,
@@ -112,11 +117,6 @@
         {
           "note": "Adds new arena look features and updates comic look settings",
           "at": 1797368770,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
-          "at": 1797351579,
           "where": "Cutroom"
         }
       ]
@@ -128,8 +128,13 @@
       "statusLabel": "Planned",
       "note": "Nightshade - Arena 1-3 sections",
       "watch": "",
-      "updated": 1797433529,
+      "updated": 1797434251,
       "steps": [
+        {
+          "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
+          "at": 1797434251,
+          "where": "Spooners game"
+        },
         {
           "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
           "at": 1797433529,
@@ -138,11 +143,6 @@
         {
           "note": "Adds new arena look features and updates comic look settings",
           "at": 1797368770,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
-          "at": 1797351579,
           "where": "Cutroom"
         }
       ]
@@ -154,8 +154,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797433529,
+      "updated": 1797434251,
       "steps": [
+        {
+          "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
+          "at": 1797434251,
+          "where": "Spooners game"
+        },
         {
           "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
           "at": 1797433529,
@@ -164,11 +169,6 @@
         {
           "note": "Adds new arena look features and updates comic look settings",
           "at": 1797368770,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
-          "at": 1797351579,
           "where": "Cutroom"
         }
       ]
@@ -294,5 +294,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 09:05"
+  "updated": "2026-12-16 09:17"
 }
