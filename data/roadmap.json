@@ -7,6 +7,7 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "Cut, rig and animate Spooners and bosses.",
+      "watch": "",
       "updated": 1797383854,
       "steps": [
         {
@@ -22,6 +23,7 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
+      "watch": "",
       "updated": 1797368770,
       "steps": [
         {
@@ -42,6 +44,7 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
       "updated": 1797352588,
       "steps": [
         {
@@ -57,6 +60,7 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
+      "watch": "",
       "updated": 1797383848,
       "steps": [
         {
@@ -82,6 +86,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
+      "watch": "",
       "updated": 1797368770,
       "steps": [
         {
@@ -102,6 +107,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Nightshade - Arena 1-3 sections",
+      "watch": "",
       "updated": 1797368770,
       "steps": [
         {
@@ -122,6 +128,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
+      "watch": "",
       "updated": 1797368770,
       "steps": [
         {
@@ -142,6 +149,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Lounge - Spooners slap each other",
+      "watch": "",
       "updated": 0,
       "steps": []
     },
@@ -151,6 +159,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Lunaro",
+      "watch": "",
       "updated": 0,
       "steps": []
     },
@@ -160,6 +169,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Mini game during queue",
+      "watch": "",
       "updated": 0,
       "steps": []
     },
@@ -169,6 +179,7 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Mini game during queue",
+      "watch": "",
       "updated": 0,
       "steps": []
     },
@@ -178,6 +189,7 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Make the game's music on this PC, edit it with undo and redo.",
+      "watch": "",
       "updated": 1797368997,
       "steps": [
         {
@@ -193,6 +205,7 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
+      "watch": "",
       "updated": 1797257798,
       "steps": [
         {
@@ -208,15 +221,16 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
+      "watch": "",
       "updated": 0,
       "steps": []
     }
   ],
   "game": {
     "spooners": {
-      "done": 14,
+      "done": 12,
       "total": 57,
-      "pct": 25
+      "pct": 21
     },
     "raids": {
       "done": 8,
@@ -226,9 +240,9 @@
     "groups": [
       {
         "name": "Menu",
-        "done": 5,
+        "done": 3,
         "total": 7,
-        "pct": 71
+        "pct": 43
       },
       {
         "name": "Queuing up",
@@ -244,5 +258,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 19:19"
+  "updated": "2026-12-15 19:43"
 }
