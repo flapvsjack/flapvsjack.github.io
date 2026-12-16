@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797434605,
+      "steps": [
+        {
+          "note": "After: first-class pick, classes unlock as rare boss drops, class levels 1-10, Character and Shop pages, roadmap bars and dots, no class pop",
+          "at": 1797434605,
+          "where": "Spooners game"
+        },
+        {
+          "note": "After: nightmare look in the game (3D boss, weak point, vines in red and black glitch blocks; --nightmare to test) | Adds nightmare look sha",
+          "at": 1797431275,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Fishing pond 1: waiting room before a match, fishing for coins and Common items, boss head in the pond",
+          "at": 1797390052,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "building",
@@ -24,32 +50,6 @@
           "note": "After: title in the game's look (logo flips in the centre and slower, intro bars behind the title, 3D comic Spooners with drop shadows) | Ad",
           "at": 1797432526,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797431275,
-      "steps": [
-        {
-          "note": "After: nightmare look in the game (3D boss, weak point, vines in red and black glitch blocks; --nightmare to test) | Adds nightmare look sha",
-          "at": 1797431275,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fishing pond 1: waiting room before a match, fishing for coins and Common items, boss head in the pond",
-          "at": 1797390052,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Cutroom overhaul: Game = Spooners / Raids / Economy, Overview groups, Parts as characters, Editor in Video, Build strip, automatic raids on ",
-          "at": 1797352588,
-          "where": "Cutroom"
         }
       ]
     },
@@ -294,5 +294,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 09:17"
+  "updated": "2026-12-16 09:23"
 }
