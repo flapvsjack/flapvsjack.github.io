@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797435374,
+      "updated": 1797435711,
       "steps": [
+        {
+          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
+          "at": 1797435711,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
           "at": 1797435374,
@@ -18,11 +23,6 @@
         {
           "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
           "at": 1797434251,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
-          "at": 1797433529,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797435374,
+      "updated": 1797435711,
       "steps": [
+        {
+          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
+          "at": 1797435711,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
           "at": 1797435374,
@@ -44,11 +49,6 @@
         {
           "note": "After: first-class pick, classes unlock as rare boss drops, class levels 1-10, Character and Shop pages, roadmap bars and dots, no class pop",
           "at": 1797434605,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: nightmare look in the game (3D boss, weak point, vines in red and black glitch blocks; --nightmare to test) | Adds nightmare look sha",
-          "at": 1797431275,
           "where": "Spooners game"
         }
       ]
@@ -102,8 +102,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797435374,
+      "updated": 1797435711,
       "steps": [
+        {
+          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
+          "at": 1797435711,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
           "at": 1797435374,
@@ -112,11 +117,6 @@
         {
           "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
           "at": 1797434251,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
-          "at": 1797433529,
           "where": "Spooners game"
         }
       ]
@@ -128,8 +128,13 @@
       "statusLabel": "Planned",
       "note": "Nightshade - Arena 1-3 sections",
       "watch": "",
-      "updated": 1797435374,
+      "updated": 1797435711,
       "steps": [
+        {
+          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
+          "at": 1797435711,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
           "at": 1797435374,
@@ -138,11 +143,6 @@
         {
           "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
           "at": 1797434251,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
-          "at": 1797433529,
           "where": "Spooners game"
         }
       ]
@@ -154,8 +154,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797435374,
+      "updated": 1797435711,
       "steps": [
+        {
+          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
+          "at": 1797435711,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
           "at": 1797435374,
@@ -164,11 +169,6 @@
         {
           "note": "Before: class unlocking, class levels, Character and Shop pages | Updates roadmap for Spooner's game and removes arena painting feature",
           "at": 1797434251,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: logo shine, menu card shows the 3D comic Spooner centred in its ring, card's bottom rows clear of the slanted edge | Adds new arena l",
-          "at": 1797433529,
           "where": "Spooners game"
         }
       ]
@@ -294,5 +294,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 09:41"
+  "updated": "2026-12-16 09:44"
 }
