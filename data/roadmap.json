@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Nightshade",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Nightshade - Arena 1-3 sections",
+      "watch": "",
+      "updated": 1797437060,
+      "steps": [
+        {
+          "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
+          "at": 1797437060,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
+          "at": 1797436643,
+          "where": "Spooners game"
+        },
+        {
+          "note": "After: pond queue (wait at the pond, go in together; server sends queue) | Updates pond queue system and adds new arena features",
+          "at": 1797436114,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "building",
@@ -101,32 +127,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
-      "watch": "",
-      "updated": 1797437060,
-      "steps": [
-        {
-          "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
-          "at": 1797437060,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
-          "at": 1797436643,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: pond queue (wait at the pond, go in together; server sends queue) | Updates pond queue system and adds new arena features",
-          "at": 1797436114,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Nightshade",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Nightshade - Arena 1-3 sections",
       "watch": "",
       "updated": 1797437060,
       "steps": [
@@ -264,9 +264,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 11,
+      "done": 12,
       "total": 52,
-      "pct": 21
+      "pct": 23
     },
     "raids": {
       "done": 8,
@@ -282,9 +282,9 @@
       },
       {
         "name": "Queuing up",
-        "done": 5,
+        "done": 6,
         "total": 20,
-        "pct": 25
+        "pct": 30
       },
       {
         "name": "Arena",
@@ -294,5 +294,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 10:10"
+  "updated": "2026-12-16 10:21"
 }
