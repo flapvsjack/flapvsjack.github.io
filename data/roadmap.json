@@ -184,6 +184,22 @@
       "steps": []
     },
     {
+      "name": "Website",
+      "area": "Website",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "This site: the Spooners hub, schedule and community.",
+      "watch": "",
+      "updated": 1797387313,
+      "steps": [
+        {
+          "note": "Before: logo intro before the title | Adds title menu build script and roadmap, updates intro bars and hub menu",
+          "at": 1797387313,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Sound lab",
       "area": "Cutroom",
       "status": "done",
@@ -214,16 +230,6 @@
           "where": "Cutroom"
         }
       ]
-    },
-    {
-      "name": "Website",
-      "area": "Website",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "This site: the Spooners hub, schedule and community.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     }
   ],
   "game": {
@@ -258,5 +264,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 19:43"
+  "updated": "2026-12-15 20:17"
 }
