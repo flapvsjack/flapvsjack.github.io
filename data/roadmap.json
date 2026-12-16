@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Arenas & lighting",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Boss arenas with day, dusk and night looks.",
+      "watch": "",
+      "updated": 1797432526,
+      "steps": [
+        {
+          "note": "After: title in the game's look (logo flips in the centre and slower, intro bars behind the title, 3D comic Spooners with drop shadows) | Ad",
+          "at": 1797432526,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Adds new arena look features and updates comic look settings",
+          "at": 1797368770,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
+          "at": 1797351579,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Raids",
       "area": "Spooners game",
       "status": "building",
@@ -40,27 +66,6 @@
           "note": "Adds 3D Spooner animations and audio updates",
           "at": 1797383854,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Arenas & lighting",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797368770,
-      "steps": [
-        {
-          "note": "Adds new arena look features and updates comic look settings",
-          "at": 1797368770,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before the Cutroom overhaul (15 Dec) | Adds arena painting feature to generate visual art for arenas based on design layers",
-          "at": 1797351579,
-          "where": "Cutroom"
         }
       ]
     },
@@ -274,5 +279,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 08:30"
+  "updated": "2026-12-16 08:48"
 }
