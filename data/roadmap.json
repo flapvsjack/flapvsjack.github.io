@@ -2,40 +2,19 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
-      "name": "Arenas & lighting",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797463506,
-      "steps": [
-        {
-          "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
-          "at": 1797463506,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Maker: Comic and Queue never auto-extract; they need your Render",
-          "at": 1797462438,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Maker: ■ Stop beside Render and Comic; floating Stop no longer blocks clicks",
-          "at": 1797461892,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
       "note": "Nightshade - Arena 1-3 sections",
       "watch": "",
-      "updated": 1797457824,
+      "updated": 1797464005,
       "steps": [
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
           "at": 1797457824,
@@ -45,11 +24,32 @@
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
           "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Arenas & lighting",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Boss arenas with day, dusk and night looks.",
+      "watch": "",
+      "updated": 1797464005,
+      "steps": [
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
         },
         {
-          "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
-          "at": 1797436643,
-          "where": "Spooners game"
+          "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
+          "at": 1797463506,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Maker: Comic and Queue never auto-extract; they need your Render",
+          "at": 1797462438,
+          "where": "Cutroom"
         }
       ]
     },
@@ -138,8 +138,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797457824,
+      "updated": 1797464005,
       "steps": [
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
           "at": 1797457824,
@@ -148,11 +153,6 @@
         {
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
-          "at": 1797436643,
           "where": "Spooners game"
         }
       ]
@@ -164,8 +164,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797457824,
+      "updated": 1797464005,
       "steps": [
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
           "at": 1797457824,
@@ -174,11 +179,6 @@
         {
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
-          "at": 1797436643,
           "where": "Spooners game"
         }
       ]
@@ -314,5 +314,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 17:28"
+  "updated": "2026-12-16 17:34"
 }
