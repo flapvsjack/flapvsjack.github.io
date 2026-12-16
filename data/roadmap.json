@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797390052,
+      "updated": 1797431275,
       "steps": [
+        {
+          "note": "After: nightmare look in the game (3D boss, weak point, vines in red and black glitch blocks; --nightmare to test) | Adds nightmare look sha",
+          "at": 1797431275,
+          "where": "Spooners game"
+        },
         {
           "note": "Fishing pond 1: waiting room before a match, fishing for coins and Common items, boss head in the pond",
           "at": 1797390052,
@@ -269,5 +274,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 21:37"
+  "updated": "2026-12-16 08:30"
 }
