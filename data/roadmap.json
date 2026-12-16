@@ -112,8 +112,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797438988,
+      "updated": 1797464304,
       "steps": [
+        {
+          "note": "Overview: more songs per section (POST /api/overview/more, shuffle), menu page hint",
+          "at": 1797464304,
+          "where": "Cutroom"
+        },
         {
           "note": "Before: Tablet restyle one layer (keep transparent) | Increases SNAP_FRAMES and adjusts MILESTONE_EVERY in overview.py",
           "at": 1797438988,
@@ -123,11 +128,6 @@
           "note": "Overview: Queuing up > Fishing opens the fishing pond",
           "at": 1797437320,
           "where": "Spooners game"
-        },
-        {
-          "note": "Before: look overhaul ideas 1 to 9 | Adds version tracking and milestone features to the Overview and roadmap",
-          "at": 1797392228,
-          "where": "Cutroom"
         }
       ]
     },
@@ -214,6 +214,27 @@
       "steps": []
     },
     {
+      "name": "Sound lab",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Make the game's music on this PC, edit it with undo and redo.",
+      "watch": "",
+      "updated": 1797464303,
+      "steps": [
+        {
+          "note": "Music: several songs per section take turns; each menu page plays its own section; tools/ui_check/Check music.bat",
+          "at": 1797464303,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
+          "at": 1797368997,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -264,22 +285,6 @@
           "where": "Spooners game"
         }
       ]
-    },
-    {
-      "name": "Sound lab",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Make the game's music on this PC, edit it with undo and redo.",
-      "watch": "",
-      "updated": 1797368997,
-      "steps": [
-        {
-          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
-          "at": 1797368997,
-          "where": "Spooners game"
-        }
-      ]
     }
   ],
   "game": {
@@ -314,5 +319,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 17:34"
+  "updated": "2026-12-16 17:40"
 }
