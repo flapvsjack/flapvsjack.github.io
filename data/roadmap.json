@@ -66,8 +66,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797383848,
+      "updated": 1797392228,
       "steps": [
+        {
+          "note": "Before: look overhaul ideas 1 to 9 | Adds version tracking and milestone features to the Overview and roadmap",
+          "at": 1797392228,
+          "where": "Cutroom"
+        },
         {
           "note": "Adds roadmap feature and updates overview with demos and snapshots",
           "at": 1797383848,
@@ -77,11 +82,6 @@
           "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
           "at": 1797368997,
           "where": "Spooners game"
-        },
-        {
-          "note": "Cutroom overhaul: Game = Spooners / Raids / Economy, Overview groups, Parts as characters, Editor in Video, Build strip, automatic raids on ",
-          "at": 1797352588,
-          "where": "Cutroom"
         }
       ]
     },
@@ -269,5 +269,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 21:01"
+  "updated": "2026-12-15 21:37"
 }
