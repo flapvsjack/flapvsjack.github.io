@@ -203,9 +203,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 16,
+      "done": 14,
       "total": 57,
-      "pct": 28
+      "pct": 25
     },
     "raids": {
       "done": 8,
@@ -227,11 +227,11 @@
       },
       {
         "name": "Arena",
-        "done": 7,
+        "done": 5,
         "total": 30,
-        "pct": 23
+        "pct": 17
       }
     ]
   },
-  "updated": "2026-12-15 17:51"
+  "updated": "2026-12-15 18:12"
 }
