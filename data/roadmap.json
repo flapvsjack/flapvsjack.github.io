@@ -112,8 +112,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797437320,
+      "updated": 1797438988,
       "steps": [
+        {
+          "note": "Before: Tablet restyle one layer (keep transparent) | Increases SNAP_FRAMES and adjusts MILESTONE_EVERY in overview.py",
+          "at": 1797438988,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: Queuing up > Fishing opens the fishing pond",
           "at": 1797437320,
@@ -122,11 +127,6 @@
         {
           "note": "Before: look overhaul ideas 1 to 9 | Adds version tracking and milestone features to the Overview and roadmap",
           "at": 1797392228,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Adds roadmap feature and updates overview with demos and snapshots",
-          "at": 1797383848,
           "where": "Cutroom"
         }
       ]
@@ -214,6 +214,27 @@
       "steps": []
     },
     {
+      "name": "Tablet",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
+      "watch": "",
+      "updated": 1797438988,
+      "steps": [
+        {
+          "note": "Before: Tablet restyle one layer (keep transparent) | Increases SNAP_FRAMES and adjusts MILESTONE_EVERY in overview.py",
+          "at": 1797438988,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Adds tablet features and API endpoints for game tools",
+          "at": 1797257798,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -242,22 +263,6 @@
           "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
           "at": 1797368997,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Tablet",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
-      "watch": "",
-      "updated": 1797257798,
-      "steps": [
-        {
-          "note": "Adds tablet features and API endpoints for game tools",
-          "at": 1797257798,
-          "where": "Cutroom"
         }
       ]
     }
@@ -294,5 +299,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 10:21"
+  "updated": "2026-12-16 10:37"
 }
