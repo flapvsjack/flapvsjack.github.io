@@ -2,6 +2,21 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
+      "updated": 1797383854,
+      "steps": [
+        {
+          "note": "Adds 3D Spooner animations and audio updates",
+          "at": 1797383854,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "building",
@@ -37,22 +52,18 @@
       ]
     },
     {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Game overview",
       "area": "Cutroom",
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
-      "updated": 1797368997,
+      "updated": 1797383848,
       "steps": [
+        {
+          "note": "Adds roadmap feature and updates overview with demos and snapshots",
+          "at": 1797383848,
+          "where": "Cutroom"
+        },
         {
           "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
           "at": 1797368997,
@@ -233,5 +244,5 @@
       }
     ]
   },
-  "updated": "2026-12-15 18:12"
+  "updated": "2026-12-15 19:19"
 }
