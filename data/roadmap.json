@@ -76,8 +76,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797392228,
+      "updated": 1797437320,
       "steps": [
+        {
+          "note": "Overview: Queuing up > Fishing opens the fishing pond",
+          "at": 1797437320,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: look overhaul ideas 1 to 9 | Adds version tracking and milestone features to the Overview and roadmap",
           "at": 1797392228,
@@ -87,11 +92,6 @@
           "note": "Adds roadmap feature and updates overview with demos and snapshots",
           "at": 1797383848,
           "where": "Cutroom"
-        },
-        {
-          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
-          "at": 1797368997,
-          "where": "Spooners game"
         }
       ]
     },
@@ -294,5 +294,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 10:07"
+  "updated": "2026-12-16 10:10"
 }
