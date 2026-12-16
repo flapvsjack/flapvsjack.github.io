@@ -274,9 +274,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 12,
+      "done": 13,
       "total": 52,
-      "pct": 23
+      "pct": 25
     },
     "raids": {
       "done": 8,
@@ -286,9 +286,9 @@
     "groups": [
       {
         "name": "Menu",
-        "done": 1,
+        "done": 2,
         "total": 2,
-        "pct": 50
+        "pct": 100
       },
       {
         "name": "Queuing up",
@@ -304,5 +304,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 11:55"
+  "updated": "2026-12-16 13:06"
 }
