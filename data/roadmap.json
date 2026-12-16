@@ -220,8 +220,13 @@
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1797458369,
+      "updated": 1797458686,
       "steps": [
+        {
+          "note": "Before: PLAY starts the game at once | Updates roadmap.json with new website section and minor adjustments",
+          "at": 1797458686,
+          "where": "Spooners game"
+        },
         {
           "note": "Webpage: website publish keeps the game menu entries the website lacks (OPTIONS)",
           "at": 1797458369,
@@ -309,5 +314,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 16:00"
+  "updated": "2026-12-16 16:06"
 }
