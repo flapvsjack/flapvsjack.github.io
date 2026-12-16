@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797462438,
+      "updated": 1797463506,
       "steps": [
+        {
+          "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
+          "at": 1797463506,
+          "where": "Cutroom"
+        },
         {
           "note": "Maker: Comic and Queue never auto-extract; they need your Render",
           "at": 1797462438,
@@ -19,11 +24,6 @@
           "note": "Maker: ■ Stop beside Render and Comic; floating Stop no longer blocks clicks",
           "at": 1797461892,
           "where": "Cutroom"
-        },
-        {
-          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
-          "at": 1797457824,
-          "where": "Spooners game"
         }
       ]
     },
@@ -314,5 +314,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 17:09"
+  "updated": "2026-12-16 17:28"
 }
