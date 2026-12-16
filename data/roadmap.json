@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Arena 1-3 sections",
       "watch": "",
-      "updated": 1797437060,
+      "updated": 1797457824,
       "steps": [
+        {
+          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
+          "at": 1797457824,
+          "where": "Spooners game"
+        },
         {
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
@@ -18,11 +23,6 @@
         {
           "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
           "at": 1797436643,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: pond queue (wait at the pond, go in together; server sends queue) | Updates pond queue system and adds new arena features",
-          "at": 1797436114,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797437060,
+      "updated": 1797457824,
       "steps": [
+        {
+          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
+          "at": 1797457824,
+          "where": "Spooners game"
+        },
         {
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
@@ -44,11 +49,6 @@
         {
           "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
           "at": 1797436643,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: pond queue (wait at the pond, go in together; server sends queue) | Updates pond queue system and adds new arena features",
-          "at": 1797436114,
           "where": "Spooners game"
         }
       ]
@@ -138,8 +138,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797437060,
+      "updated": 1797457824,
       "steps": [
+        {
+          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
+          "at": 1797457824,
+          "where": "Spooners game"
+        },
         {
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
@@ -148,11 +153,6 @@
         {
           "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
           "at": 1797436643,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: pond queue (wait at the pond, go in together; server sends queue) | Updates pond queue system and adds new arena features",
-          "at": 1797436114,
           "where": "Spooners game"
         }
       ]
@@ -164,8 +164,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797437060,
+      "updated": 1797457824,
       "steps": [
+        {
+          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
+          "at": 1797457824,
+          "where": "Spooners game"
+        },
         {
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
@@ -174,11 +179,6 @@
         {
           "note": "Before: painted arenas crisp ground line, grass, glow vines | Updates pond queue system and adds new arena features in Spooner's game",
           "at": 1797436643,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: pond queue (wait at the pond, go in together; server sends queue) | Updates pond queue system and adds new arena features",
-          "at": 1797436114,
           "where": "Spooners game"
         }
       ]
@@ -304,5 +304,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 13:06"
+  "updated": "2026-12-16 15:51"
 }
