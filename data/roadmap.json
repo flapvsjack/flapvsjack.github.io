@@ -220,8 +220,13 @@
       "statusLabel": "Done",
       "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
       "watch": "",
-      "updated": 1797440546,
+      "updated": 1797443723,
       "steps": [
+        {
+          "note": "Tablet: SVG backdrops keep drawing past the artboard (bleed); 🖍 Restyle a layer sees it too",
+          "at": 1797443723,
+          "where": "Cutroom"
+        },
         {
           "note": "Fix: Maker whiteboard clean-up skips pictures with see-through parts (tablet layers came in solid black)",
           "at": 1797440546,
@@ -231,11 +236,6 @@
           "note": "Tablet layer restyle: doc + check .bat",
           "at": 1797439432,
           "where": "Spooners game"
-        },
-        {
-          "note": "After: Tablet 🖍 Restyle a layer (one layer of .ora/.svg → see-through picture; backdrop / new PNG / Maker) | Adds tablet layer restyling fea",
-          "at": 1797439431,
-          "where": "Cutroom"
         }
       ]
     },
@@ -304,5 +304,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 11:04"
+  "updated": "2026-12-16 11:55"
 }
