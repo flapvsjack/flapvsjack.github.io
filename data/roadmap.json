@@ -220,8 +220,13 @@
       "statusLabel": "Done",
       "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
       "watch": "",
-      "updated": 1797439432,
+      "updated": 1797440546,
       "steps": [
+        {
+          "note": "Fix: Maker whiteboard clean-up skips pictures with see-through parts (tablet layers came in solid black)",
+          "at": 1797440546,
+          "where": "Cutroom"
+        },
         {
           "note": "Tablet layer restyle: doc + check .bat",
           "at": 1797439432,
@@ -230,11 +235,6 @@
         {
           "note": "After: Tablet 🖍 Restyle a layer (one layer of .ora/.svg → see-through picture; backdrop / new PNG / Maker) | Adds tablet layer restyling fea",
           "at": 1797439431,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before: Tablet restyle one layer (keep transparent) | Increases SNAP_FRAMES and adjusts MILESTONE_EVERY in overview.py",
-          "at": 1797438988,
           "where": "Cutroom"
         }
       ]
@@ -304,5 +304,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 10:46"
+  "updated": "2026-12-16 11:04"
 }
