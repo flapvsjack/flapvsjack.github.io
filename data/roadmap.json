@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
+      "watch": "",
+      "updated": 1797525955,
+      "steps": [
+        {
+          "note": "Animation quality pass: follow-through springs, landing impact, run/jump/idle rework, landing + footstep dust, motion preview",
+          "at": 1797525955,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
+          "at": 1797475543,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Whiteboard system removed: Inbox page, Maker Inbox folder, Puppet photo poses and Trace poses, Move Board, sketch-photo options. Parts Name ",
+          "at": 1797469716,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "building",
@@ -24,32 +50,6 @@
           "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
           "at": 1797463506,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "watch": "",
-      "updated": 1797475543,
-      "steps": [
-        {
-          "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
-          "at": 1797475543,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Whiteboard system removed: Inbox page, Maker Inbox folder, Puppet photo poses and Trace poses, Move Board, sketch-photo options. Parts Name ",
-          "at": 1797469716,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Adds 3D Spooner animations and audio updates",
-          "at": 1797383854,
-          "where": "Spooners game"
         }
       ]
     },
@@ -334,5 +334,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 02:09"
+  "updated": "2026-12-17 10:46"
 }
