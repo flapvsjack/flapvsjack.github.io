@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Arenas & lighting",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Boss arenas with day, dusk and night looks.",
+      "watch": "",
+      "updated": 1797478654,
+      "steps": [
+        {
+          "note": "Comic: put your colours back where the AI changed them (hue_back)",
+          "at": 1797478654,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
+          "at": 1797463506,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Animation",
       "area": "Cutroom",
       "status": "building",
@@ -50,32 +76,6 @@
           "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
           "at": 1797437060,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Arenas & lighting",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797464005,
-      "steps": [
-        {
-          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
-          "at": 1797464005,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
-          "at": 1797463506,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Maker: Comic and Queue never auto-extract; they need your Render",
-          "at": 1797462438,
-          "where": "Cutroom"
         }
       ]
     },
@@ -334,5 +334,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 21:28"
+  "updated": "2026-12-16 21:37"
 }
