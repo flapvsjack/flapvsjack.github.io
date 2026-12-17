@@ -112,8 +112,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797467947,
+      "updated": 1797468121,
       "steps": [
+        {
+          "note": "Overview: a typed section name is saved when you press Use it",
+          "at": 1797468121,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: ➕ no longer says \"Song added\" for a song already in the section",
           "at": 1797467947,
@@ -122,11 +127,6 @@
         {
           "note": "Overview: more songs per section (POST /api/overview/more, shuffle), menu page hint",
           "at": 1797464304,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before: Tablet restyle one layer (keep transparent) | Increases SNAP_FRAMES and adjusts MILESTONE_EVERY in overview.py",
-          "at": 1797438988,
           "where": "Cutroom"
         }
       ]
@@ -319,5 +319,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 18:41"
+  "updated": "2026-12-16 18:44"
 }
