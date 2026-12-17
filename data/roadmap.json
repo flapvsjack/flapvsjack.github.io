@@ -84,7 +84,7 @@
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
-      "note": "Nightshade - Arena 1-3 sections",
+      "note": "Nightshade - Boss",
       "watch": "",
       "updated": 1797464005,
       "steps": [
@@ -104,6 +104,16 @@
           "where": "Spooners game"
         }
       ]
+    },
+    {
+      "name": "Procdured Generated Maps",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Fishing",
@@ -218,16 +228,6 @@
           "where": "Spooners game"
         }
       ]
-    },
-    {
-      "name": "New feature",
-      "area": "Cutroom",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     },
     {
       "name": "Slap Contest",
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 14:10"
+  "updated": "2026-12-17 14:11"
 }
