@@ -2,14 +2,71 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Nightshade",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Nightshade - Boss",
+      "watch": "",
+      "updated": 1797546826,
+      "steps": [
+        {
+          "note": "Before: map of sections (several doors each), arena door sends everyone to the boss",
+          "at": 1797546826,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
+          "at": 1797457824,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Arenas & lighting",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Boss arenas with day, dusk and night looks.",
+      "watch": "",
+      "updated": 1797546826,
+      "steps": [
+        {
+          "note": "Before: map of sections (several doors each), arena door sends everyone to the boss",
+          "at": 1797546826,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Comic: put your colours back where the AI changed them (hue_back)",
+          "at": 1797478654,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
+          "at": 1797464005,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Raids",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797541797,
+      "updated": 1797546826,
       "steps": [
+        {
+          "note": "Before: map of sections (several doors each), arena door sends everyone to the boss",
+          "at": 1797546826,
+          "where": "Spooners game"
+        },
         {
           "note": "Queue rules: 1 minute minimum (150 s in a level), 40 waiting starts at once, queue section after every boss",
           "at": 1797541797,
@@ -18,11 +75,6 @@
         {
           "note": "Before: queue rules (1 minute minimum, 40 full, queue after every boss)",
           "at": 1797541652,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
-          "at": 1797534488,
           "where": "Spooners game"
         }
       ]
@@ -49,58 +101,6 @@
         {
           "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
           "at": 1797527877,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Arenas & lighting",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797478654,
-      "steps": [
-        {
-          "note": "Comic: put your colours back where the AI changed them (hue_back)",
-          "at": 1797478654,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
-          "at": 1797464005,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Maker: 💥 Comic from my colours (skips Render, sends the layer as drawn)",
-          "at": 1797463506,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Nightshade",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Nightshade - Boss",
-      "watch": "",
-      "updated": 1797464005,
-      "steps": [
-        {
-          "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
-          "at": 1797464005,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
-          "at": 1797457824,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
-          "at": 1797437060,
           "where": "Spooners game"
         }
       ]
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797464005,
+      "updated": 1797546826,
       "steps": [
+        {
+          "note": "Before: map of sections (several doors each), arena door sends everyone to the boss",
+          "at": 1797546826,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
           "at": 1797464005,
@@ -194,11 +199,6 @@
         {
           "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
           "at": 1797457824,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
-          "at": 1797437060,
           "where": "Spooners game"
         }
       ]
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797464005,
+      "updated": 1797546826,
       "steps": [
+        {
+          "note": "Before: map of sections (several doors each), arena door sends everyone to the boss",
+          "at": 1797546826,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: several songs per section + menu page songs | Updates roadmap.json with new arena features and minor adjustments",
           "at": 1797464005,
@@ -220,11 +225,6 @@
         {
           "note": "Before: menu order, Options in place, mouse binds, title look, Character boxes | Adds pondfront arena piece and SVG test backdrop, updates r",
           "at": 1797457824,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: painted arenas crisp ground line, grass, fires to glow vines, sky glow | Adds painted edge and glow effects for arena visuals",
-          "at": 1797437060,
           "where": "Spooners game"
         }
       ]
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 15:11"
+  "updated": "2026-12-17 16:36"
 }
