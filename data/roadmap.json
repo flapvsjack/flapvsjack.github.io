@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
-      "updated": 1797525955,
+      "updated": 1797527877,
       "steps": [
+        {
+          "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
+          "at": 1797527877,
+          "where": "Spooners game"
+        },
         {
           "note": "Animation quality pass: follow-through springs, landing impact, run/jump/idle rework, landing + footstep dust, motion preview",
           "at": 1797525955,
@@ -19,11 +24,6 @@
           "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
           "at": 1797475543,
           "where": "Spooners game"
-        },
-        {
-          "note": "Whiteboard system removed: Inbox page, Maker Inbox folder, Puppet photo poses and Trace poses, Move Board, sketch-photo options. Parts Name ",
-          "at": 1797469716,
-          "where": "Cutroom"
         }
       ]
     },
@@ -334,5 +334,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 10:46"
+  "updated": "2026-12-17 11:19"
 }
