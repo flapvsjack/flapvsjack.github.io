@@ -219,6 +219,32 @@
       "steps": []
     },
     {
+      "name": "Tablet",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
+      "watch": "",
+      "updated": 1797474599,
+      "steps": [
+        {
+          "note": "Tablet restyle: tick several or all layers and restyle them in one go",
+          "at": 1797474599,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Tablet: SVG backdrops keep drawing past the artboard (bleed); 🖍 Restyle a layer sees it too",
+          "at": 1797443723,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Fix: Maker whiteboard clean-up skips pictures with see-through parts (tablet layers came in solid black)",
+          "at": 1797440546,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -269,32 +295,6 @@
           "where": "Spooners game"
         }
       ]
-    },
-    {
-      "name": "Tablet",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
-      "watch": "",
-      "updated": 1797443723,
-      "steps": [
-        {
-          "note": "Tablet: SVG backdrops keep drawing past the artboard (bleed); 🖍 Restyle a layer sees it too",
-          "at": 1797443723,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Fix: Maker whiteboard clean-up skips pictures with see-through parts (tablet layers came in solid black)",
-          "at": 1797440546,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Tablet layer restyle: doc + check .bat",
-          "at": 1797439432,
-          "where": "Spooners game"
-        }
-      ]
     }
   ],
   "game": {
@@ -329,5 +329,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 19:24"
+  "updated": "2026-12-16 20:31"
 }
