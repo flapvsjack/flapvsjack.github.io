@@ -219,6 +219,32 @@
       "steps": []
     },
     {
+      "name": "Website",
+      "area": "Website",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "This site: the Spooners hub, schedule and community.",
+      "watch": "",
+      "updated": 1797470667,
+      "steps": [
+        {
+          "note": "Fix no-restart reload (hotswap now replaces FastAPI include wrappers; test_hotswap.py). Removed dead code: Art lane tool, old Moves page add",
+          "at": 1797470667,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before: PLAY starts the game at once | Updates roadmap.json with new website section and minor adjustments",
+          "at": 1797458686,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Webpage: website publish keeps the game menu entries the website lacks (OPTIONS)",
+          "at": 1797458369,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Sound lab",
       "area": "Cutroom",
       "status": "done",
@@ -240,32 +266,6 @@
         {
           "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
           "at": 1797368997,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Website",
-      "area": "Website",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "This site: the Spooners hub, schedule and community.",
-      "watch": "",
-      "updated": 1797458686,
-      "steps": [
-        {
-          "note": "Before: PLAY starts the game at once | Updates roadmap.json with new website section and minor adjustments",
-          "at": 1797458686,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Webpage: website publish keeps the game menu entries the website lacks (OPTIONS)",
-          "at": 1797458369,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before: logo intro before the title | Adds title menu build script and roadmap, updates intro bars and hub menu",
-          "at": 1797387313,
           "where": "Spooners game"
         }
       ]
@@ -329,5 +329,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 19:11"
+  "updated": "2026-12-16 19:24"
 }
