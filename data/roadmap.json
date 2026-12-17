@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
-      "updated": 1797534089,
+      "updated": 1797534488,
       "steps": [
+        {
+          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
+          "at": 1797534488,
+          "where": "Spooners game"
+        },
         {
           "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
           "at": 1797534089,
@@ -18,11 +23,6 @@
         {
           "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
           "at": 1797527877,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Animation quality pass: follow-through springs, landing impact, run/jump/idle rework, landing + footstep dust, motion preview",
-          "at": 1797525955,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797534089,
+      "updated": 1797534488,
       "steps": [
+        {
+          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
+          "at": 1797534488,
+          "where": "Spooners game"
+        },
         {
           "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
           "at": 1797534089,
@@ -44,11 +49,6 @@
         {
           "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
           "at": 1797435711,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
-          "at": 1797435374,
           "where": "Spooners game"
         }
       ]
@@ -122,8 +122,13 @@
       "statusLabel": "Testing",
       "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
       "watch": "",
-      "updated": 1797534089,
+      "updated": 1797534488,
       "steps": [
+        {
+          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
+          "at": 1797534488,
+          "where": "Spooners game"
+        },
         {
           "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
           "at": 1797534089,
@@ -133,11 +138,6 @@
           "note": "Roadmap: Spooner moves ticked list marked made",
           "at": 1797527877,
           "where": "Cutroom"
-        },
-        {
-          "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
-          "at": 1797527877,
-          "where": "Spooners game"
         }
       ]
     },
@@ -360,5 +360,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 13:04"
+  "updated": "2026-12-17 13:10"
 }
