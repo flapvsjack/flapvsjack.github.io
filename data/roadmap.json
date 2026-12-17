@@ -230,8 +230,13 @@
       "statusLabel": "Done",
       "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
       "watch": "",
-      "updated": 1797475852,
+      "updated": 1797476001,
       "steps": [
+        {
+          "note": "Before Tablet restyle fill-inside-lines fix (includes the other window Maker change) | Enhances layer selection and batch sending to Maker i",
+          "at": 1797476001,
+          "where": "Cutroom"
+        },
         {
           "note": "Faces template renamed to _spooner_faces.ora so the Tablet watcher skips it",
           "at": 1797475852,
@@ -241,11 +246,6 @@
           "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
           "at": 1797475543,
           "where": "Spooners game"
-        },
-        {
-          "note": "Tablet restyle: tick several or all layers and restyle them in one go",
-          "at": 1797474599,
-          "where": "Cutroom"
         }
       ]
     },
@@ -334,5 +334,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 20:52"
+  "updated": "2026-12-16 20:55"
 }
