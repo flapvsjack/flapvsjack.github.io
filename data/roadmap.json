@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
-      "updated": 1797527877,
+      "updated": 1797534089,
       "steps": [
+        {
+          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
+          "at": 1797534089,
+          "where": "Spooners game"
+        },
         {
           "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
           "at": 1797527877,
@@ -19,10 +24,31 @@
           "note": "Animation quality pass: follow-through springs, landing impact, run/jump/idle rework, landing + footstep dust, motion preview",
           "at": 1797525955,
           "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797534089,
+      "steps": [
+        {
+          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
+          "at": 1797534089,
+          "where": "Spooners game"
         },
         {
-          "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
-          "at": 1797475543,
+          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
+          "at": 1797435711,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
+          "at": 1797435374,
           "where": "Spooners game"
         }
       ]
@@ -80,32 +106,6 @@
       ]
     },
     {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797435711,
-      "steps": [
-        {
-          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
-          "at": 1797435711,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: roadmap like the sketch (straight links, tree dots) | Updates roadmap for raids and removes arena painting feature",
-          "at": 1797435374,
-          "where": "Spooners game"
-        },
-        {
-          "note": "After: first-class pick, classes unlock as rare boss drops, class levels 1-10, Character and Shop pages, roadmap bars and dots, no class pop",
-          "at": 1797434605,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Fishing",
       "area": "Spooners game",
       "status": "building",
@@ -122,8 +122,13 @@
       "statusLabel": "Testing",
       "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
       "watch": "",
-      "updated": 1797527877,
+      "updated": 1797534089,
       "steps": [
+        {
+          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
+          "at": 1797534089,
+          "where": "Spooners game"
+        },
         {
           "note": "Roadmap: Spooner moves ticked list marked made",
           "at": 1797527877,
@@ -133,11 +138,6 @@
           "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
           "at": 1797527877,
           "where": "Spooners game"
-        },
-        {
-          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
-          "at": 1797514605,
-          "where": "Cutroom"
         }
       ]
     },
@@ -360,5 +360,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 12:31"
+  "updated": "2026-12-17 13:04"
 }
