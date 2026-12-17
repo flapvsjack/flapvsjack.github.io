@@ -220,6 +220,16 @@
       ]
     },
     {
+      "name": "New feature",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Slap Contest",
       "area": "Spooners game",
       "status": "planned",
@@ -360,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 13:10"
+  "updated": "2026-12-17 14:10"
 }
