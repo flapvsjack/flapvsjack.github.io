@@ -116,6 +116,32 @@
       "steps": []
     },
     {
+      "name": "Spooner moves",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "watch": "",
+      "updated": 1797527877,
+      "steps": [
+        {
+          "note": "Roadmap: Spooner moves ticked list marked made",
+          "at": 1797527877,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
+          "at": 1797527877,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
+          "at": 1797514605,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Game overview",
       "area": "Cutroom",
       "status": "testing",
@@ -334,5 +360,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 11:19"
+  "updated": "2026-12-17 12:31"
 }
