@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797541652,
+      "updated": 1797541797,
       "steps": [
+        {
+          "note": "Queue rules: 1 minute minimum (150 s in a level), 40 waiting starts at once, queue section after every boss",
+          "at": 1797541797,
+          "where": "Spooners game"
+        },
         {
           "note": "Before: queue rules (1 minute minimum, 40 full, queue after every boss)",
           "at": 1797541652,
@@ -18,11 +23,6 @@
         {
           "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
           "at": 1797534488,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
-          "at": 1797534089,
           "where": "Spooners game"
         }
       ]
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 15:08"
+  "updated": "2026-12-17 15:11"
 }
