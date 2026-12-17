@@ -112,8 +112,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797464304,
+      "updated": 1797467947,
       "steps": [
+        {
+          "note": "Overview: ➕ no longer says \"Song added\" for a song already in the section",
+          "at": 1797467947,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: more songs per section (POST /api/overview/more, shuffle), menu page hint",
           "at": 1797464304,
@@ -123,11 +128,6 @@
           "note": "Before: Tablet restyle one layer (keep transparent) | Increases SNAP_FRAMES and adjusts MILESTONE_EVERY in overview.py",
           "at": 1797438988,
           "where": "Cutroom"
-        },
-        {
-          "note": "Overview: Queuing up > Fishing opens the fishing pond",
-          "at": 1797437320,
-          "where": "Spooners game"
         }
       ]
     },
@@ -319,5 +319,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 17:40"
+  "updated": "2026-12-16 18:41"
 }
