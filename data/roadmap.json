@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797541652,
+      "steps": [
+        {
+          "note": "Before: queue rules (1 minute minimum, 40 full, queue after every boss)",
+          "at": 1797541652,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
+          "at": 1797534488,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
+          "at": 1797534089,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Animation",
       "area": "Cutroom",
       "status": "building",
@@ -23,32 +49,6 @@
         {
           "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
           "at": 1797527877,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797534488,
-      "steps": [
-        {
-          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
-          "at": 1797534488,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
-          "at": 1797534089,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: pond queue (wait at the pond, go in together) | Updates roadmap for raids and adds new arena features",
-          "at": 1797435711,
           "where": "Spooners game"
         }
       ]
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 14:11"
+  "updated": "2026-12-17 15:08"
 }
