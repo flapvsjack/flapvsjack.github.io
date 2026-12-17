@@ -2,6 +2,27 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
+      "watch": "",
+      "updated": 1797469716,
+      "steps": [
+        {
+          "note": "Whiteboard system removed: Inbox page, Maker Inbox folder, Puppet photo poses and Trace poses, Move Board, sketch-photo options. Parts Name ",
+          "at": 1797469716,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Adds 3D Spooner animations and audio updates",
+          "at": 1797383854,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -75,22 +96,6 @@
         {
           "note": "After: first-class pick, classes unlock as rare boss drops, class levels 1-10, Character and Shop pages, roadmap bars and dots, no class pop",
           "at": 1797434605,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "watch": "",
-      "updated": 1797383854,
-      "steps": [
-        {
-          "note": "Adds 3D Spooner animations and audio updates",
-          "at": 1797383854,
           "where": "Spooners game"
         }
       ]
@@ -324,5 +329,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 18:50"
+  "updated": "2026-12-16 19:11"
 }
