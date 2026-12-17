@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
-      "updated": 1797469716,
+      "updated": 1797475543,
       "steps": [
+        {
+          "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
+          "at": 1797475543,
+          "where": "Spooners game"
+        },
         {
           "note": "Whiteboard system removed: Inbox page, Maker Inbox folder, Puppet photo poses and Trace poses, Move Board, sketch-photo options. Parts Name ",
           "at": 1797469716,
@@ -225,8 +230,13 @@
       "statusLabel": "Done",
       "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
       "watch": "",
-      "updated": 1797474599,
+      "updated": 1797475543,
       "steps": [
+        {
+          "note": "Spooner faces batch 1: 16 expressions on the 3D Spooner (stand-ins + Ryan eyes), poses pick faces, tablet template + import",
+          "at": 1797475543,
+          "where": "Spooners game"
+        },
         {
           "note": "Tablet restyle: tick several or all layers and restyle them in one go",
           "at": 1797474599,
@@ -235,11 +245,6 @@
         {
           "note": "Tablet: SVG backdrops keep drawing past the artboard (bleed); 🖍 Restyle a layer sees it too",
           "at": 1797443723,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Fix: Maker whiteboard clean-up skips pictures with see-through parts (tablet layers came in solid black)",
-          "at": 1797440546,
           "where": "Cutroom"
         }
       ]
@@ -329,5 +334,5 @@
       }
     ]
   },
-  "updated": "2026-12-16 20:31"
+  "updated": "2026-12-16 20:49"
 }
