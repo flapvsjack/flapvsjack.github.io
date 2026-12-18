@@ -8,21 +8,21 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797624074,
+      "updated": 1797624574,
       "steps": [
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624574,
+          "where": "Spooners game"
+        },
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624573,
+          "where": "Cutroom"
+        },
         {
           "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
           "at": 1797624074,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Nightshade own level: arena pieces first (drawings\\nightshade), looks.json colours, Check own level.bat",
-          "at": 1797622225,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
-          "at": 1797612430,
           "where": "Spooners game"
         }
       ]
@@ -34,21 +34,21 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797624074,
+      "updated": 1797624574,
       "steps": [
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624574,
+          "where": "Spooners game"
+        },
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624573,
+          "where": "Cutroom"
+        },
         {
           "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
           "at": 1797624074,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Nightshade own level: arena pieces first (drawings\\nightshade), looks.json colours, Check own level.bat",
-          "at": 1797622225,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
-          "at": 1797612430,
           "where": "Spooners game"
         }
       ]
@@ -184,21 +184,21 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797624074,
+      "updated": 1797624574,
       "steps": [
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624574,
+          "where": "Spooners game"
+        },
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624573,
+          "where": "Cutroom"
+        },
         {
           "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
           "at": 1797624074,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Nightshade own level: arena pieces first (drawings\\nightshade), looks.json colours, Check own level.bat",
-          "at": 1797622225,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
-          "at": 1797612430,
           "where": "Spooners game"
         }
       ]
@@ -210,21 +210,21 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797624074,
+      "updated": 1797624574,
       "steps": [
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624574,
+          "where": "Spooners game"
+        },
+        {
+          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
+          "at": 1797624573,
+          "where": "Cutroom"
+        },
         {
           "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
           "at": 1797624074,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Nightshade own level: arena pieces first (drawings\\nightshade), looks.json colours, Check own level.bat",
-          "at": 1797622225,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
-          "at": 1797612430,
           "where": "Spooners game"
         }
       ]
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 14:03"
+  "updated": "2026-12-18 14:10"
 }
