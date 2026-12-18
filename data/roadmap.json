@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797566024,
+      "steps": [
+        {
+          "note": "Vote after a boss (VoteBoard, server next/vote, daynight vote_secs/vote_fights), Check vote.bat, docs RELEASE-DEC-1",
+          "at": 1797566024,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
+          "at": 1797564364,
+          "where": "Spooners game"
+        },
+        {
+          "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
+          "at": 1797554733,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -33,32 +59,6 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797564364,
-      "steps": [
-        {
-          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
-          "at": 1797564364,
-          "where": "Spooners game"
-        },
-        {
-          "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
-          "at": 1797554733,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before the boss gate (arena door leads to the gate stage)",
-          "at": 1797554317,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
       "updated": 1797564364,
       "steps": [
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 21:31"
+  "updated": "2026-12-17 21:56"
 }
