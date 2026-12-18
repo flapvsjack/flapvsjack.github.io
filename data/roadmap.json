@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797554733,
+      "updated": 1797564364,
       "steps": [
+        {
+          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
+          "at": 1797564364,
+          "where": "Spooners game"
+        },
         {
           "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
           "at": 1797554733,
@@ -18,11 +23,6 @@
         {
           "note": "Before the boss gate (arena door leads to the gate stage)",
           "at": 1797554317,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Level map of sections: arena door, starts at many doors, stricter level check, section template (bot 26 of 26)",
-          "at": 1797549028,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797554733,
+      "updated": 1797564364,
       "steps": [
+        {
+          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
+          "at": 1797564364,
+          "where": "Spooners game"
+        },
         {
           "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
           "at": 1797554733,
@@ -44,11 +49,6 @@
         {
           "note": "Before the boss gate (arena door leads to the gate stage)",
           "at": 1797554317,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Level map of sections: arena door, starts at many doors, stricter level check, section template (bot 26 of 26)",
-          "at": 1797549028,
           "where": "Spooners game"
         }
       ]
@@ -60,8 +60,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797554733,
+      "updated": 1797564364,
       "steps": [
+        {
+          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
+          "at": 1797564364,
+          "where": "Spooners game"
+        },
         {
           "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
           "at": 1797554733,
@@ -70,11 +75,6 @@
         {
           "note": "Before the boss gate (arena door leads to the gate stage)",
           "at": 1797554317,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before: map of sections (several doors each), arena door sends everyone to the boss",
-          "at": 1797546826,
           "where": "Spooners game"
         }
       ]
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797554733,
+      "updated": 1797564364,
       "steps": [
+        {
+          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
+          "at": 1797564364,
+          "where": "Spooners game"
+        },
         {
           "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
           "at": 1797554733,
@@ -194,11 +199,6 @@
         {
           "note": "Before the boss gate (arena door leads to the gate stage)",
           "at": 1797554317,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Level map of sections: arena door, starts at many doors, stricter level check, section template (bot 26 of 26)",
-          "at": 1797549028,
           "where": "Spooners game"
         }
       ]
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797554733,
+      "updated": 1797564364,
       "steps": [
+        {
+          "note": "Release plan for 6 April 2027 (docs/RELEASE-PLAN-1.md): 2 arenas, clans and raids after launch",
+          "at": 1797564364,
+          "where": "Spooners game"
+        },
         {
           "note": "The boss's gate: arena door leads to the gate stage with no ride, gate words on screen (level test 17 of 17)",
           "at": 1797554733,
@@ -220,11 +225,6 @@
         {
           "note": "Before the boss gate (arena door leads to the gate stage)",
           "at": 1797554317,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Level map of sections: arena door, starts at many doors, stricter level check, section template (bot 26 of 26)",
-          "at": 1797549028,
           "where": "Spooners game"
         }
       ]
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 20:26"
+  "updated": "2026-12-17 21:28"
 }
