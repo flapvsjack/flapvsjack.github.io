@@ -329,11 +329,6 @@
           "note": "Music: several songs per section take turns; each menu page plays its own section; tools/ui_check/Check music.bat",
           "at": 1797464303,
           "where": "Spooners game"
-        },
-        {
-          "note": "Music & Content autoloads, Overview content.json, section music, old build files moved to _archive",
-          "at": 1797368997,
-          "where": "Spooners game"
         }
       ]
     }
@@ -370,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 21:28"
+  "updated": "2026-12-17 21:31"
 }
