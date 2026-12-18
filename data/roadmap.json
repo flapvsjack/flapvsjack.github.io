@@ -132,22 +132,22 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797560651,
+      "updated": 1797633177,
       "steps": [
         {
-          "note": "Before the boulder push and class seals | Updates roadmap.json for clearer game overview and section tracking",
-          "at": 1797560651,
+          "note": "Overview: Fishing links to tablet\\bg_walktest.svg; VectorCraft check scripts",
+          "at": 1797633177,
           "where": "Spooners game"
         },
         {
-          "note": "The level in the queue: Overview lists Level; pond, then level, then fight (chain check passed)",
-          "at": 1797560122,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Overview: a typed section name is saved when you press Use it",
-          "at": 1797468121,
+          "note": "Overview: SVG link on every item (opens VectorCraft), make a plan, set by hand",
+          "at": 1797633176,
           "where": "Cutroom"
+        },
+        {
+          "note": "Before Overview SVG links | Fixes issues with GDQuest's non-commercial assets and implements hand-to-tool transformations",
+          "at": 1797633146,
+          "where": "Spooners game"
         }
       ]
     },
@@ -266,8 +266,13 @@
       "statusLabel": "Done",
       "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
       "watch": "",
-      "updated": 1797478111,
+      "updated": 1797633177,
       "steps": [
+        {
+          "note": "Overview: Fishing links to tablet\\bg_walktest.svg; VectorCraft check scripts",
+          "at": 1797633177,
+          "where": "Spooners game"
+        },
         {
           "note": "Tablet: restyle window removed, now Send layers to Maker",
           "at": 1797478111,
@@ -276,11 +281,6 @@
         {
           "note": "Tablet restyle: Fill inside my lines (closed outlines restyle as solid shapes), tests 27 pass",
           "at": 1797476222,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Before Tablet restyle fill-inside-lines fix (includes the other window Maker change) | Enhances layer selection and batch sending to Maker i",
-          "at": 1797476001,
           "where": "Cutroom"
         }
       ]
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 14:24"
+  "updated": "2026-12-18 16:33"
 }
