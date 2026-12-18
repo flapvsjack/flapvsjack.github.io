@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797621846,
+      "steps": [
+        {
+          "note": "Before Nightshade own level | Enhances robot player script to retry boss off-screen detection",
+          "at": 1797621846,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
+          "at": 1797612430,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
+          "at": 1797598565,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -49,32 +75,6 @@
         {
           "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
           "at": 1797598565,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797612430,
-      "steps": [
-        {
-          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
-          "at": 1797612430,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
-          "at": 1797598565,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before audit doc (AUDIT-20261218.md) | Fixes player placement at marker in boss arena during transform",
-          "at": 1797597580,
           "where": "Spooners game"
         }
       ]
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 10:47"
+  "updated": "2026-12-18 13:26"
 }
