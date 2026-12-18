@@ -132,8 +132,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797560122,
+      "updated": 1797560651,
       "steps": [
+        {
+          "note": "Before the boulder push and class seals | Updates roadmap.json for clearer game overview and section tracking",
+          "at": 1797560651,
+          "where": "Spooners game"
+        },
         {
           "note": "The level in the queue: Overview lists Level; pond, then level, then fight (chain check passed)",
           "at": 1797560122,
@@ -142,11 +147,6 @@
         {
           "note": "Overview: a typed section name is saved when you press Use it",
           "at": 1797468121,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: ➕ no longer says \"Song added\" for a song already in the section",
-          "at": 1797467947,
           "where": "Cutroom"
         }
       ]
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 20:17"
+  "updated": "2026-12-17 20:26"
 }
