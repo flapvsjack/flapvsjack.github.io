@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797624574,
+      "updated": 1797625361,
       "steps": [
+        {
+          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
+          "at": 1797625361,
+          "where": "Spooners game"
+        },
         {
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
@@ -19,11 +24,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624573,
           "where": "Cutroom"
-        },
-        {
-          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
-          "at": 1797624074,
-          "where": "Spooners game"
         }
       ]
     },
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797624574,
+      "updated": 1797625361,
       "steps": [
+        {
+          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
+          "at": 1797625361,
+          "where": "Spooners game"
+        },
         {
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
@@ -45,11 +50,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624573,
           "where": "Cutroom"
-        },
-        {
-          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
-          "at": 1797624074,
-          "where": "Spooners game"
         }
       ]
     },
@@ -60,8 +60,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797624074,
+      "updated": 1797625361,
       "steps": [
+        {
+          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
+          "at": 1797625361,
+          "where": "Spooners game"
+        },
         {
           "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
           "at": 1797624074,
@@ -70,11 +75,6 @@
         {
           "note": "Before Nightshade own level | Enhances robot player script to retry boss off-screen detection",
           "at": 1797621846,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: Ride 1 = the truck scene (nightshade_travel) in Queuing up, Blib = new starter arena blib_boss_arena.tscn; rides are Queuing up items w",
-          "at": 1797612430,
           "where": "Spooners game"
         }
       ]
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797624574,
+      "updated": 1797625361,
       "steps": [
+        {
+          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
+          "at": 1797625361,
+          "where": "Spooners game"
+        },
         {
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
@@ -195,11 +200,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624573,
           "where": "Cutroom"
-        },
-        {
-          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
-          "at": 1797624074,
-          "where": "Spooners game"
         }
       ]
     },
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797624574,
+      "updated": 1797625361,
       "steps": [
+        {
+          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
+          "at": 1797625361,
+          "where": "Spooners game"
+        },
         {
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
@@ -221,11 +226,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624573,
           "where": "Cutroom"
-        },
-        {
-          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
-          "at": 1797624074,
-          "where": "Spooners game"
         }
       ]
     },
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 14:10"
+  "updated": "2026-12-18 14:24"
 }
