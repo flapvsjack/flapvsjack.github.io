@@ -132,8 +132,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797635039,
+      "updated": 1797636813,
       "steps": [
+        {
+          "note": "Overview: Godot files list on every item (scenes, scripts, picture folders; click shows in Explorer)",
+          "at": 1797636813,
+          "where": "Cutroom"
+        },
         {
           "note": "Updates roadmap.json for clearer overview and section tracking",
           "at": 1797635039,
@@ -143,11 +148,6 @@
           "note": "Overview: canvas size and small picture under the SVG link",
           "at": 1797633615,
           "where": "Cutroom"
-        },
-        {
-          "note": "Overview: Fishing links to tablet\\bg_walktest.svg; VectorCraft check scripts",
-          "at": 1797633177,
-          "where": "Spooners game"
         }
       ]
     },
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 17:06"
+  "updated": "2026-12-18 17:33"
 }
