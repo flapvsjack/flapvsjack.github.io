@@ -132,8 +132,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797633615,
+      "updated": 1797635039,
       "steps": [
+        {
+          "note": "Updates roadmap.json for clearer overview and section tracking",
+          "at": 1797635039,
+          "where": "Spooners game"
+        },
         {
           "note": "Overview: canvas size and small picture under the SVG link",
           "at": 1797633615,
@@ -143,11 +148,6 @@
           "note": "Overview: Fishing links to tablet\\bg_walktest.svg; VectorCraft check scripts",
           "at": 1797633177,
           "where": "Spooners game"
-        },
-        {
-          "note": "Overview: SVG link on every item (opens VectorCraft), make a plan, set by hand",
-          "at": 1797633176,
-          "where": "Cutroom"
         }
       ]
     },
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 16:42"
+  "updated": "2026-12-18 17:06"
 }
