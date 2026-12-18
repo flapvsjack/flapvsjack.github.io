@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797598565,
+      "updated": 1797599097,
       "steps": [
+        {
+          "note": "The match loop is owned by the server (audit 1-6): room stops after the reward and sends everyone on, gate every match, ride only to another",
+          "at": 1797599097,
+          "where": "Spooners game"
+        },
         {
           "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
           "at": 1797598565,
@@ -18,11 +23,6 @@
         {
           "note": "Before audit doc (AUDIT-20261218.md) | Fixes player placement at marker in boss arena during transform",
           "at": 1797597580,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: place players at the marker when the boss arena loads during the transform; stage check goes through the real transform",
-          "at": 1797596328,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797598565,
+      "updated": 1797599097,
       "steps": [
+        {
+          "note": "The match loop is owned by the server (audit 1-6): room stops after the reward and sends everyone on, gate every match, ride only to another",
+          "at": 1797599097,
+          "where": "Spooners game"
+        },
         {
           "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
           "at": 1797598565,
@@ -44,11 +49,6 @@
         {
           "note": "Before audit doc (AUDIT-20261218.md) | Fixes player placement at marker in boss arena during transform",
           "at": 1797597580,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: place players at the marker when the boss arena loads during the transform; stage check goes through the real transform",
-          "at": 1797596328,
           "where": "Spooners game"
         }
       ]
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797598565,
+      "updated": 1797599097,
       "steps": [
+        {
+          "note": "The match loop is owned by the server (audit 1-6): room stops after the reward and sends everyone on, gate every match, ride only to another",
+          "at": 1797599097,
+          "where": "Spooners game"
+        },
         {
           "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
           "at": 1797598565,
@@ -194,11 +199,6 @@
         {
           "note": "Before audit doc (AUDIT-20261218.md) | Fixes player placement at marker in boss arena during transform",
           "at": 1797597580,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: place players at the marker when the boss arena loads during the transform; stage check goes through the real transform",
-          "at": 1797596328,
           "where": "Spooners game"
         }
       ]
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797598565,
+      "updated": 1797599097,
       "steps": [
+        {
+          "note": "The match loop is owned by the server (audit 1-6): room stops after the reward and sends everyone on, gate every match, ride only to another",
+          "at": 1797599097,
+          "where": "Spooners game"
+        },
         {
           "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
           "at": 1797598565,
@@ -220,11 +225,6 @@
         {
           "note": "Before audit doc (AUDIT-20261218.md) | Fixes player placement at marker in boss arena during transform",
           "at": 1797597580,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix: place players at the marker when the boss arena loads during the transform; stage check goes through the real transform",
-          "at": 1797596328,
           "where": "Spooners game"
         }
       ]
@@ -365,5 +365,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 06:57"
+  "updated": "2026-12-18 07:06"
 }
