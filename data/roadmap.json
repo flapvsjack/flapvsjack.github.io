@@ -126,6 +126,32 @@
       "steps": []
     },
     {
+      "name": "Game overview",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every part of the game with how far along it is, and the music for each screen.",
+      "watch": "",
+      "updated": 1797560122,
+      "steps": [
+        {
+          "note": "The level in the queue: Overview lists Level; pond, then level, then fight (chain check passed)",
+          "at": 1797560122,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Overview: a typed section name is saved when you press Use it",
+          "at": 1797468121,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Overview: ➕ no longer says \"Song added\" for a song already in the section",
+          "at": 1797467947,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Spooner moves",
       "area": "Spooners game",
       "status": "testing",
@@ -147,32 +173,6 @@
         {
           "note": "Roadmap: Spooner moves ticked list marked made",
           "at": 1797527877,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Game overview",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Every part of the game with how far along it is, and the music for each screen.",
-      "watch": "",
-      "updated": 1797468121,
-      "steps": [
-        {
-          "note": "Overview: a typed section name is saved when you press Use it",
-          "at": 1797468121,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: ➕ no longer says \"Song added\" for a song already in the section",
-          "at": 1797467947,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: more songs per section (POST /api/overview/more, shuffle), menu page hint",
-          "at": 1797464304,
           "where": "Cutroom"
         }
       ]
@@ -370,5 +370,5 @@
       }
     ]
   },
-  "updated": "2026-12-17 20:14"
+  "updated": "2026-12-17 20:17"
 }
