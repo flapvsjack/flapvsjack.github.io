@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797625361,
+      "updated": 1797641721,
       "steps": [
+        {
+          "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
+          "at": 1797641721,
+          "where": "Spooners game"
+        },
         {
           "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
           "at": 1797625361,
@@ -19,11 +24,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
           "where": "Spooners game"
-        },
-        {
-          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
-          "at": 1797624573,
-          "where": "Cutroom"
         }
       ]
     },
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797625361,
+      "updated": 1797641721,
       "steps": [
+        {
+          "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
+          "at": 1797641721,
+          "where": "Spooners game"
+        },
         {
           "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
           "at": 1797625361,
@@ -45,11 +50,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
           "where": "Spooners game"
-        },
-        {
-          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
-          "at": 1797624573,
-          "where": "Cutroom"
         }
       ]
     },
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797625361,
+      "updated": 1797641721,
       "steps": [
+        {
+          "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
+          "at": 1797641721,
+          "where": "Spooners game"
+        },
         {
           "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
           "at": 1797625361,
@@ -195,11 +200,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
           "where": "Spooners game"
-        },
-        {
-          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
-          "at": 1797624573,
-          "where": "Cutroom"
         }
       ]
     },
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797625361,
+      "updated": 1797641721,
       "steps": [
+        {
+          "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
+          "at": 1797641721,
+          "where": "Spooners game"
+        },
         {
           "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
           "at": 1797625361,
@@ -221,11 +226,6 @@
           "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
           "at": 1797624574,
           "where": "Spooners game"
-        },
-        {
-          "note": "VectorCraft arena plans + shared style and palettes for the arena painter",
-          "at": 1797624573,
-          "where": "Cutroom"
         }
       ]
     },
@@ -360,5 +360,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 18:50"
+  "updated": "2026-12-18 18:56"
 }
