@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797649166,
+      "updated": 1797687226,
       "steps": [
+        {
+          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
+          "at": 1797687226,
+          "where": "Spooners game"
+        },
         {
           "note": "Levels take their colours from their arena palette (Nightshade first); --level-shot; Check level palette.bat; export includes palettes",
           "at": 1797649166,
@@ -18,11 +23,6 @@
         {
           "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
           "at": 1797648976,
-          "where": "Spooners game"
-        },
-        {
-          "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
-          "at": 1797643194,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797649166,
+      "updated": 1797687226,
       "steps": [
+        {
+          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
+          "at": 1797687226,
+          "where": "Spooners game"
+        },
         {
           "note": "Levels take their colours from their arena palette (Nightshade first); --level-shot; Check level palette.bat; export includes palettes",
           "at": 1797649166,
@@ -44,11 +49,6 @@
         {
           "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
           "at": 1797648976,
-          "where": "Spooners game"
-        },
-        {
-          "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
-          "at": 1797643194,
           "where": "Spooners game"
         }
       ]
@@ -132,8 +132,13 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797685705,
+      "updated": 1797687226,
       "steps": [
+        {
+          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
+          "at": 1797687226,
+          "where": "Spooners game"
+        },
         {
           "note": "Overview: scene picker grouped by item group, show-all choice",
           "at": 1797685705,
@@ -143,11 +148,6 @@
           "note": "before: group Overview scene picker | Updates fishing pond scene in content",
           "at": 1797685647,
           "where": "Spooners game"
-        },
-        {
-          "note": "Places sheet (/places.html), Overview Ideas kind and Future places group, place endpoints",
-          "at": 1797643194,
-          "where": "Cutroom"
         }
       ]
     },
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797649166,
+      "updated": 1797687226,
       "steps": [
+        {
+          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
+          "at": 1797687226,
+          "where": "Spooners game"
+        },
         {
           "note": "Levels take their colours from their arena palette (Nightshade first); --level-shot; Check level palette.bat; export includes palettes",
           "at": 1797649166,
@@ -194,11 +199,6 @@
         {
           "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
           "at": 1797648976,
-          "where": "Spooners game"
-        },
-        {
-          "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
-          "at": 1797643194,
           "where": "Spooners game"
         }
       ]
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797649166,
+      "updated": 1797687226,
       "steps": [
+        {
+          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
+          "at": 1797687226,
+          "where": "Spooners game"
+        },
         {
           "note": "Levels take their colours from their arena palette (Nightshade first); --level-shot; Check level palette.bat; export includes palettes",
           "at": 1797649166,
@@ -220,11 +225,6 @@
         {
           "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
           "at": 1797648976,
-          "where": "Spooners game"
-        },
-        {
-          "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
-          "at": 1797643194,
           "where": "Spooners game"
         }
       ]
@@ -355,5 +355,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 07:08"
+  "updated": "2026-12-19 07:35"
 }
