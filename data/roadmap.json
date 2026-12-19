@@ -260,6 +260,22 @@
       "steps": []
     },
     {
+      "name": "Sound lab",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Make the game's music on this PC, edit it with undo and redo.",
+      "watch": "",
+      "updated": 1797688469,
+      "steps": [
+        {
+          "note": "before: new Game/Music/Build layout (workbench, checks, tabs) | Updates roadmap.json with new scene picker and content changes",
+          "at": 1797688469,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Tablet",
       "area": "Cutroom",
       "status": "done",
@@ -305,16 +321,6 @@
           "where": "Cutroom"
         }
       ]
-    },
-    {
-      "name": "Sound lab",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Make the game's music on this PC, edit it with undo and redo.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     }
   ],
   "game": {
@@ -355,5 +361,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 07:41"
+  "updated": "2026-12-19 07:56"
 }
