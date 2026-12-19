@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797643194,
+      "updated": 1797648976,
       "steps": [
+        {
+          "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
+          "at": 1797648976,
+          "where": "Spooners game"
+        },
         {
           "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
           "at": 1797643194,
@@ -18,11 +23,6 @@
         {
           "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
           "at": 1797641721,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
-          "at": 1797625361,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797643194,
+      "updated": 1797648976,
       "steps": [
+        {
+          "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
+          "at": 1797648976,
+          "where": "Spooners game"
+        },
         {
           "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
           "at": 1797643194,
@@ -44,11 +49,6 @@
         {
           "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
           "at": 1797641721,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
-          "at": 1797625361,
           "where": "Spooners game"
         }
       ]
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797643194,
+      "updated": 1797648976,
       "steps": [
+        {
+          "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
+          "at": 1797648976,
+          "where": "Spooners game"
+        },
         {
           "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
           "at": 1797643194,
@@ -194,11 +199,6 @@
         {
           "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
           "at": 1797641721,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
-          "at": 1797625361,
           "where": "Spooners game"
         }
       ]
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797643194,
+      "updated": 1797648976,
       "steps": [
+        {
+          "note": "Before levels use their arena palette | Adds new jungle temple arena files and updates roadmap",
+          "at": 1797648976,
+          "where": "Spooners game"
+        },
         {
           "note": "20 future places: palettes, scenes, places list, painter script; art follows the drawing (ArenaLook, PondView); export includes arena JSON; ",
           "at": 1797643194,
@@ -220,11 +225,6 @@
         {
           "note": "Before 20 future places | Updates fishing pond arena visuals and adds night flower color changes",
           "at": 1797641721,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
-          "at": 1797625361,
           "where": "Spooners game"
         }
       ]
@@ -355,5 +355,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 20:03"
+  "updated": "2026-12-18 20:59"
 }
