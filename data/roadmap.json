@@ -266,8 +266,13 @@
       "statusLabel": "Done",
       "note": "Make the game's music on this PC, edit it with undo and redo.",
       "watch": "",
-      "updated": 1797720942,
+      "updated": 1797721101,
       "steps": [
+        {
+          "note": "before motion smears | Updates roadmap with sound lab features and removes previous notes",
+          "at": 1797721101,
+          "where": "Spooners game"
+        },
         {
           "note": "Sound lab: sound effects (Small-SFX), variations, effect from a song part, layered recipes",
           "at": 1797720942,
@@ -277,11 +282,6 @@
           "note": "docs LAYOUT-2: new Game/Music/Build layout",
           "at": 1797689238,
           "where": "Spooners game"
-        },
-        {
-          "note": "New layout: item workbench, check cards, Test & ship, Art / Art direction tabs, stream music under Live, jobs in the tray",
-          "at": 1797689237,
-          "where": "Cutroom"
         }
       ]
     },
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 16:57"
+  "updated": "2026-12-19 17:00"
 }
