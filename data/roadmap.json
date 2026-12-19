@@ -2,54 +2,28 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "watch": "",
-      "updated": 1797721878,
-      "steps": [
-        {
-          "note": "Animate: smear frames on fast ticks (cartoon smear / motion blur / both)",
-          "at": 1797721878,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
-          "at": 1797534488,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
-          "at": 1797534089,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797687644,
+      "updated": 1797724302,
       "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: 🧩 Levels strip on arena items (levels.py arena/shot/pic/piece/edit)",
           "at": 1797687644,
           "where": "Cutroom"
-        },
-        {
-          "note": "Levels draw the arena's painted art behind them; docs LEVELS-CUTROOM-1",
-          "at": 1797687644,
-          "where": "Spooners game"
-        },
-        {
-          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
-          "at": 1797687226,
-          "where": "Spooners game"
         }
       ]
     },
@@ -60,21 +34,47 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797687644,
+      "updated": 1797724302,
       "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: 🧩 Levels strip on arena items (levels.py arena/shot/pic/piece/edit)",
           "at": 1797687644,
           "where": "Cutroom"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
+      "watch": "",
+      "updated": 1797724302,
+      "steps": [
         {
-          "note": "Levels draw the arena's painted art behind them; docs LEVELS-CUTROOM-1",
-          "at": 1797687644,
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
           "where": "Spooners game"
         },
         {
-          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
-          "at": 1797687226,
+          "note": "Animate: smear frames on fast ticks (cartoon smear / motion blur / both)",
+          "at": 1797721878,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
+          "at": 1797534488,
           "where": "Spooners game"
         }
       ]
@@ -86,8 +86,13 @@
       "statusLabel": "Building",
       "note": "Raid bosses you fight together in the Discord.",
       "watch": "",
-      "updated": 1797625361,
+      "updated": 1797724302,
       "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        },
         {
           "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
           "at": 1797625361,
@@ -96,11 +101,6 @@
         {
           "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
           "at": 1797624074,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before Nightshade own level | Enhances robot player script to retry boss off-screen detection",
-          "at": 1797621846,
           "where": "Spooners game"
         }
       ]
@@ -132,21 +132,21 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797687644,
+      "updated": 1797724302,
       "steps": [
         {
-          "note": "Overview: 🧩 Levels strip on arena items (levels.py arena/shot/pic/piece/edit)",
-          "at": 1797687644,
-          "where": "Cutroom"
-        },
-        {
-          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
-          "at": 1797687226,
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
           "where": "Spooners game"
         },
         {
-          "note": "Overview: scene picker grouped by item group, show-all choice",
-          "at": 1797685705,
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Overview: 🧩 Levels strip on arena items (levels.py arena/shot/pic/piece/edit)",
+          "at": 1797687644,
           "where": "Cutroom"
         }
       ]
@@ -184,22 +184,22 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797687644,
+      "updated": 1797724302,
       "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: 🧩 Levels strip on arena items (levels.py arena/shot/pic/piece/edit)",
           "at": 1797687644,
           "where": "Cutroom"
-        },
-        {
-          "note": "Levels draw the arena's painted art behind them; docs LEVELS-CUTROOM-1",
-          "at": 1797687644,
-          "where": "Spooners game"
-        },
-        {
-          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
-          "at": 1797687226,
-          "where": "Spooners game"
         }
       ]
     },
@@ -210,22 +210,22 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797687644,
+      "updated": 1797724302,
       "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: 🧩 Levels strip on arena items (levels.py arena/shot/pic/piece/edit)",
           "at": 1797687644,
           "where": "Cutroom"
-        },
-        {
-          "note": "Levels draw the arena's painted art behind them; docs LEVELS-CUTROOM-1",
-          "at": 1797687644,
-          "where": "Spooners game"
-        },
-        {
-          "note": "before: arena levels strip on Overview | Updates roadmap.json with new scene picker and content changes",
-          "at": 1797687226,
-          "where": "Spooners game"
         }
       ]
     },
@@ -266,8 +266,13 @@
       "statusLabel": "Done",
       "note": "Make the game's music on this PC, edit it with undo and redo.",
       "watch": "",
-      "updated": 1797721101,
+      "updated": 1797724300,
       "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
+        },
         {
           "note": "before motion smears | Updates roadmap with sound lab features and removes previous notes",
           "at": 1797721101,
@@ -277,11 +282,6 @@
           "note": "Sound lab: sound effects (Small-SFX), variations, effect from a song part, layered recipes",
           "at": 1797720942,
           "where": "Cutroom"
-        },
-        {
-          "note": "docs LAYOUT-2: new Game/Music/Build layout",
-          "at": 1797689238,
-          "where": "Spooners game"
         }
       ]
     },
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 17:12"
+  "updated": "2026-12-19 17:51"
 }
