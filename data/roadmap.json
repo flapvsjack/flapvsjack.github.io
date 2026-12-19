@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
+      "watch": "",
+      "updated": 1797721878,
+      "steps": [
+        {
+          "note": "Animate: smear frames on fast ticks (cartoon smear / motion blur / both)",
+          "at": 1797721878,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
+          "at": 1797534488,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
+          "at": 1797534089,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -75,32 +101,6 @@
         {
           "note": "Before Nightshade own level | Enhances robot player script to retry boss off-screen detection",
           "at": 1797621846,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "watch": "",
-      "updated": 1797534488,
-      "steps": [
-        {
-          "note": "Item 3 done (hooked moves: fishing pose, raid parachute pose, landing roll, victory pose, chat cheer); before Nightmare looks batch 2",
-          "at": 1797534488,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
-          "at": 1797534089,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Spooner3D big move list: 51 poses (getting about, water, air, objects, rest & social, fights), props, held things, shared bits, effects (Zzz",
-          "at": 1797527877,
           "where": "Spooners game"
         }
       ]
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 17:00"
+  "updated": "2026-12-19 17:12"
 }
