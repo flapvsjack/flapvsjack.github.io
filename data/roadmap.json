@@ -313,19 +313,8 @@
       "statusLabel": "Done",
       "note": "Make the game's music on this PC, edit it with undo and redo.",
       "watch": "",
-      "updated": 1797468592,
-      "steps": [
-        {
-          "note": "Before: Game audit + whiteboard removal | Updates roadmap and content for new sound lab features and menu sections",
-          "at": 1797468592,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Music: several songs per section take turns; each menu page plays its own section; tools/ui_check/Check music.bat",
-          "at": 1797464303,
-          "where": "Spooners game"
-        }
-      ]
+      "updated": 0,
+      "steps": []
     }
   ],
   "game": {
@@ -366,5 +355,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 19:20"
+  "updated": "2026-12-18 20:03"
 }
