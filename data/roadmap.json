@@ -300,11 +300,6 @@
           "where": "Cutroom"
         },
         {
-          "note": "Before: PLAY starts the game at once | Updates roadmap.json with new website section and minor adjustments",
-          "at": 1797458686,
-          "where": "Spooners game"
-        },
-        {
           "note": "Webpage: website publish keeps the game menu entries the website lacks (OPTIONS)",
           "at": 1797458369,
           "where": "Cutroom"
@@ -365,5 +360,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 17:33"
+  "updated": "2026-12-18 18:50"
 }
