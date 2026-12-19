@@ -132,22 +132,22 @@
       "statusLabel": "Testing",
       "note": "Every part of the game with how far along it is, and the music for each screen.",
       "watch": "",
-      "updated": 1797643194,
+      "updated": 1797685705,
       "steps": [
+        {
+          "note": "Overview: scene picker grouped by item group, show-all choice",
+          "at": 1797685705,
+          "where": "Cutroom"
+        },
+        {
+          "note": "before: group Overview scene picker | Updates fishing pond scene in content",
+          "at": 1797685647,
+          "where": "Spooners game"
+        },
         {
           "note": "Places sheet (/places.html), Overview Ideas kind and Future places group, place endpoints",
           "at": 1797643194,
           "where": "Cutroom"
-        },
-        {
-          "note": "Overview: Godot files list on every item (scenes, scripts, picture folders; click shows in Explorer)",
-          "at": 1797636813,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Updates roadmap.json for clearer overview and section tracking",
-          "at": 1797635039,
-          "where": "Spooners game"
         }
       ]
     },
@@ -355,5 +355,5 @@
       }
     ]
   },
-  "updated": "2026-12-18 21:03"
+  "updated": "2026-12-19 07:08"
 }
