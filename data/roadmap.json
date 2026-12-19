@@ -357,8 +357,14 @@
         "done": 6,
         "total": 30,
         "pct": 20
+      },
+      {
+        "name": "Future places",
+        "done": 0,
+        "total": 0,
+        "pct": 0
       }
     ]
   },
-  "updated": "2026-12-18 18:56"
+  "updated": "2026-12-18 19:05"
 }
