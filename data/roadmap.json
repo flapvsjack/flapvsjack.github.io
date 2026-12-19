@@ -266,8 +266,18 @@
       "statusLabel": "Done",
       "note": "Make the game's music on this PC, edit it with undo and redo.",
       "watch": "",
-      "updated": 1797688469,
+      "updated": 1797689238,
       "steps": [
+        {
+          "note": "docs LAYOUT-2: new Game/Music/Build layout",
+          "at": 1797689238,
+          "where": "Spooners game"
+        },
+        {
+          "note": "New layout: item workbench, check cards, Test & ship, Art / Art direction tabs, stream music under Live, jobs in the tray",
+          "at": 1797689237,
+          "where": "Cutroom"
+        },
         {
           "note": "before: new Game/Music/Build layout (workbench, checks, tabs) | Updates roadmap.json with new scene picker and content changes",
           "at": 1797688469,
@@ -361,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 07:56"
+  "updated": "2026-12-19 08:08"
 }
