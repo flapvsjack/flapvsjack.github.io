@@ -335,9 +335,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 15,
+      "done": 13,
       "total": 52,
-      "pct": 29
+      "pct": 25
     },
     "raids": {
       "done": 9,
@@ -359,9 +359,9 @@
       },
       {
         "name": "Arena",
-        "done": 6,
+        "done": 4,
         "total": 30,
-        "pct": 20
+        "pct": 13
       },
       {
         "name": "Future places",
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 20:47"
+  "updated": "2026-12-20 05:50"
 }
