@@ -28,32 +28,6 @@
       ]
     },
     {
-      "name": "Arenas & lighting",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797770886,
-      "steps": [
-        {
-          "note": "before cover stretch once | Adds detailed cover drawing and updates top drawing for Nightshade arena",
-          "at": 1797770886,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734700,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Animation",
       "area": "Cutroom",
       "status": "building",
@@ -106,24 +80,30 @@
       ]
     },
     {
-      "name": "Procdured Generated Maps",
+      "name": "Arenas & lighting",
       "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Fishing",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Mini game during queue",
-      "watch": "",
-      "updated": 0,
-      "steps": []
+      "updated": 1797770886,
+      "steps": [
+        {
+          "note": "before cover stretch once | Adds detailed cover drawing and updates top drawing for Nightshade arena",
+          "at": 1797770886,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
+          "where": "Cutroom"
+        }
+      ]
     },
     {
       "name": "Game overview",
@@ -176,6 +156,26 @@
           "where": "Cutroom"
         }
       ]
+    },
+    {
+      "name": "Procdured Generated Maps",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Fishing",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Mini game during queue",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Blib",
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-20 13:07"
+  "updated": "2026-12-20 13:08"
 }
