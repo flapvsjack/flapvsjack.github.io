@@ -8,21 +8,21 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797734092,
+      "updated": 1797734701,
       "steps": [
         {
-          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
-          "at": 1797734092,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
           "where": "Spooners game"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
           "where": "Cutroom"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
+          "at": 1797734092,
           "where": "Spooners game"
         }
       ]
@@ -34,21 +34,21 @@
       "statusLabel": "Building",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797734092,
+      "updated": 1797734701,
       "steps": [
         {
-          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
-          "at": 1797734092,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
           "where": "Spooners game"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
           "where": "Cutroom"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
+          "at": 1797734092,
           "where": "Spooners game"
         }
       ]
@@ -184,21 +184,21 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797734092,
+      "updated": 1797734701,
       "steps": [
         {
-          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
-          "at": 1797734092,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
           "where": "Spooners game"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
           "where": "Cutroom"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
+          "at": 1797734092,
           "where": "Spooners game"
         }
       ]
@@ -210,21 +210,21 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797734092,
+      "updated": 1797734701,
       "steps": [
         {
-          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
-          "at": 1797734092,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
           "where": "Spooners game"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
           "where": "Cutroom"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
+          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
+          "at": 1797734092,
           "where": "Spooners game"
         }
       ]
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-19 20:35"
+  "updated": "2026-12-19 20:47"
 }
