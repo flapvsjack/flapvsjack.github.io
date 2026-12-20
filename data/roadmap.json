@@ -250,7 +250,7 @@
       "steps": []
     },
     {
-      "name": "Riding 1-3",
+      "name": "Riding",
       "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-20 06:48"
+  "updated": "2026-12-20 13:07"
 }
