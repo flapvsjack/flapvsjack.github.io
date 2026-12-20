@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1797801872,
+      "updated": 1797803148,
       "steps": [
+        {
+          "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
+          "at": 1797803148,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds new crumbling platform body drawings for nightshade arena",
           "at": 1797801872,
@@ -18,11 +23,6 @@
         {
           "note": "before cover stretch once | Adds detailed cover drawing and updates top drawing for Nightshade arena",
           "at": 1797770886,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
           "where": "Spooners game"
         }
       ]
@@ -86,8 +86,13 @@
       "statusLabel": "Testing",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1797801872,
+      "updated": 1797803148,
       "steps": [
+        {
+          "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
+          "at": 1797803148,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds new crumbling platform body drawings for nightshade arena",
           "at": 1797801872,
@@ -96,11 +101,6 @@
         {
           "note": "before cover stretch once | Adds detailed cover drawing and updates top drawing for Nightshade arena",
           "at": 1797770886,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
           "where": "Spooners game"
         }
       ]
@@ -184,8 +184,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797801872,
+      "updated": 1797803148,
       "steps": [
+        {
+          "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
+          "at": 1797803148,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds new crumbling platform body drawings for nightshade arena",
           "at": 1797801872,
@@ -194,11 +199,6 @@
         {
           "note": "before cover stretch once | Adds detailed cover drawing and updates top drawing for Nightshade arena",
           "at": 1797770886,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
           "where": "Spooners game"
         }
       ]
@@ -210,8 +210,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797801872,
+      "updated": 1797803148,
       "steps": [
+        {
+          "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
+          "at": 1797803148,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds new crumbling platform body drawings for nightshade arena",
           "at": 1797801872,
@@ -220,11 +225,6 @@
         {
           "note": "before cover stretch once | Adds detailed cover drawing and updates top drawing for Nightshade arena",
           "at": 1797770886,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
           "where": "Spooners game"
         }
       ]
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-20 15:25"
+  "updated": "2026-12-20 15:46"
 }
