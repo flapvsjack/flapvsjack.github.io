@@ -166,13 +166,13 @@
           "where": "Spooners game"
         },
         {
-          "note": "Slap Contest + emote wheel done (server checks 10/0); item 3 hooked moves started: fishing rod pose, raid parachute pose, landing roll, vict",
-          "at": 1797534089,
-          "where": "Spooners game"
-        },
-        {
           "note": "Roadmap: Spooner moves ticked list marked made",
           "at": 1797527877,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
+          "at": 1797514605,
           "where": "Cutroom"
         }
       ]
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-20 05:50"
+  "updated": "2026-12-20 06:14"
 }
