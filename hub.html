@@ -57,6 +57,8 @@ nav.menu { display:flex; flex-direction:column; gap:12px; }
 .hero canvas.spc { position:relative; width:min(250px, 56vw); height:auto; aspect-ratio:500 / 560; cursor:pointer; }
 .hero svg.sp { position:relative; width:min(250px, 56vw); height:auto; animation:bob 3.2s ease-in-out infinite; }
 @keyframes bob { 50% { transform:translateY(-8px); } }
+.hero .sp3box { line-height:0; margin-top:-44px; }
+.hero .spooner3d { width:min(280px, 62vw); height:auto; cursor:pointer; }
 .plate { position:relative; margin-top:-6px; transform:skewX(-12deg); background:var(--white); color:#0a1a4d; border:3px solid var(--ink); box-shadow:6px 6px 0 var(--bright); padding:8px 28px; text-align:center; }
 .plate > * { transform:skewX(12deg); }
 .plate .n { font-family:Bangers, cursive; font-size:32px; letter-spacing:1.5px; line-height:1; }
@@ -244,7 +246,7 @@ footer a { color:#fff; }
 .mplay input { width:70px; accent-color:var(--cyan); flex:none; }
 @media (max-width:700px) { .mplay input { display:none; } }
 </style>
-<link rel="stylesheet" href="roadmap.css?v=a41861f9">
+<link rel="stylesheet" href="roadmap.css?v=104459de">
 </head>
 <body>
 <div class="bg" aria-hidden="true" data-bg="hub-page"></div>
@@ -263,16 +265,7 @@ footer a { color:#fff; }
   <section class="hero" aria-label="Your Spooner">
     <div class="glow" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
     <canvas id="spc" class="spc" width="500" height="560" hidden aria-label="Your Spooner" role="img"></canvas>
-    <svg class="sp" id="spSvg" role="img" aria-label="Your Spooner" viewBox="0 0 250 400">
-      <ellipse cx="125" cy="384" rx="90" ry="12" fill="#020617" opacity=".55"/>
-      <rect x="111" y="200" width="28" height="170" rx="14" fill="#dfe9ff" stroke="#0a0f1f" stroke-width="5"/>
-      <ellipse cx="125" cy="128" rx="82" ry="104" fill="#fff" stroke="#0a0f1f" stroke-width="6"/>
-      <ellipse cx="125" cy="128" rx="62" ry="82" fill="#cfe2ff"/>
-      <ellipse cx="100" cy="118" rx="13" ry="18" fill="#0a0f1f"/><ellipse cx="150" cy="118" rx="13" ry="18" fill="#0a0f1f"/>
-      <circle cx="104" cy="111" r="5" fill="#fff"/><circle cx="154" cy="111" r="5" fill="#fff"/>
-      <path d="M102 160q23 20 46 0" fill="none" stroke="#0a0f1f" stroke-width="6" stroke-linecap="round"/>
-      <path d="M58 70q-10-40 30-52" fill="none" stroke="#7fe9ff" stroke-width="5" stroke-linecap="round"/>
-    </svg>
+    <div class="sp3box" id="sp3"></div>
     <div class="plate"><div class="n" id="pname">GUEST</div><div class="r" id="prank">SIGN IN TO COLLECT COINS</div></div>
     <div class="aura"><div class="lab"><span data-t="hubp-aura-bar">AURA</span><span id="auraNext"></span></div><div class="bar"><i id="auraBar"></i></div></div>
     <article class="latest" id="latest" hidden aria-label="Latest update"></article>
@@ -298,8 +291,9 @@ footer a { color:#fff; }
   <input type="range" id="mpVol" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
 </div>
 
-<script src="roadmap.js?v=f9238e0a"></script>
-<script src="site-custom.js?v=67bdb9b2"></script>
+<script src="roadmap.js?v=ac59da19"></script>
+<script src="site-custom.js?v=c2cdb35c"></script>
+<script src="spooner-look.js?v=4ed01bb8"></script>
 <script>
 (() => {
   "use strict";
@@ -775,7 +769,10 @@ footer a { color:#fff; }
   // Cutroom › Webpage preview: changes show as you type
   addEventListener("message", ev => { if (ev.origin !== location.origin || !ev.data || ev.data.type !== "site-data") return; SITE = ev.data.data || {}; applySite(); renderMenu(); });
   // ---------------------------------------------------------------- your Spooner (Cutroom copies the Workflow export to spooners/ when you publish)
-  let SPD = null, puppet = null, spBox = null, dressKey = "";
+  // The Spooner as it looks in the game. Dressed or painted, the drawn one shows instead: that's the one on stream.
+  const look3 = SpoonerLook.make(); look3.label("Your Spooner"); $("sp3").appendChild(look3.el);
+  function show3(on) { $("sp3").hidden = !on; $("spc").hidden = on; }
+  let SPD = null, puppet = null, spBox = null, dressKey = "", dressRun = 0;
   function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   async function loadSpooners() {
     try { await loadScript("spooners/spooner-player.js?v=1f5f3add"); await loadScript("spooners/spooners-data.js?v=372993c1"); } catch (e) { return; }
@@ -793,16 +790,19 @@ footer a { color:#fff; }
     const items = new Set((SPD.items || []).map(i => i.id)), worn = Object.keys(owned).filter(id => items.has(id) && owned[id].worn !== false);
     const equipped = worn.map(item => ({ item, color: owned[item].color ? { color: owned[item].color } : null }));
     const paint = Object.fromEntries(Object.entries(look.paint || {}).map(([k, c]) => [k, { color: c }]));
+    if (!equipped.length && !Object.keys(paint).length && SpoonerLook.forBase(base)) { dressKey = ""; dressRun++; puppet = null; show3(true); return; }
+    const run = ++dressRun;
     const key = base + "|" + JSON.stringify(equipped) + JSON.stringify(paint); if (key === dressKey) return; dressKey = key;
     try {
       const p = await SpoonerPlayer.loadOutfit(SPD, { base, equipped, paint }, "spooners/");
+      if (run !== dressRun) return;
       const SP = window.SpoonerPlayer, def = p.def, clip = (def.clips || {}).idle ? "idle" : Object.keys(def.clips || {})[0], pose = SP.poseAt(def, clip, 0), W = SP.world(def, pose, null);
       let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
       for (const L of def.layers) { const g = p.images[pose[L.id].img], m = W[L.id]; if (!g || !m || L.hidden) continue; const gw = g.naturalWidth || g.width, gh = g.naturalHeight || g.height; if (!gw) continue;
         const ps = L.ps || 1, w = gw * ps, h = gh * ps, ox = -(L.px || 0) * ps, oy = -(L.py || 0) * ps;
         for (const [x, y] of [[ox, oy], [ox + w, oy], [ox, oy + h], [ox + w, oy + h]]) { const X = m[0] * x + m[2] * y + m[4], Y = m[1] * x + m[3] * y + m[5]; x0 = Math.min(x0, X); x1 = Math.max(x1, X); y0 = Math.min(y0, Y); y1 = Math.max(y1, Y); } }
       spBox = x0 > x1 ? { cx: 0, bottom: 0, w: 200, h: 200 } : { cx: (x0 + x1) / 2, bottom: y1, w: x1 - x0, h: y1 - y0 };
-      puppet = p; $("spc").hidden = false; $("spSvg").style.display = "none";
+      puppet = p; show3(false);
     } catch (e) { console.warn("Spooner didn't load", e); }
   }
   let spLast = 0;

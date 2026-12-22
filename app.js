@@ -308,7 +308,19 @@
     x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, c.width, c.height);
     sp2.puppet.draw(x, c.width / 2 - b.cx * k, c.height - 16 - b.bottom * k, k, false);
   }
+  let look3 = null;                    // the game's own 3D Spooner (spooner-look.js); another "Spooner shown" uses its drawing
   function drawSpooner() {
+    if (window.SpoonerLook && SpoonerLook.forBase((S.hub || {}).base)) {
+      if (!look3) {
+        look3 = SpoonerLook.make(); sp2.canvas = null; sp2.key = "";
+        $("spStage").innerHTML = ""; $("spStage").appendChild(look3.el);
+        const hats = $("spHats").closest(".ctl"); if (hats) hats.style.display = "none";
+      }
+      look3.colour(me.color === COLORS[0] ? "" : me.color);
+      look3.label((me.name.trim() || "Spooner") + ", your Spooner");
+      return;
+    }
+    if (look3) { look3 = null; $("spStage").innerHTML = ""; }
     if (sp2.canvas) { spDress(); return; }
     spLoad();
     const name = me.name.trim() || "Spooner";
@@ -347,6 +359,10 @@
 
   // mini hub: same menu entries as hub.html (Cutroom › Webpage › Spooners Hub menu)
   const HUB_ICON = {
+    play: "M6 11h4M8 9v4M15 12h.01M18 10h.01M17.32 5H6.68a4 4 0 0 0-3.98 3.59l-.9 7.27A2.5 2.5 0 0 0 4.28 18.7c.98 0 1.86-.6 2.22-1.5L7.5 15h9l1 2.2c.36.9 1.24 1.5 2.22 1.5a2.5 2.5 0 0 0 2.48-2.84l-.9-7.27A4 4 0 0 0 17.32 5z",
+    leaders: "M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4",
+    roadmap: "M3 12h18M6 12v-4M12 12v5M18 12v-4M4 6h4M10 19h4M16 6h4",
+    abilities: "M13 2L4 14h7l-1 8 9-12h-7z",
     raids: "M14.5 17.5L3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2",
     horde: "M12 3a7 7 0 00-7 7v3l2 2v3h3v-2h4v2h3v-3l2-2v-3a7 7 0 00-7-7zM9 11h.01M15 11h.01",
     character: "M12 12a4 4 0 100-8 4 4 0 000 8zM4 21a8 8 0 0116 0",
