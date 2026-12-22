@@ -2,6 +2,38 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Funny slaps",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
+      "watch": "",
+      "updated": 1797955477,
+      "steps": [
+        {
+          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
+          "at": 1797955477,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Daily rewards",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Daily rewards for signed-in players, shown in the game.",
+      "watch": "",
+      "updated": 1797955477,
+      "steps": [
+        {
+          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
+          "at": 1797955477,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -78,26 +110,6 @@
           "where": "Spooners game"
         }
       ]
-    },
-    {
-      "name": "Funny slaps",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Daily rewards",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Daily rewards for signed-in players, shown in the game.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     },
     {
       "name": "Spooner moves",
@@ -452,22 +464,6 @@
       ]
     },
     {
-      "name": "Classes & weapons",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
-      "watch": "",
-      "updated": 1797561952,
-      "steps": [
-        {
-          "note": "Class seals and the 4-player boulder: a level asks for random classes, each opens its seal, then the Nightmare weak point; a pushed boulder ",
-          "at": 1797561952,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Slap Contest",
       "area": "Spooners game",
       "status": "planned",
@@ -493,6 +489,16 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Mini game during queue",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Classes & weapons",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -680,5 +686,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 10:02"
+  "updated": "2026-12-22 10:06"
 }
