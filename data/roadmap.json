@@ -86,32 +86,6 @@
       ]
     },
     {
-      "name": "Raids",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797724302,
-      "steps": [
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
-          "at": 1797625361,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
-          "at": 1797624074,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Spooner moves",
       "area": "Spooners game",
       "status": "testing",
@@ -412,6 +386,32 @@
       ]
     },
     {
+      "name": "Raids",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Raid bosses you fight together in the Discord.",
+      "watch": "",
+      "updated": 1797724302,
+      "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
+          "at": 1797625361,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
+          "at": 1797624074,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "20 future places",
       "area": "Spooners game",
       "status": "planned",
@@ -686,5 +686,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 10:06"
+  "updated": "2026-12-22 10:22"
 }
