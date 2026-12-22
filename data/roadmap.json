@@ -291,6 +291,16 @@
       "steps": []
     },
     {
+      "name": "Fight feel",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Tighter, more fun fighting mechanics",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "planned",
@@ -493,16 +503,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Sign in with Discord in the game, so your coins and items follow you.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Fight feel",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Tighter, more fun fighting mechanics",
       "watch": "",
       "updated": 0,
       "steps": []
