@@ -90,6 +90,16 @@
       "steps": []
     },
     {
+      "name": "Daily rewards",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Daily rewards for signed-in players, shown in the game.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Spooner moves",
       "area": "Spooners game",
       "status": "testing",
@@ -183,6 +193,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Mini game during queue",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Controller support",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Full Xbox layout with dodge, slide, air dash, block and ground pound.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -307,11 +327,11 @@
       "steps": []
     },
     {
-      "name": "2.5D Spooners",
+      "name": "Discord sign in",
       "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
-      "note": "3D Spooners with a comic look, and a camera that swings in for ultimates.",
+      "note": "Sign in with Discord in the game, so your coins and items follow you.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -388,6 +408,36 @@
           "where": "Cutroom"
         }
       ]
+    },
+    {
+      "name": "2.5D Spooners",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "3D Spooners with a comic look, and a camera that swings in for ultimates.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Title menu",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Play, Character and Shop right from the title screen, no hub.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Chipmunk voices",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Characters talk in chipmunk voices, with pop text over their heads.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     }
   ],
   "game": {
