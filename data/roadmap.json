@@ -273,7 +273,7 @@
       ]
     },
     {
-      "name": "Procdured Generated Maps",
+      "name": "Procedurally Generated Maps",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
@@ -686,5 +686,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 10:24"
+  "updated": "2026-12-22 11:04"
 }
