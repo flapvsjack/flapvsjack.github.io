@@ -668,15 +668,15 @@
       },
       {
         "name": "Queuing up",
-        "done": 8,
+        "done": 9,
         "total": 20,
-        "pct": 40
+        "pct": 45
       },
       {
         "name": "Arena",
-        "done": 5,
+        "done": 4,
         "total": 30,
-        "pct": 17
+        "pct": 13
       },
       {
         "name": "Future places",
@@ -686,5 +686,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 11:04"
+  "updated": "2026-12-22 17:04"
 }
