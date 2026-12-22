@@ -126,6 +126,32 @@
       ]
     },
     {
+      "name": "Platform drawings",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Your own drawings on every platform in the levels, with a live preview.",
+      "watch": "",
+      "updated": 1797811548,
+      "steps": [
+        {
+          "note": "PLATFORM-ASSETS-6: Fit on every spot of the Platforms panel",
+          "at": 1797811548,
+          "where": "Cutroom"
+        },
+        {
+          "note": "PLATFORM-ASSETS-6: Fit (scatter, repeat, stretch) on top, body and underneath",
+          "at": 1797811547,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
+          "at": 1797772875,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -148,6 +174,27 @@
           "note": "LEVEL-QUEUE-2: Level back in Queuing up (after the pond), levels open on Nightshade, then gate, then arena",
           "at": 1797804300,
           "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Arena colours & depth",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Change all of an arena's colours in one place, and how its painted layers move.",
+      "watch": "",
+      "updated": 1797734701,
+      "steps": [
+        {
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
+          "where": "Cutroom"
         }
       ]
     },
@@ -178,6 +225,32 @@
       ]
     },
     {
+      "name": "Sound effects",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Make sound effects for the game in Sound lab.",
+      "watch": "",
+      "updated": 1797720943,
+      "steps": [
+        {
+          "note": "Sound effects guide, model download and test .bat files, suggestions",
+          "at": 1797720943,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Sound lab: sound effects (Small-SFX), variations, effect from a song part, layered recipes",
+          "at": 1797720942,
+          "where": "Cutroom"
+        },
+        {
+          "note": "before sound effects builder",
+          "at": 1797719650,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Procdured Generated Maps",
       "area": "Spooners game",
       "status": "testing",
@@ -203,6 +276,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Full Xbox layout with dodge, slide, air dash, block and ground pound.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Arena effects",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Smoke, sand, rain, snow, light beams and floating particles, one arena at a time.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -276,6 +359,84 @@
         {
           "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
           "at": 1797734092,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Level roads",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Each arena gets its own road of levels, and each level is its own small project.",
+      "watch": "",
+      "updated": 1797724675,
+      "steps": [
+        {
+          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
+          "at": 1797724675,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
+          "at": 1797724675,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "20 future places",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "20 new places with their own colours and scenes, ready to build on.",
+      "watch": "",
+      "updated": 1797652514,
+      "steps": [
+        {
+          "note": "Mixed palettes (per time of day, blends), palette groups, folding sections on the Places page; Nightshade level checks",
+          "at": 1797652514,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Mixed palettes (per time of day, blends), palette groups, folding sections on the Places page; Nightshade level checks",
+          "at": 1797652514,
+          "where": "Spooners game"
+        },
+        {
+          "note": "20 underwater palette candidates for Blib with backdrop and level previews (Places page)",
+          "at": 1797650346,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Match loop & arena vote",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Pond, level, gate, boss, then everyone votes for the next arena.",
+      "watch": "",
+      "updated": 1797599097,
+      "steps": [
+        {
+          "note": "The match loop is owned by the server (audit 1-6): room stops after the reward and sends everyone on, gate every match, ride only to another",
+          "at": 1797599097,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
+          "at": 1797598565,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Audit of the game loop, 18 Dec 2026 (docs/AUDIT-20261218.md): read-only, 10 findings",
+          "at": 1797597585,
           "where": "Spooners game"
         }
       ]
@@ -363,6 +524,27 @@
       ]
     },
     {
+      "name": "Motion smears",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Cartoon smear frames and motion blur on fast moves.",
+      "watch": "",
+      "updated": 1797721878,
+      "steps": [
+        {
+          "note": "Motion smears: baked smear frames, live rig smears and drawn-anim trail, check and guide",
+          "at": 1797721878,
+          "where": "Spooners game"
+        },
+        {
+          "note": "before motion smears | Updates roadmap with sound lab features and removes previous notes",
+          "at": 1797721101,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Tablet",
       "area": "Cutroom",
       "status": "done",
@@ -438,6 +620,16 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Addon lab",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Try new game add-ons in a test copy, with sliders and a live preview.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     }
   ],
   "game": {
@@ -478,5 +670,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 06:40"
+  "updated": "2026-12-22 06:42"
 }
