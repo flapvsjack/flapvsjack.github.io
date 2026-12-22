@@ -781,36 +781,3 @@ html,body{overflow-x:clip}
 .bar i{background:var(--a)}
 .yt-goal .bar i{background:#ff2a2a}
 
-/* ===== Roadmap (15 Dec 2026): filled from Cutroom › Build › Roadmap ===== */
-.rmgame{display:flex;gap:24px;flex-wrap:wrap;margin:0 0 26px}
-.rmbar{display:flex;align-items:center;gap:12px;flex:1;min-width:260px;max-width:520px}
-.rmbar .rmn{font:700 italic 18px/1 var(--display);text-transform:uppercase;white-space:nowrap}
-.rmbar .bar{flex:1;height:14px;background:rgba(255,255,255,.15);border:2px solid #fff;border-radius:0;transform:skewX(calc(-12deg * var(--slant,1)))}
-.rmbar .bar i{border-radius:0;background:#fff}
-
-/* ===== Roadmap (15 Dec 2026): four tabs, Done → Testing → Building → Planned, an arching line from each tab to the next ===== */
-.mrm-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 4px}
-.mrm-tools button{background:var(--ink);color:#fff;border:2px solid #fff;font:700 12px/1 var(--mono);letter-spacing:.12em;padding:7px 11px;cursor:pointer;transform:skewX(calc(-12deg * var(--slant,1)))}
-.mrm-tools button.on{background:#fff;color:var(--ink)}.mrm-tools .lbl{font:700 11px/1 var(--mono);letter-spacing:.18em;opacity:.8}
-.rm4{position:relative;padding-top:62px}
-.rm4-arcs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.rm4-arcs path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(2px 2px 0 var(--a-deep))}
-.rm4-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;align-items:start}
-.rm4-tab{font:700 italic 22px/1 var(--display);letter-spacing:.04em;text-transform:uppercase;padding:12px 16px;background:var(--ink);color:#fff;border:2px solid #fff;box-shadow:calc(6px * var(--depth,1)) calc(6px * var(--depth,1)) 0 var(--a-deep);transform:skewX(calc(-10deg * var(--slant,1)));display:flex;justify-content:space-between;align-items:center}
-.rm4-tab span{font:700 13px/1 var(--mono);background:#fff;color:var(--ink);padding:4px 7px}
-.rm4-col.done .rm4-tab{background:#22c55e;color:var(--ink)}.rm4-col.testing .rm4-tab{background:#ffcc33;color:var(--ink)}.rm4-col.building .rm4-tab{background:var(--a)}
-.rm4-list{display:flex;flex-direction:column;gap:12px;margin-top:16px}
-.rm4-item{position:relative;background:var(--ink);color:#fff;border:2px solid #fff;padding:11px 14px;cursor:pointer;transition:opacity .2s}
-.rm4-item.dim{opacity:.22}.rm4-item.today{border-color:#3ee6ff;box-shadow:4px 4px 0 #3ee6ff}
-.rm4-item .ar{font:700 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;opacity:.8}
-.rm4-item .new{margin-left:6px;background:#3ee6ff;color:var(--ink);padding:1px 4px}
-.rm4-item h3{margin:5px 0 4px;font:700 italic 20px/1.05 var(--display);text-transform:uppercase;text-shadow:2px 2px 0 var(--a)}
-.rm4-item p{margin:0;font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.rm4-item.open p{display:block}
-.rm4-item>small{display:block;margin-top:5px;opacity:.7;font:700 11px/1.3 var(--mono)}
-.rm4-item .watch{display:inline-block;margin-top:5px;color:#3ee6ff;font:700 12px/1 var(--mono);text-decoration:none}
-.rm4-more{margin-top:8px;background:#fff;color:var(--ink);padding:8px 12px;font-size:13px}
-.rm4-more ul{margin:0;padding-left:16px}.rm4-more li{margin:0 0 6px}.rm4-more small{opacity:.7;font-weight:700}
-.rm4-none{opacity:.6;font:700 12px/1.3 var(--mono);padding:6px 2px}
-@media (max-width:900px){.rm4{padding-top:0}.rm4-cols{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.rm4-cols{grid-template-columns:1fr}}

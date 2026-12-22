@@ -231,55 +231,9 @@ body { display:flex; flex-direction:column; min-height:100vh; } main.layout { fl
 footer { background:var(--a-deep); padding-top:18px; font-family:var(--mono); font-size:12px; }
 footer a { color:#fff; }
 
-/* ===== Roadmap (15 Dec 2026): four tabs, Done → Testing → Building → Planned, an arching line from each tab to the next ===== */
-.rm4 { position:relative; padding-top:58px; }
-.rm4-arcs { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; }
-.rm4-arcs path { fill:none; stroke:var(--white); stroke-width:4; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(2px 2px 0 var(--bright)); }
-.rm4-cols { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; align-items:start; }
-.rm4-tab { display:flex; justify-content:space-between; align-items:center; font-family:Bangers, cursive; font-size:24px; letter-spacing:2px; padding:8px 14px; background:var(--ink); color:var(--white); border:3px solid var(--white); box-shadow:5px 5px 0 var(--bright); transform:skewX(-12deg); }
-.rm4-tab span { font:800 13px/1 system-ui, sans-serif; background:var(--white); color:var(--ink); padding:3px 7px; }
-.rm4-col.done .rm4-tab { background:#22c55e; color:var(--ink); } .rm4-col.testing .rm4-tab { background:var(--gold); color:var(--ink); } .rm4-col.building .rm4-tab { background:var(--bright); }
-.rm4-list { display:flex; flex-direction:column; gap:10px; margin-top:14px; }
-.rm4-item { background:var(--white); color:#0a1a4d; border:3px solid var(--ink); box-shadow:4px 4px 0 var(--bright); padding:8px 12px; cursor:pointer; transition:opacity .2s; }
-.rm4-item.dim { opacity:.25; } .rm4-item.today { box-shadow:4px 4px 0 var(--cyan); }
-.rm4-col.done .rm4-item { background:#e9fff1; } .rm4-col.planned .rm4-item { background:#dbe9ff; }
-.rm4-item .ar { font-size:10.5px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:#1f56d6; }
-.rm4-item .new { margin-left:6px; background:var(--cyan); color:var(--ink); padding:1px 4px; }
-.rm4-item h3 { margin:2px 0 3px; font-family:Bangers, cursive; font-weight:400; font-size:22px; letter-spacing:1.5px; line-height:1; }
-.rm4-item p { margin:0; font-size:12.5px; line-height:1.25; font-weight:600; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-.rm4-item.open p { display:block; }
-.rm4-item > small { display:block; margin-top:4px; color:#4b5d87; font-weight:800; font-size:11px; }
-.rm4-item .watch { display:inline-block; margin-top:4px; font-weight:800; font-size:12px; color:#1f56d6; }
-.rm4-item .rmmore { margin:8px 0 0; width:auto; box-shadow:none; }
-.rm4-none { color:var(--pale); font-weight:800; font-size:12px; padding:4px 2px; }
-@media (max-width:900px) { .rm4 { padding-top:0; } .rm4-cols { grid-template-columns:1fr 1fr; } }
-@media (max-width:560px) { .rm4-cols { grid-template-columns:1fr; } }
-.rmtools { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:0 0 6px; }
-.rmtools button { background:var(--ink); color:var(--white); border:2px solid var(--white); font:800 12px/1 system-ui, sans-serif; letter-spacing:1.5px; padding:6px 10px; cursor:pointer; transform:skewX(-12deg); }
-.rmtools button.on { background:var(--white); color:var(--ink); }
-.rmtools .sp { flex:1; }
-.rmtools .lbl { color:var(--pale); font:800 11px/1 system-ui, sans-serif; letter-spacing:2px; }
-.rmitem.dim { opacity:.22; }
-.rmc { cursor:pointer; }
-.rmc.today { border-color:var(--cyan); box-shadow:5px 5px 0 var(--cyan); }
-.rmc .new { display:inline-block; margin-left:6px; background:var(--cyan); color:var(--ink); font-size:9.5px; padding:1px 5px; letter-spacing:1px; }
-.rmc.haswatch p { -webkit-line-clamp:2; }
-.rmc .watch { position:absolute; right:12px; bottom:8px; font-size:11px; font-weight:800; color:#1f56d6; text-decoration:none; }
-.rmc .watch:hover { text-decoration:underline; }
-.rmelbow .dot { cursor:pointer; }
-.rmlast .txt { display:none; }
-.rmitem.peek .rmlast .txt, .rmitem.open .rmlast .txt { display:block; }
-.rmmore { margin:8px 0 0 46px; width:300px; background:var(--white); color:#0a1a4d; border:3px solid var(--ink); box-shadow:4px 4px 0 var(--bright); padding:8px 12px; font-size:12.5px; font-weight:600; }
-.rmmore li { margin:0 0 6px; } .rmmore ul { margin:0; padding-left:16px; } .rmmore small { color:#4b5d87; font-weight:800; }
-.rmband { margin:8px 28px 26px; background:var(--ink); border:3px solid var(--white); box-shadow:8px 8px 0 var(--bright); padding:12px 18px 14px; }
-.rmband .rmwrap { margin-top:0; }
-.rmnav { display:flex; gap:8px; justify-content:flex-end; margin-top:10px; }
-.rmnav button { background:var(--ink); color:var(--white); border:3px solid var(--white); box-shadow:3px 3px 0 var(--bright); font:900 16px/1 system-ui, sans-serif; width:40px; height:34px; cursor:pointer; transform:skewX(-12deg); }
-.rmnav button:hover { background:var(--bright); }
-@media (prefers-reduced-motion: reduce) { .rmitem.building .rmelbow .dot { animation:none; } }
-.rmbars { display:flex; gap:18px; flex-wrap:wrap; margin-top:16px; }
-.rmbars .rb { flex:1; min-width:180px; } .rmbars .lab { display:flex; justify-content:space-between; font-weight:800; letter-spacing:1px; }
-.rmbars .bar { height:14px; margin-top:5px; background:var(--navy); border:2px solid var(--white); transform:skewX(-12deg); overflow:hidden; } .rmbars .bar i { display:block; height:100%; background:var(--white); }
+/* ===== Roadmap: the board itself is roadmap.css ===== */
+.rmband { margin:8px 28px 34px; }
+@media (max-width:700px) { .rmband { margin:8px 14px 26px; } }
 /* ===== game music player ===== */
 .mplay { position:fixed; right:18px; bottom:18px; z-index:40; display:flex; align-items:center; gap:10px; background:var(--ink); border:3px solid var(--white); box-shadow:5px 5px 0 var(--bright); padding:8px 12px; transform:skewX(-8deg); max-width:min(420px, calc(100vw - 36px)); }
 .mplay > * { transform:skewX(8deg); }
@@ -288,8 +242,9 @@ footer a { color:#fff; }
 .mplay .mt { min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-weight:800; letter-spacing:.5px; font-size:13px; }
 .mplay .mt small { display:block; color:var(--pale); font-size:10.5px; letter-spacing:1.5px; }
 .mplay input { width:70px; accent-color:var(--cyan); flex:none; }
-@media (max-width:700px) { .mplay input { display:none; } .rmc { width:200px; } }
+@media (max-width:700px) { .mplay input { display:none; } }
 </style>
+<link rel="stylesheet" href="roadmap.css?v=a41861f9">
 </head>
 <body>
 <div class="bg" aria-hidden="true" data-bg="hub-page"></div>
@@ -343,6 +298,7 @@ footer a { color:#fff; }
   <input type="range" id="mpVol" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
 </div>
 
+<script src="roadmap.js?v=f9238e0a"></script>
 <script src="site-custom.js?v=67bdb9b2"></script>
 <script>
 (() => {
@@ -510,10 +466,8 @@ footer a { color:#fff; }
     $("detail").innerHTML = `<div class="kick">${esc(e.kicker)}</div><h1>${esc(e.name)}</h1><div class="bubble">${esc(e.desc)}</div>${body}`;
   }
   // ---------------------------------------------------------------- roadmap (data/roadmap.json, kept fresh by Cutroom › Build › Roadmap)
-  // Four tabs, left to right: Done, Testing, Building, Planned, with an arching line from each tab to the next.
-  let RM = null, RMF = "ALL", RMO = "";    // area filter, the open feature
-  const RM_STAGES = [["done", "DONE"], ["testing", "TESTING"], ["building", "BUILDING"], ["planned", "PLANNED"]];
-  function rmAgo(s) { if (!s) return ""; const m = Math.round((Date.now() / 1000 - s) / 60); return m < 60 ? "just now" : m < 1440 ? Math.round(m / 60) + " h ago" : m < 2880 ? "yesterday" : Math.round(m / 1440) + " days ago"; }
+  // roadmap.js draws the board in the band under the menu; it's the same one as on the front page and in the game.
+  let RM = null;
   function roadmapHtml() {
     if (RM === null) {
       RM = false;
@@ -522,54 +476,11 @@ footer a { color:#fff; }
       return `<p class="note">Loading…</p>`;
     }
     if (!RM) return `<p class="note">Loading…</p>`;
-    const feats = (Array.isArray(RM.features) ? RM.features : []).filter(f => f && typeof f === "object"), g = RM.game || {};
-    const bars = [["spooners", "SPOONERS GAME"], ["raids", "RAIDS"]].filter(([k]) => g[k] && g[k].total)
-      .map(([k, n]) => `<div class="rb"><div class="lab"><span>${n}</span><span>${Math.round(+g[k].pct || 0)}%</span></div><div class="bar"><i style="width:${Math.max(0, Math.min(100, +g[k].pct || 0))}%"></i></div></div>`).join("");
-    const areas = [...new Set(feats.map(f => f.area).filter(Boolean))];
-    if (RMF !== "ALL" && !areas.includes(RMF)) RMF = "ALL";
-    const today = (f) => f.updated && Date.now() / 1000 - f.updated < 86400;
-    const cols = RM_STAGES.map(([k, n]) => {
-      const fs = feats.filter(f => f.status === k).sort((x, y) => (y.updated || 0) - (x.updated || 0));
-      return `<div class="rm4-col ${k}"><div class="rm4-tab">${n} <span>${fs.length}</span></div><div class="rm4-list">${fs.map(f => {
-        const s = (f.steps || [])[0], dim = RMF !== "ALL" && f.area !== RMF, open = RMO === f.name;
-        return `<div class="rm4-item${dim ? " dim" : ""}${open ? " open" : ""}${today(f) ? " today" : ""}" data-rmopen="${esc(f.name)}" role="button" tabindex="0" aria-expanded="${open}" title="Click to see all its updates">
-          <div class="ar">${esc(f.area || "")}${today(f) ? `<span class="new">TODAY</span>` : ""}</div><h3>${esc(f.name)}</h3>${f.note ? `<p>${esc(f.note)}</p>` : ""}
-          ${s ? `<small>${esc(rmAgo(s.at))}</small>` : ""}
-          ${f.watch && /^https:\/\//i.test(f.watch) ? `<a class="watch" href="${esc(f.watch)}" target="_blank" rel="noopener">▶ Watch it being built</a>` : ""}
-          ${open ? `<div class="rmmore">${(f.steps || []).length ? `<ul>${f.steps.map(x => `<li><small>${esc(rmAgo(x.at))} · ${esc(x.where || "")}</small><br>${esc(x.note)}</li>`).join("")}</ul>` : "No updates yet."}</div>` : ""}</div>`;
-      }).join("") || `<div class="rm4-none">Nothing here yet</div>`}</div></div>`;
-    }).join("");
-    const band = $("rmBand");
-    const tools = `<div class="rmtools"><span class="lbl">SHOW</span>${["ALL"].concat(areas).map(x => `<button type="button" data-rmf="${esc(x)}" class="${x === RMF ? "on" : ""}">${esc(x === "ALL" ? "ALL" : x.toUpperCase())}</button>`).join("")}</div>`;
-    band.innerHTML = feats.length ? tools + `<div class="rm4" id="rmWrap"><svg class="rm4-arcs" aria-hidden="true"></svg><div class="rm4-cols">${cols}</div></div>` : "";
-    band.hidden = !feats.length;
-    setTimeout(() => rmArcs($("rmWrap")), 0);
-    return (bars ? `<div class="rmbars">${bars}</div>` : "") + (feats.length ? `<p class="note" style="margin-top:14px">The roadmap is below ↓ (click a feature to see its updates).</p>` : `<p class="note">The roadmap fills in soon.</p>`);
+    const some = Array.isArray(RM.features) && RM.features.length > 0, band = $("rmBand");
+    band.hidden = !some;
+    if (some) setTimeout(() => { if (!band.hidden) RoadBoard.show(band, RM); }, 0);
+    return `<p class="note">${some ? "The roadmap is below ↓ (click a feature to see its updates)." : "The roadmap fills in soon."}</p>`;
   }
-  function rmArcs(w) {               // an arching line from the top of each tab to the next one, with an arrowhead
-    const svg = w && w.querySelector(".rm4-arcs"); if (!svg || w.closest("[hidden]")) return;
-    const tabs = [...w.querySelectorAll(".rm4-tab")], box = w.getBoundingClientRect();
-    const rows = new Set(tabs.map(t => Math.round(t.getBoundingClientRect().top)));
-    if (tabs.length < 2 || rows.size > 1) { svg.innerHTML = ""; return; }      // stacked on a phone: no arcs
-    svg.setAttribute("viewBox", `0 0 ${box.width} ${box.height}`);
-    let d = "";
-    for (let i = 0; i < tabs.length - 1; i++) {
-      const a = tabs[i].getBoundingClientRect(), b = tabs[i + 1].getBoundingClientRect();
-      const x1 = a.left - box.left + a.width * 0.62, x2 = b.left - box.left + b.width * 0.38, y = a.top - box.top - 2, h = Math.min(46, (x2 - x1) * 0.35);
-      d += `<path d="M${x1} ${y} Q${(x1 + x2) / 2} ${y - h * 2} ${x2} ${y}"/><path class="hd" d="M${x2 - 9} ${y - 10} L${x2} ${y} L${x2 + 3} ${y - 13}"/>`;
-    }
-    svg.innerHTML = d;
-  }
-  addEventListener("resize", () => requestAnimationFrame(() => rmArcs($("rmWrap"))));
-  function rmRedraw() { renderDetail(); }
-  document.addEventListener("click", e => {          // the roadmap's buttons: show an area, open a feature
-    if (!e.target.closest) return;
-    const f = e.target.closest("[data-rmf]"), o = e.target.closest("[data-rmopen]");
-    if (f) { RMF = f.dataset.rmf; rmRedraw(); return; }
-    if (e.target.closest(".watch")) return;
-    if (o) { RMO = RMO === o.dataset.rmopen ? "" : o.dataset.rmopen; rmRedraw(); }
-  });
-  document.addEventListener("keydown", e => { const o = e.target.closest && e.target.closest("[data-rmopen]"); if (o && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); o.click(); } });
 
   // ---------------------------------------------------------------- game music (data/music.json: the game's music list; Menu plays first)
   (function music() {

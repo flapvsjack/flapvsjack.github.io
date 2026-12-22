@@ -1,0 +1,94 @@
+/* The roadmap board on the front page and the Spooners hub (22 Dec 2026). Drawn by roadmap.js from data/roadmap.json.
+   Same look as the game's Title menu › ROADMAP (res://scripts/ui/roadmap_board.gd). The two blues follow Cutroom › Webpage. */
+.rboard{--blue:var(--a,#1787b4);--deep:var(--a-deep,#0f6a8f);--rbink:#0b2533;--neon:#3ee6ff;--soft:#d6eef8;
+  --out:cubic-bezier(.2,.8,.2,1);--pop:cubic-bezier(.3,1.7,.5,1);--rd:var(--display,"Chakra Petch",sans-serif);
+  position:relative;color:#fff;font:16px/1.4 var(--body,var(--text,"Figtree",sans-serif));text-align:left}
+.rboard *{box-sizing:border-box;min-width:0}.rboard [hidden]{display:none!important}
+.rboard button{appearance:none;font:inherit;color:inherit;background:none;border:0;border-radius:0;margin:0;padding:0;text-align:left;cursor:pointer;box-shadow:none}
+.rb-bg{position:absolute;inset:0;transform:skewX(-5.143deg);transform-origin:0 0;background:var(--rbink);box-shadow:10px 10px 0 var(--deep);overflow:hidden}
+.rb-bg::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(118deg,#0000 0 26px,#ffffff09 26px 28px)}
+.rb-bg::after{content:"";position:absolute;top:0;bottom:0;left:-260px;width:200px;background:linear-gradient(90deg,#0000,#3ee6ff17,#0000)}
+.rb-body{position:relative}
+.rb-head{display:flex;gap:16px 34px;align-items:flex-end;flex-wrap:wrap}
+.rb-show{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:600 14px/1 var(--body,var(--text,sans-serif));color:var(--soft)}
+.rboard .rb-show button{padding:0 13px;min-height:34px;font:italic 700 15px/1 var(--rd);border:2px solid #ffffff59;transform:skewX(-12deg)}
+.rboard .rb-show button:hover{background:#ffffff24}
+.rboard .rb-show button[aria-pressed=true]{background:#fff;color:var(--rbink);border-color:#fff}
+.rb-prog{position:relative;flex:1 1 230px;height:62px}
+.rb-prog span{position:absolute;left:0;top:2px;font:italic 700 18px/20px var(--rd);white-space:nowrap}
+.rb-prog em{position:absolute;left:0;top:22px;font:600 13px/16px var(--body,var(--text,sans-serif));color:var(--soft)}
+.rb-prog b{position:absolute;right:0;top:0;font:italic 700 36px/38px var(--rd);font-variant-numeric:tabular-nums}.rb-prog b small{font-size:21px}
+.rb-seg{position:absolute;left:0;right:0;bottom:0;height:16px;display:flex;gap:2px;transform:skewX(-12deg)}
+.rb-seg i{flex:1;background:#ffffff1f}.rb-seg i.y{background:var(--neon)}
+.rb-tab{height:44px;font:italic 700 21px/44px var(--rd);position:relative}
+.rb-tab::before{content:"";position:absolute;inset:0;transform:skewX(-12deg);background:var(--c);border:2px solid #fff;box-shadow:4px 4px 0 var(--deep)}
+.rb-tab.building::before{background:repeating-linear-gradient(118deg,#ffffff1f 0 12px,#0000 12px 24px),var(--c)}
+.rb-tab span,.rb-tab b{position:absolute;top:0;white-space:nowrap}.rb-tab span{left:15px}.rb-tab b{right:15px;font-size:25px}
+.rb-tab i{position:absolute;inset:2px;transform:skewX(-12deg);overflow:hidden}
+.rb-tab i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000,#ffffff8c,#0000);transform:translateX(110%)}
+.rb-link{height:3px;background:#fff;transform-origin:100% 50%;overflow:hidden}
+.rb-link::after{content:"";position:absolute;inset:0;background:var(--blue);transform:translateX(100%)}
+.rb-trunk{width:2px;background:#ffffff8c;transform:skewX(-5.143deg);transform-origin:50% 50%}
+.rboard .rb-row{display:flex;align-items:center;gap:9px;min-height:32px;padding:4px 8px 4px 12px;font:italic 700 17px/19px var(--rd);outline:0;position:relative}
+.rb-row::before{content:"";position:absolute;inset:0 2px 0 4px;transform:skewX(-12deg) scaleX(0);transform-origin:0 50%;background:#fff;box-shadow:4px 4px 0 var(--blue);transition:transform .16s var(--out)}
+.rb-row::after{content:"";position:absolute;left:-9px;width:18px;top:50%;height:2px;margin-top:-1px;background:#ffffff8c}
+.rb-row>*{position:relative;z-index:1}
+.rboard .rb-row.on{color:var(--rbink);z-index:2}.rb-row.on::before{transform:skewX(-12deg)}
+.rboard .rb-row.planned:not(.on){color:var(--soft)}
+.rb-row.dim{opacity:.22}
+.rb-row u{flex:none;text-decoration:none;font:700 11px/16px var(--mono,monospace);background:var(--neon);color:var(--rbink);padding:0 5px;margin-left:auto}
+.rb-dot{flex:none;width:18px;height:18px;overflow:visible}
+.rb-dot *{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.done .f{fill:#22c55e;stroke:#22c55e}.done .k{stroke:#0b2533}
+.testing .f{stroke:#ffcc33}.testing .k{fill:#ffcc33;animation:rb-blink 1.6s ease-in-out infinite}
+.building .f{stroke:var(--neon);stroke-dasharray:4.4 3.45;stroke-linecap:butt;transform-origin:9px 9px;animation:rb-spin 5s linear infinite}
+.planned .f{stroke:#fff}
+.on.building .f{stroke:var(--blue)}.on.planned .f{stroke:#0b2533}.on.testing .f{stroke:#c78f00}.on.testing .k{fill:#c78f00}
+@keyframes rb-blink{50%{opacity:.2}}@keyframes rb-spin{to{transform:rotate(360deg)}}
+.rboard .rb-more{font:italic 700 15px/26px var(--rd);color:var(--neon);padding:0 10px;white-space:nowrap;position:relative}
+.rboard .rb-more:hover{background:#fff;color:var(--rbink)}
+.rboard :focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+.rb-strip{color:var(--rbink);cursor:pointer;position:relative;overflow:visible}
+.rb-strip::before,.rb-strip::after{content:"";position:absolute;inset:0;transform:skewX(-5.143deg);transform-origin:0 0;background:#fff}
+.rb-strip::before{background:var(--blue);translate:6px 6px}
+.rb-in{position:relative;z-index:1;padding:13px 24px 12px 26px;min-height:104px}
+.rb-in h3{margin:0;font:italic 700 27px/32px var(--rd);text-transform:none;text-shadow:none;color:inherit;display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap}
+.rb-in h3 u{text-decoration:none;font:700 12px/22px var(--mono,monospace);padding:0 10px;background:var(--c);color:var(--t);transform:skewX(-12deg)}
+.rb-in h3 small{margin-left:auto;font:600 14px/20px var(--body,var(--text,sans-serif));color:#4f6b7a}
+.rb-in p{margin:4px 0 0;font-size:16px;line-height:22px;max-width:75ch;color:inherit;overflow-wrap:anywhere}
+.rb-act{display:flex;gap:20px;justify-content:flex-end;margin-top:2px;font:italic 700 16px/24px var(--rd)}
+.rb-act a,.rboard .rb-act button{color:var(--deep);text-decoration:none}.rb-act a:hover,.rboard .rb-act button:hover{text-decoration:underline}
+.rb-in ol{list-style:none;margin:14px 0 0;padding:0}
+.rb-in li{position:relative;padding:0 0 14px 28px;margin:0;line-height:22px;overflow-wrap:anywhere}
+.rb-in li::before{content:"";position:absolute;left:4px;top:5px;width:12px;height:12px;border-radius:50%;border:3px solid var(--blue)}
+.rb-in li:not(:last-child)::after{content:"";position:absolute;left:9px;top:19px;bottom:-4px;width:2px;background:var(--blue)}
+.rb-in li b{display:block;font:italic 700 16px/22px var(--rd);color:var(--deep)}
+.rb-swap{animation:rb-swap .24s var(--out)}@keyframes rb-swap{from{transform:translateX(26px);opacity:0}}
+/* wide: everything is placed along the panel's lean by roadmap.js */
+.rboard.wide .rb-abs{position:absolute}
+.rboard.wide .rb-body{transition:height .3s var(--out)}
+/* small: the four tabs pick which list shows, and the details open under the row you press */
+.rboard.small{margin-right:10px}
+.rboard.small .rb-bg{transform:none}
+.rboard.small .rb-body{padding:18px 16px 22px}
+.rboard.small .rb-head{margin-bottom:20px}
+.rboard.small .rb-tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin:0 4px 16px}
+.rboard.small .rb-tab{opacity:.62;width:100%}.rboard.small .rb-tab[aria-pressed=true]{opacity:1}
+.rboard.small .rb-link,.rboard.small .rb-trunk,.rboard.small .rb-row::after,.rboard.small .rb-col[hidden]{display:none}
+.rboard.small .rb-row{width:100%;min-height:44px;font-size:19px}
+.rboard.small .rb-strip{margin:6px 8px 16px 6px}.rboard.small .rb-strip::before,.rboard.small .rb-strip::after{transform:none}
+.rboard.small .rb-in{padding:12px 14px}.rboard.small .rb-in h3 small{margin-left:0;width:100%}
+/* the opening, when the board scrolls into view (pre = not seen yet) */
+.rboard.pre .rb-body{opacity:0}
+.rboard.go .rb-bg::after{animation:rb-sheen 1s .3s ease-in-out both}@keyframes rb-sheen{to{left:110%}}
+.rboard.go .rb-prog,.rboard.go .rb-show{animation:rb-up .3s var(--d,.1s) var(--out) both}@keyframes rb-up{from{transform:translateY(16px);opacity:0}}
+.rboard.go .rb-seg i{animation:rb-sg .22s var(--d) var(--pop) both}@keyframes rb-sg{from{transform:scaleY(0)}}
+.rboard.go .rb-tab{animation:rb-tb .3s var(--d) var(--pop) both}@keyframes rb-tb{from{transform:translateX(34px) scale(.9);opacity:0}}
+.rboard.go .rb-link{animation:rb-lk .16s var(--d) linear both}@keyframes rb-lk{from{scale:0 1}}
+.rboard.go .rb-trunk{animation:rb-tr .4s var(--d) var(--out) both}@keyframes rb-tr{from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}
+.rboard.go .rb-row{animation:rb-rw .26s var(--d) var(--out) backwards}@keyframes rb-rw{from{transform:translateX(-18px);opacity:0}}
+.rboard.go .rb-strip{animation:rb-up2 .34s 1.1s var(--out) both}@keyframes rb-up2{from{transform:translateY(40px);opacity:0}}
+.rboard.run .rb-tab i::after{animation:rb-sw 4.8s var(--pd) linear infinite}@keyframes rb-sw{0%{transform:translateX(110%)}16%,100%{transform:translateX(-110%)}}
+.rboard.run .rb-link::after{animation:rb-pl 4.8s var(--pd) linear infinite}@keyframes rb-pl{0%{transform:translateX(100%)}7%,100%{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.rboard *,.rboard *::before,.rboard *::after{animation:none!important;transition:none!important}}
+#roadmap .sec-h .small{color:var(--pale,#d6eef8);opacity:1}

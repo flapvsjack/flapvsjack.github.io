@@ -837,14 +837,10 @@
       main.appendChild(sec);
     });
   }
-  // Roadmap (15 Dec 2026): data/roadmap.json is kept up to date by Cutroom › Build › Roadmap by itself.
-  // Four tabs, left to right: Done, Testing, Building, Planned, with an arching line from each tab to the next.
-  // SHOW dims the other areas; click a feature to see all its updates.
-  let RM = null, RMF = "ALL", RMO = "", rmBound = false;
-  const RM_STAGES = [["done", "DONE"], ["testing", "TESTING"], ["building", "BUILDING"], ["planned", "PLANNED"]];
-  const rmAgo = (s) => { if (!s) return ""; const m = Math.round((Date.now() / 1000 - s) / 60); return m < 60 ? "just now" : m < 1440 ? Math.round(m / 60) + " h ago" : m < 2880 ? "yesterday" : Math.round(m / 1440) + " days ago"; };
+  // Roadmap: data/roadmap.json is kept up to date by Cutroom › Build › Roadmap by itself. roadmap.js draws it.
+  let RM = null;
   function renderRoadmap() {
-    const sec = $("roadmap"); if (!sec) return;
+    const sec = $("roadmap"); if (!sec || !window.RoadBoard) return;
     if (RM === null) {
       RM = false;
       fetch("data/roadmap.json?t=" + Date.now(), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null)
@@ -852,52 +848,8 @@
       return;
     }
     if (!RM) return;
-    const feats = Array.isArray(RM.features) ? RM.features : [], g = RM.game || {};
-    sec.hidden = !feats.length && !g.spooners;
-    $("rmGame").innerHTML = [["spooners", "Spooners game"], ["raids", "Raids"]].filter(([k]) => g[k] && g[k].total)
-      .map(([k, n]) => `<div class="rmbar"><span class="rmn">${esc(n)}</span><div class="bar"><i style="width:${Math.max(0, Math.min(100, +g[k].pct || 0))}%"></i></div><b>${esc(Math.round(+g[k].pct || 0))}%</b></div>`).join("");
-    const areas = [...new Set(feats.map((f) => f.area).filter(Boolean))];
-    if (RMF !== "ALL" && !areas.includes(RMF)) RMF = "ALL";
-    const today = (f) => f.updated && Date.now() / 1000 - f.updated < 86400;
-    $("rmTools").innerHTML = feats.length ? `<span class="lbl">SHOW</span>${["ALL"].concat(areas).map((x) => `<button type="button" data-rmf="${esc(x)}" class="${x === RMF ? "on" : ""}">${esc(x.toUpperCase())}</button>`).join("")}` : "";
-    const w = $("rmGrid");
-    w.innerHTML = feats.length ? `<svg class="rm4-arcs" aria-hidden="true"></svg><div class="rm4-cols">${RM_STAGES.map(([k, n]) => {
-      const fs = feats.filter((f) => f.status === k).sort((x, y) => (y.updated || 0) - (x.updated || 0));
-      return `<div class="rm4-col ${k}"><div class="rm4-tab">${n} <span>${fs.length}</span></div><div class="rm4-list">${fs.map((f) => {
-        const s = (f.steps || [])[0], dim = RMF !== "ALL" && f.area !== RMF, open = RMO === f.name;
-        return `<div class="rm4-item${dim ? " dim" : ""}${open ? " open" : ""}${today(f) ? " today" : ""}" data-rmopen="${esc(f.name)}" role="button" tabindex="0" aria-expanded="${open}" title="Click to see all its updates">
-          <div class="ar">${esc(f.area || "")}${today(f) ? `<span class="new">TODAY</span>` : ""}</div><h3>${esc(f.name)}</h3>${f.note ? `<p>${esc(f.note)}</p>` : ""}
-          ${s ? `<small>${esc(rmAgo(s.at))}</small>` : ""}
-          ${f.watch && /^https:\/\//i.test(f.watch) ? `<a class="watch" href="${esc(f.watch)}" target="_blank" rel="noopener">▶ Watch it being built</a>` : ""}
-          ${open ? `<div class="rm4-more">${(f.steps || []).length ? `<ul>${f.steps.map((x) => `<li><small>${esc(rmAgo(x.at))} · ${esc(x.where || "")}</small><br>${esc(x.note)}</li>`).join("")}</ul>` : "No updates yet."}</div>` : ""}</div>`;
-      }).join("") || `<div class="rm4-none">Nothing here yet</div>`}</div></div>`;
-    }).join("")}</div>` : `<p>The roadmap fills in soon.</p>`;
-    rmArcs(w);
-    if (!rmBound) {
-      rmBound = true;
-      sec.addEventListener("click", (e) => {
-        const f = e.target.closest("[data-rmf]"), o = e.target.closest("[data-rmopen]");
-        if (f) { RMF = f.dataset.rmf; renderRoadmap(); return; }
-        if (e.target.closest(".watch")) return;
-        if (o) { RMO = RMO === o.dataset.rmopen ? "" : o.dataset.rmopen; renderRoadmap(); }
-      });
-      sec.addEventListener("keydown", (e) => { const o = e.target.closest("[data-rmopen]"); if (o && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); o.click(); } });
-      addEventListener("resize", () => requestAnimationFrame(() => rmArcs($("rmGrid"))));
-    }
-  }
-  function rmArcs(w) {               // an arching line from the top of each tab to the next one, with an arrowhead
-    const svg = w && w.querySelector(".rm4-arcs"); if (!svg) return;
-    const tabs = [...w.querySelectorAll(".rm4-tab")], box = w.getBoundingClientRect();
-    const rows = new Set(tabs.map((t) => Math.round(t.getBoundingClientRect().top)));
-    if (tabs.length < 2 || rows.size > 1) { svg.innerHTML = ""; return; }      // stacked on a phone: no arcs
-    svg.setAttribute("viewBox", `0 0 ${box.width} ${box.height}`);
-    let d = "";
-    for (let i = 0; i < tabs.length - 1; i++) {
-      const a = tabs[i].getBoundingClientRect(), b = tabs[i + 1].getBoundingClientRect();
-      const x1 = a.left - box.left + a.width * 0.62, x2 = b.left - box.left + b.width * 0.38, y = a.top - box.top - 2, h = Math.min(46, (x2 - x1) * 0.35);
-      d += `<path d="M${x1} ${y} Q${(x1 + x2) / 2} ${y - h * 2} ${x2} ${y}"/><path class="hd" d="M${x2 - 9} ${y - 10} L${x2} ${y} L${x2 + 3} ${y - 13}"/>`;
-    }
-    svg.innerHTML = d;
+    sec.hidden = !(Array.isArray(RM.features) && RM.features.length) && !(RM.game && RM.game.spooners);
+    RoadBoard.show($("rmGrid"), RM);
   }
   function renderAbout() {
     const a = S.about || {}, sec = $("about"); if (!sec) return;
