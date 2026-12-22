@@ -307,6 +307,16 @@
       "steps": []
     },
     {
+      "name": "2.5D Spooners",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "3D Spooners with a comic look, and a camera that swings in for ultimates.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Sound lab",
       "area": "Cutroom",
       "status": "done",
@@ -418,5 +428,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 06:21"
+  "updated": "2026-12-22 06:40"
 }
