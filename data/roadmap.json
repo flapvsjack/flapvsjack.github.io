@@ -80,6 +80,32 @@
       ]
     },
     {
+      "name": "Spooner moves",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "watch": "",
+      "updated": 1797906350,
+      "steps": [
+        {
+          "note": "Moves Spooners to Godot 4.8",
+          "at": 1797906350,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Roadmap: Spooner moves ticked list marked made",
+          "at": 1797527877,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
+          "at": 1797514605,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -128,32 +154,6 @@
           "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
           "at": 1797724302,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Spooner moves",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
-      "watch": "",
-      "updated": 1797527877,
-      "steps": [
-        {
-          "note": "Roadmap: Spooner moves ticked list marked made",
-          "at": 1797527877,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
-          "at": 1797514605,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Fix no-restart reload (hotswap now replaces FastAPI include wrappers; test_hotswap.py). Removed dead code: Art lane tool, old Moves page add",
-          "at": 1797470667,
-          "where": "Cutroom"
         }
       ]
     },
@@ -371,5 +371,5 @@
       }
     ]
   },
-  "updated": "2026-12-20 16:23"
+  "updated": "2026-12-21 20:26"
 }
