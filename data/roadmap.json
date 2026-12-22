@@ -240,6 +240,43 @@
       ]
     },
     {
+      "name": "Nightmare mode",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Break the hidden weak point in a level to unlock a harder boss and a Nightmare chest.",
+      "watch": "",
+      "updated": 1797803148,
+      "steps": [
+        {
+          "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
+          "at": 1797803148,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
+          "at": 1797734092,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Classes & weapons",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
+      "watch": "",
+      "updated": 1797561952,
+      "steps": [
+        {
+          "note": "Class seals and the 4-player boulder: a level asks for random classes, each opens its seal, then the Nightmare weak point; a pushed boulder ",
+          "at": 1797561952,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Slap Contest",
       "area": "Spooners game",
       "status": "planned",
@@ -381,5 +418,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 06:20"
+  "updated": "2026-12-22 06:21"
 }
