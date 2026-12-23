@@ -289,32 +289,6 @@
       ]
     },
     {
-      "name": "Raids - Discord & Website",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Raid bosses you fight together in the Discord.",
-      "watch": "",
-      "updated": 1797724302,
-      "steps": [
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before pond paint and robot | Updates roadmap and robot player script for Nightshade boss arena",
-          "at": 1797625361,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before VectorCraft painter | Fixes roadmap and updates robot player script for Nightshade boss arena",
-          "at": 1797624074,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Sound effects",
       "area": "Cutroom",
       "status": "testing",
@@ -808,11 +782,6 @@
       "total": 52,
       "pct": 33
     },
-    "raids": {
-      "done": 9,
-      "total": 24,
-      "pct": 38
-    },
     "groups": [
       {
         "name": "Menu",
@@ -840,5 +809,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 07:53"
+  "updated": "2026-12-23 07:58"
 }
