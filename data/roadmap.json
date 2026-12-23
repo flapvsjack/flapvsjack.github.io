@@ -219,22 +219,6 @@
       ]
     },
     {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Redone emotes with new features.",
-      "watch": "",
-      "updated": 1797611531,
-      "steps": [
-        {
-          "note": "Cleanup: title crowd of 11 (emotes, two slappers), Ride 1 = truck ride scene, old drawn parts out of the menu, test scenes and clutter to th",
-          "at": 1797611531,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Slap Contest",
       "area": "Spooners game",
       "status": "testing",
@@ -250,16 +234,6 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Mini game during queue",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Fight feel",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Tighter, more fun fighting mechanics",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -570,6 +544,22 @@
       ]
     },
     {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Redone emotes with new features.",
+      "watch": "",
+      "updated": 1797611531,
+      "steps": [
+        {
+          "note": "Cleanup: title crowd of 11 (emotes, two slappers), Ride 1 = truck ride scene, old drawn parts out of the menu, test scenes and clutter to th",
+          "at": 1797611531,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "2.5D Spooners",
       "area": "Spooners game",
       "status": "done",
@@ -580,7 +570,7 @@
       "steps": []
     },
     {
-      "name": "Me",
+      "name": "Menu",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
@@ -640,6 +630,16 @@
       "steps": []
     },
     {
+      "name": "Fight feel",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Tighter, more fun fighting mechanics",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Comic look per arena",
       "area": "Spooners game",
       "status": "done",
@@ -693,5 +693,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 11:09"
+  "updated": "2026-12-23 11:12"
 }
