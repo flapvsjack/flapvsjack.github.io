@@ -163,6 +163,16 @@
       "steps": []
     },
     {
+      "name": "HUB-THEME-1",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "The hub's drawn look with themes and layers.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -622,16 +632,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Chase mode where the boss hunts the player.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "HUB-THEME-1",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "The hub's drawn look with themes and layers.",
       "watch": "",
       "updated": 0,
       "steps": []
