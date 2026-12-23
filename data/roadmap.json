@@ -470,6 +470,22 @@
       ]
     },
     {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Redone emotes with new features.",
+      "watch": "",
+      "updated": 1797611531,
+      "steps": [
+        {
+          "note": "Cleanup: title crowd of 11 (emotes, two slappers), Ride 1 = truck ride scene, old drawn parts out of the menu, test scenes and clutter to th",
+          "at": 1797611531,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Match loop & arena vote",
       "area": "Spooners game",
       "status": "planned",
@@ -708,5 +724,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 01:44"
+  "updated": "2026-12-23 07:51"
 }
