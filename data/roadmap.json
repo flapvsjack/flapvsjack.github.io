@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "HUB-WORLD-1",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A walkable social hub where players can interact and access game modes.",
+      "watch": "",
+      "updated": 1797993578,
+      "steps": [
+        {
+          "note": "HUB-WORLD-1: walkable hub from Hub_layout.svg, other players in it",
+          "at": 1797993578,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
+          "at": 1797992755,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before HUB-WORLD-1: walkable hub from Hub_layout.svg | Fixes build script and updates platform asset drawings",
+          "at": 1797992753,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Enemies",
       "area": "Cutroom",
       "status": "building",
@@ -84,6 +110,26 @@
           "where": "Cutroom"
         }
       ]
+    },
+    {
+      "name": "Nightshade's Levels",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Downhill slope and sliding vines",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Teamwork Features",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Introduces cooperative gameplay mechanics in levels.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Procedurally Generated Maps",
@@ -345,6 +391,26 @@
       "steps": []
     },
     {
+      "name": "Layered Levels",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Design for levels with three playable lanes.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Swimming",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A frog stroke with a bubble trail.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "planned",
@@ -537,6 +603,36 @@
       "steps": []
     },
     {
+      "name": "Bob the Bot's Levels",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "A tower of traps and explosions for Bob's levels.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Secrets",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Secrets show weak point, chest for all",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Chase Levels",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Chase mode where the boss hunts the player.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -684,6 +780,26 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Comic look per arena",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Apply comic look effects to specific arenas.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Spooner Motion",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Custom motion settings and sticker faces for 3D Spooners.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     }
   ],
   "game": {
@@ -724,5 +840,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 07:51"
+  "updated": "2026-12-23 07:53"
 }
