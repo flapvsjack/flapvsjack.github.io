@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1798042370,
+      "updated": 1798043221,
       "steps": [
+        {
+          "note": "START fades into the hub, vines part into the painted Nightshade arena with her intro, hub in Queuing up",
+          "at": 1798043221,
+          "where": "Spooners game"
+        },
         {
           "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
           "at": 1798042370,
@@ -18,11 +23,6 @@
         {
           "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
           "at": 1797805190,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
-          "at": 1797804956,
           "where": "Spooners game"
         }
       ]
@@ -169,8 +169,13 @@
       "statusLabel": "Testing",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1798042370,
+      "updated": 1798043221,
       "steps": [
+        {
+          "note": "START fades into the hub, vines part into the painted Nightshade arena with her intro, hub in Queuing up",
+          "at": 1798043221,
+          "where": "Spooners game"
+        },
         {
           "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
           "at": 1798042370,
@@ -179,11 +184,6 @@
         {
           "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
           "at": 1797805190,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
-          "at": 1797804956,
           "where": "Spooners game"
         }
       ]
@@ -422,8 +422,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1798042370,
+      "updated": 1798043221,
       "steps": [
+        {
+          "note": "START fades into the hub, vines part into the painted Nightshade arena with her intro, hub in Queuing up",
+          "at": 1798043221,
+          "where": "Spooners game"
+        },
         {
           "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
           "at": 1798042370,
@@ -432,11 +437,6 @@
         {
           "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
           "at": 1797805190,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
-          "at": 1797804956,
           "where": "Spooners game"
         }
       ]
@@ -448,8 +448,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1798042370,
+      "updated": 1798043221,
       "steps": [
+        {
+          "note": "START fades into the hub, vines part into the painted Nightshade arena with her intro, hub in Queuing up",
+          "at": 1798043221,
+          "where": "Spooners game"
+        },
         {
           "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
           "at": 1798042370,
@@ -458,11 +463,6 @@
         {
           "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
           "at": 1797805190,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
-          "at": 1797804956,
           "where": "Spooners game"
         }
       ]
@@ -627,14 +627,29 @@
       "steps": []
     },
     {
+      "name": "HUB-THEME-1",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "The hub's drawn look with themes and layers.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1798009120,
+      "updated": 1798043221,
       "steps": [
+        {
+          "note": "START fades into the hub, vines part into the painted Nightshade arena with her intro, hub in Queuing up",
+          "at": 1798043221,
+          "where": "Spooners game"
+        },
         {
           "note": "LAYERS-1: move, resize, reorder, copy, recolour and redraw the painted layers and the hub",
           "at": 1798009120,
@@ -643,11 +658,6 @@
         {
           "note": "LAYERS-1: move, resize, reorder, copy, recolour and redraw the painted layers and the hub",
           "at": 1798009120,
-          "where": "Spooners game"
-        },
-        {
-          "note": "HUB-CENTRE-1: the hub centre swaps between fishing, slap contest and a fire pit",
-          "at": 1797994766,
           "where": "Spooners game"
         }
       ]
@@ -829,5 +839,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 10:21"
+  "updated": "2026-12-23 10:29"
 }
