@@ -2,6 +2,53 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Nightshade",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Nightshade - Boss",
+      "watch": "",
+      "updated": 1798042370,
+      "steps": [
+        {
+          "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
+          "at": 1798042370,
+          "where": "Spooners game"
+        },
+        {
+          "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
+          "at": 1797805190,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
+          "at": 1797804956,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798041013,
+      "steps": [
+        {
+          "note": "Adds new build scripts for enemies, level types, and loot testing",
+          "at": 1798041013,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
+          "at": 1797992755,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "HUB-WORLD-1",
       "area": "Spooners game",
       "status": "building",
@@ -28,22 +75,6 @@
       ]
     },
     {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1797992755,
-      "steps": [
-        {
-          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
-          "at": 1797992755,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Daily rewards",
       "area": "Spooners game",
       "status": "building",
@@ -55,32 +86,6 @@
         {
           "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
           "at": 1797955477,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Nightshade",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Nightshade - Boss",
-      "watch": "",
-      "updated": 1797805190,
-      "steps": [
-        {
-          "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
-          "at": 1797805190,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
-          "at": 1797804956,
-          "where": "Spooners game"
-        },
-        {
-          "note": "LEVEL-QUEUE-2: Level back in Queuing up (after the pond), levels open on Nightshade, then gate, then arena",
-          "at": 1797804300,
           "where": "Spooners game"
         }
       ]
@@ -156,6 +161,32 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Arenas & lighting",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Boss arenas with day, dusk and night looks.",
+      "watch": "",
+      "updated": 1798042370,
+      "steps": [
+        {
+          "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
+          "at": 1798042370,
+          "where": "Spooners game"
+        },
+        {
+          "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
+          "at": 1797805190,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
+          "at": 1797804956,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Procedurally Generated Maps",
@@ -238,32 +269,6 @@
           "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
           "at": 1797772875,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Arenas & lighting",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Boss arenas with day, dusk and night looks.",
-      "watch": "",
-      "updated": 1797805190,
-      "steps": [
-        {
-          "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
-          "at": 1797805190,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
-          "at": 1797804956,
-          "where": "Spooners game"
-        },
-        {
-          "note": "LEVEL-QUEUE-2: Level back in Queuing up (after the pond), levels open on Nightshade, then gate, then arena",
-          "at": 1797804300,
-          "where": "Spooners game"
         }
       ]
     },
@@ -417,8 +422,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1797805190,
+      "updated": 1798042370,
       "steps": [
+        {
+          "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
+          "at": 1798042370,
+          "where": "Spooners game"
+        },
         {
           "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
           "at": 1797805190,
@@ -427,11 +437,6 @@
         {
           "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
           "at": 1797804956,
-          "where": "Spooners game"
-        },
-        {
-          "note": "LEVEL-QUEUE-2: Level back in Queuing up (after the pond), levels open on Nightshade, then gate, then arena",
-          "at": 1797804300,
           "where": "Spooners game"
         }
       ]
@@ -443,8 +448,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1797805190,
+      "updated": 1798042370,
       "steps": [
+        {
+          "note": "before start fade, painted arena after the gate | Adjusts belly slide parameters on vines for a flatter lie",
+          "at": 1798042370,
+          "where": "Spooners game"
+        },
         {
           "note": "PREVIEW-BOB-1: Bob the Bot gets levels (arena bob, clockwork palette, shared pieces)",
           "at": 1797805190,
@@ -453,11 +463,6 @@
         {
           "note": "Before PREVIEW-BOB-1 | Adjusts Nightshade arena ledge drawing and updates roadmap details",
           "at": 1797804956,
-          "where": "Spooners game"
-        },
-        {
-          "note": "LEVEL-QUEUE-2: Level back in Queuing up (after the pond), levels open on Nightshade, then gate, then arena",
-          "at": 1797804300,
           "where": "Spooners game"
         }
       ]
@@ -552,27 +557,6 @@
       ]
     },
     {
-      "name": "Match loop & arena vote",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Pond, level, gate, boss, then everyone votes for the next arena.",
-      "watch": "",
-      "updated": 1797599097,
-      "steps": [
-        {
-          "note": "The match loop is owned by the server (audit 1-6): room stops after the reward and sends everyone on, gate every match, ride only to another",
-          "at": 1797599097,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
-          "at": 1797598565,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Lunaro",
       "area": "Spooners game",
       "status": "planned",
@@ -588,6 +572,16 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Mini game during queue",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Match loop & arena vote",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Pond, level, gate, boss, then everyone votes for the next arena.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -810,7 +804,7 @@
     },
     "groups": [
       {
-        "name": "Menu",
+        "name": "Title",
         "done": 2,
         "total": 2,
         "pct": 100
@@ -835,5 +829,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 08:00"
+  "updated": "2026-12-23 10:14"
 }
