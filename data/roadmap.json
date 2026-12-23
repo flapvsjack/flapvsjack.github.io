@@ -86,16 +86,6 @@
       ]
     },
     {
-      "name": "Slap Contest",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Lounge - Spooners slap each other",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Procedurally Generated Maps",
       "area": "Spooners game",
       "status": "testing",
@@ -287,6 +277,16 @@
           "where": "Spooners game"
         }
       ]
+    },
+    {
+      "name": "Slap Contest",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Lounge - Spooners slap each other",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Fishing",
@@ -697,5 +697,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 00:37"
+  "updated": "2026-12-23 00:50"
 }
