@@ -637,6 +637,16 @@
       "steps": []
     },
     {
+      "name": "Common Loot Items",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Add common loot items like eyes, hands, feet, and color sets.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -839,5 +849,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 10:29"
+  "updated": "2026-12-23 11:00"
 }
