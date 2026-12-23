@@ -516,22 +516,22 @@
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1797994766,
+      "updated": 1798009120,
       "steps": [
+        {
+          "note": "LAYERS-1: move, resize, reorder, copy, recolour and redraw the painted layers and the hub",
+          "at": 1798009120,
+          "where": "Cutroom"
+        },
+        {
+          "note": "LAYERS-1: move, resize, reorder, copy, recolour and redraw the painted layers and the hub",
+          "at": 1798009120,
+          "where": "Spooners game"
+        },
         {
           "note": "HUB-CENTRE-1: the hub centre swaps between fishing, slap contest and a fire pit",
           "at": 1797994766,
           "where": "Spooners game"
-        },
-        {
-          "note": "HUB-WORLD-1: walkable hub from Hub_layout.svg, other players in it",
-          "at": 1797993578,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
-          "at": 1797992755,
-          "where": "Cutroom"
         }
       ]
     },
@@ -697,5 +697,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 00:50"
+  "updated": "2026-12-23 01:02"
 }
