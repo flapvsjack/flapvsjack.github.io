@@ -504,6 +504,32 @@
       "steps": []
     },
     {
+      "name": "Website",
+      "area": "Website",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "This site: the Spooners hub, schedule and community.",
+      "watch": "",
+      "updated": 1797992755,
+      "steps": [
+        {
+          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
+          "at": 1797992755,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Before HUB-WORLD-1: walkable hub from Hub_layout.svg | Fixes build script and updates platform asset drawings",
+          "at": 1797992753,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Fix no-restart reload (hotswap now replaces FastAPI include wrappers; test_hotswap.py). Removed dead code: Art lane tool, old Moves page add",
+          "at": 1797470667,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Sound lab",
       "area": "Cutroom",
       "status": "done",
@@ -572,27 +598,6 @@
         {
           "note": "Tablet restyle: Fill inside my lines (closed outlines restyle as solid shapes), tests 27 pass",
           "at": 1797476222,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Website",
-      "area": "Website",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "This site: the Spooners hub, schedule and community.",
-      "watch": "",
-      "updated": 1797470667,
-      "steps": [
-        {
-          "note": "Fix no-restart reload (hotswap now replaces FastAPI include wrappers; test_hotswap.py). Removed dead code: Art lane tool, old Moves page add",
-          "at": 1797470667,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Webpage: website publish keeps the game menu entries the website lacks (OPTIONS)",
-          "at": 1797458369,
           "where": "Cutroom"
         }
       ]
@@ -686,5 +691,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 17:04"
+  "updated": "2026-12-22 20:28"
 }
