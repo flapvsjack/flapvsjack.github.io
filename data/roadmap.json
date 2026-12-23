@@ -96,6 +96,22 @@
       "steps": []
     },
     {
+      "name": "Procedurally Generated Maps",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "",
+      "watch": "",
+      "updated": 1798007723,
+      "steps": [
+        {
+          "note": "Before LAYERS-1: editable painted layers | Adds new features and commands for the Faces and Motion labs in addonlab.py",
+          "at": 1798007723,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Spooner moves",
       "area": "Spooners game",
       "status": "testing",
@@ -271,16 +287,6 @@
           "where": "Spooners game"
         }
       ]
-    },
-    {
-      "name": "Procedurally Generated Maps",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     },
     {
       "name": "Fishing",
@@ -691,5 +697,5 @@
       }
     ]
   },
-  "updated": "2026-12-22 22:06"
+  "updated": "2026-12-23 00:37"
 }
