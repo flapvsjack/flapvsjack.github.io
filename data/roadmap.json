@@ -2,22 +2,6 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
-      "name": "Funny slaps",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
-      "watch": "",
-      "updated": 1797955477,
-      "steps": [
-        {
-          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
-          "at": 1797955477,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Daily rewards",
       "area": "Spooners game",
       "status": "building",
@@ -98,6 +82,22 @@
           "note": "Before LAYERS-1: editable painted layers | Adds new features and commands for the Faces and Motion labs in addonlab.py",
           "at": 1798007723,
           "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Funny slaps",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
+      "watch": "",
+      "updated": 1797955477,
+      "steps": [
+        {
+          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
+          "at": 1797955477,
+          "where": "Spooners game"
         }
       ]
     },
