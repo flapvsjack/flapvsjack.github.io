@@ -91,20 +91,24 @@
       ]
     },
     {
-      "name": "Bosses",
-      "area": "Cutroom",
+      "name": "Lunaro",
+      "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
-      "note": "A new page for managing boss designs.",
+      "note": "Lunaro",
       "watch": "",
-      "updated": 1797724302,
-      "steps": [
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
-        }
-      ]
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Classes & weapons",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Blib's Maze",
@@ -117,7 +121,7 @@
       "steps": []
     },
     {
-      "name": "Nightshade's Levels",
+      "name": "Rose Bosss",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
@@ -132,16 +136,6 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "Introduces cooperative gameplay mechanics in levels.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "HUB-THEME-1",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "The hub's drawn look with themes and layers.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -525,42 +519,6 @@
       ]
     },
     {
-      "name": "11 future places",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "11 new places with their own colors and scenes, ready to build on.",
-      "watch": "",
-      "updated": 1797652514,
-      "steps": [
-        {
-          "note": "Mixed palettes (per time of day, blends), palette groups, folding sections on the Places page; Nightshade level checks",
-          "at": 1797652514,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Mixed palettes (per time of day, blends), palette groups, folding sections on the Places page; Nightshade level checks",
-          "at": 1797652514,
-          "where": "Spooners game"
-        },
-        {
-          "note": "20 underwater palette candidates for Blib with backdrop and level previews (Places page)",
-          "at": 1797650346,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Lunaro",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Lunaro",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Riding",
       "area": "Spooners game",
       "status": "planned",
@@ -576,16 +534,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Pond, level, gate, boss, then everyone votes for the next arena.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Classes & weapons",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -823,5 +771,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 11:03"
+  "updated": "2026-12-23 11:06"
 }
