@@ -193,121 +193,6 @@
       ]
     },
     {
-      "name": "Funny slaps",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
-      "watch": "",
-      "updated": 1797955477,
-      "steps": [
-        {
-          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
-          "at": 1797955477,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Spooner moves",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
-      "watch": "",
-      "updated": 1797906350,
-      "steps": [
-        {
-          "note": "Moves Spooners to Godot 4.8",
-          "at": 1797906350,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Roadmap: Spooner moves ticked list marked made",
-          "at": 1797527877,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
-          "at": 1797514605,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Platform drawings",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Your own drawings on every platform in the levels, with a live preview.",
-      "watch": "",
-      "updated": 1797811548,
-      "steps": [
-        {
-          "note": "PLATFORM-ASSETS-6: Fit on every spot of the Platforms panel",
-          "at": 1797811548,
-          "where": "Cutroom"
-        },
-        {
-          "note": "PLATFORM-ASSETS-6: Fit (scatter, repeat, stretch) on top, body and underneath",
-          "at": 1797811547,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
-          "at": 1797772875,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Arena colours & depth",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Change all of an arena's colours in one place, and how its painted layers move.",
-      "watch": "",
-      "updated": 1797734701,
-      "steps": [
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734700,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Game overview",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Every part of the game with how far along it is, and the music for each screen.",
-      "watch": "",
-      "updated": 1797724675,
-      "steps": [
-        {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Sound effects",
       "area": "Cutroom",
       "status": "testing",
@@ -365,26 +250,6 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Mini game during queue",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Controller support",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Full Xbox layout with dodge, slide, air dash, block and ground pound.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Arena effects",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Smoke, sand, rain, snow, light beams and floating particles, one arena at a time.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -595,27 +460,90 @@
       ]
     },
     {
-      "name": "Sound lab",
-      "area": "Cutroom",
+      "name": "Funny slaps",
+      "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
-      "note": "Make the game's music on this PC, edit it with undo and redo.",
+      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
       "watch": "",
-      "updated": 1797724300,
+      "updated": 1797955477,
       "steps": [
         {
-          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
-          "at": 1797724300,
-          "where": "Cutroom"
-        },
+          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
+          "at": 1797955477,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Spooner moves",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "watch": "",
+      "updated": 1797906350,
+      "steps": [
         {
-          "note": "before motion smears | Updates roadmap with sound lab features and removes previous notes",
-          "at": 1797721101,
+          "note": "Moves Spooners to Godot 4.8",
+          "at": 1797906350,
           "where": "Spooners game"
         },
         {
-          "note": "Sound lab: sound effects (Small-SFX), variations, effect from a song part, layered recipes",
-          "at": 1797720942,
+          "note": "Roadmap: Spooner moves ticked list marked made",
+          "at": 1797527877,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Roadmap: tick lists on cards; Spooner moves checklist",
+          "at": 1797514605,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Platform drawings",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Your own drawings on every platform in the levels, with a live preview.",
+      "watch": "",
+      "updated": 1797811548,
+      "steps": [
+        {
+          "note": "PLATFORM-ASSETS-6: Fit on every spot of the Platforms panel",
+          "at": 1797811548,
+          "where": "Cutroom"
+        },
+        {
+          "note": "PLATFORM-ASSETS-6: Fit (scatter, repeat, stretch) on top, body and underneath",
+          "at": 1797811547,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
+          "at": 1797772875,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Arena colours & depth",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Change all of an arena's colours in one place, and how its painted layers move.",
+      "watch": "",
+      "updated": 1797734701,
+      "steps": [
+        {
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734701,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
+          "at": 1797734700,
           "where": "Cutroom"
         }
       ]
@@ -642,32 +570,6 @@
       ]
     },
     {
-      "name": "Tablet",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Draw arenas and parts in Krita on the tablet; they land in the game by themselves.",
-      "watch": "",
-      "updated": 1797633177,
-      "steps": [
-        {
-          "note": "Overview: Fishing links to tablet\\bg_walktest.svg; VectorCraft check scripts",
-          "at": 1797633177,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Tablet: restyle window removed, now Send layers to Maker",
-          "at": 1797478111,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Tablet restyle: Fill inside my lines (closed outlines restyle as solid shapes), tests 27 pass",
-          "at": 1797476222,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "2.5D Spooners",
       "area": "Spooners game",
       "status": "done",
@@ -678,7 +580,7 @@
       "steps": []
     },
     {
-      "name": "Title menu",
+      "name": "Me",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
@@ -698,11 +600,31 @@
       "steps": []
     },
     {
+      "name": "Controller support",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Full Xbox layout with dodge, slide, air dash, block and ground pound.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Chipmunk voices",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
       "note": "Characters talk in chipmunk voices, with pop text over their heads.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Arena effects",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Smoke, sand, rain, snow, light beams and floating particles, one arena at a time.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -771,5 +693,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 11:06"
+  "updated": "2026-12-23 11:09"
 }
