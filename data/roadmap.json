@@ -112,6 +112,32 @@
       ]
     },
     {
+      "name": "Bosses",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page for managing boss designs.",
+      "watch": "",
+      "updated": 1797724302,
+      "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Blib's Maze",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A rotating underwater maze level for up to 24 players.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Nightshade's Levels",
       "area": "Spooners game",
       "status": "building",
@@ -476,22 +502,6 @@
           "at": 1797724675,
           "where": "Spooners game"
         },
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Bosses",
-      "area": "Cutroom",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "A new page for managing boss designs.",
-      "watch": "",
-      "updated": 1797724302,
-      "steps": [
         {
           "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
           "at": 1797724302,
