@@ -2,6 +2,22 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1797992755,
+      "steps": [
+        {
+          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
+          "at": 1797992755,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Daily rewards",
       "area": "Spooners game",
       "status": "building",
@@ -692,5 +708,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 01:33"
+  "updated": "2026-12-23 01:44"
 }
