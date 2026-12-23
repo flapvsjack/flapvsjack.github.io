@@ -471,11 +471,6 @@
           "note": "Before the server-owned match loop (audit fixes 1-6) | Fixes player placement at marker in boss arena during transform",
           "at": 1797598565,
           "where": "Spooners game"
-        },
-        {
-          "note": "Audit of the game loop, 18 Dec 2026 (docs/AUDIT-20261218.md): read-only, 10 findings",
-          "at": 1797597585,
-          "where": "Spooners game"
         }
       ]
     },
@@ -697,5 +692,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 01:30"
+  "updated": "2026-12-23 01:33"
 }
