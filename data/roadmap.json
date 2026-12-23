@@ -484,6 +484,22 @@
       ]
     },
     {
+      "name": "Bosses",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "A new page for managing boss designs.",
+      "watch": "",
+      "updated": 1797724302,
+      "steps": [
+        {
+          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
+          "at": 1797724302,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "20 future places",
       "area": "Spooners game",
       "status": "planned",
@@ -809,5 +825,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 07:58"
+  "updated": "2026-12-23 08:00"
 }
