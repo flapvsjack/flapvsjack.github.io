@@ -87,11 +87,6 @@
           "note": "Animate: smear frames on fast ticks (cartoon smear / motion blur / both)",
           "at": 1797721878,
           "where": "Cutroom"
-        },
-        {
-          "note": "Whiteboard system removed: Inbox page, Maker Inbox folder, Puppet photo poses and Trace poses, Move Board, sketch-photo options. Parts Name ",
-          "at": 1797469716,
-          "where": "Cutroom"
         }
       ]
     },
@@ -692,5 +687,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 09:43"
+  "updated": "2026-12-24 10:11"
 }
