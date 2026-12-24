@@ -419,8 +419,13 @@
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1798043221,
+      "updated": 1798123402,
       "steps": [
+        {
+          "note": "Video reference: refuse network paths and other websites (D2)",
+          "at": 1798123402,
+          "where": "Cutroom"
+        },
         {
           "note": "START fades into the hub, vines part into the painted Nightshade arena with her intro, hub in Queuing up",
           "at": 1798043221,
@@ -430,11 +435,6 @@
           "note": "LAYERS-1: move, resize, reorder, copy, recolour and redraw the painted layers and the hub",
           "at": 1798009120,
           "where": "Cutroom"
-        },
-        {
-          "note": "LAYERS-1: move, resize, reorder, copy, recolour and redraw the painted layers and the hub",
-          "at": 1798009120,
-          "where": "Spooners game"
         }
       ]
     },
@@ -692,5 +692,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 08:37"
+  "updated": "2026-12-24 08:43"
 }
