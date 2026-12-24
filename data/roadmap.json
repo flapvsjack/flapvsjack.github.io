@@ -656,9 +656,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 20,
+      "done": 21,
       "total": 64,
-      "pct": 31
+      "pct": 33
     },
     "groups": [
       {
@@ -675,9 +675,9 @@
       },
       {
         "name": "Arena",
-        "done": 4,
+        "done": 5,
         "total": 30,
-        "pct": 13
+        "pct": 17
       },
       {
         "name": "Future places",
@@ -687,5 +687,5 @@
       }
     ]
   },
-  "updated": "2026-12-23 15:25"
+  "updated": "2026-12-23 21:38"
 }
