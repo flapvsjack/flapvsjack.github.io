@@ -516,22 +516,6 @@
       ]
     },
     {
-      "name": "Spooner moves",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
-      "watch": "",
-      "updated": 1797906350,
-      "steps": [
-        {
-          "note": "Moves Spooners to Godot 4.8",
-          "at": 1797906350,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Platform drawings",
       "area": "Cutroom",
       "status": "done",
@@ -572,6 +556,16 @@
           "where": "Cutroom"
         }
       ]
+    },
+    {
+      "name": "Spooner moves",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "2.5D Spooners",
@@ -727,5 +721,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 21:47"
+  "updated": "2026-12-24 22:06"
 }
