@@ -2,6 +2,22 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Boss Fights",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Improvements, animations, and new attacks for boss fights.",
+      "watch": "",
+      "updated": 1798158258,
+      "steps": [
+        {
+          "note": "Boss team fights: team stun, new rose attacks and finish (as built 24 Dec, docs/BOSS-TEAM-1.md)",
+          "at": 1798158258,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -151,6 +167,26 @@
       "steps": []
     },
     {
+      "name": "Loot Crafting System",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Enemy coins and crafted items system",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Platform Textures",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Add consistent texture and colouring to platforms.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -254,6 +290,36 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "A frog stroke with a bubble trail.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Loot Looks",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Visual effects for loot items like trails, aura rings, titles and motorcycles.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Slap Row",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A system for knocking down Spooners after 13 consecutive slaps.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Hologram Indicators",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Unified hologram look for various indicators.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -692,5 +758,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 19:30"
+  "updated": "2026-12-24 19:31"
 }
