@@ -367,22 +367,6 @@
       ]
     },
     {
-      "name": "Nightmare mode",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Break the hidden weak point in a level to unlock a harder boss and a Nightmare chest.",
-      "watch": "",
-      "updated": 1797803148,
-      "steps": [
-        {
-          "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
-          "at": 1797803148,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Level roads",
       "area": "Cutroom",
       "status": "planned",
@@ -419,6 +403,16 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Pond, level, gate, boss, then everyone votes for the next arena.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Nightmare mode",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Break the hidden weak point in a level to unlock a harder boss and a Nightmare chest.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -738,5 +732,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 19:52"
+  "updated": "2026-12-24 20:01"
 }
