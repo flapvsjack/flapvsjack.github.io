@@ -18,6 +18,32 @@
       ]
     },
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798141221,
+      "steps": [
+        {
+          "note": "Sounds for hits, beaten enemies and Lunaro's steals and kick-off",
+          "at": 1798141221,
+          "where": "Spooners game"
+        },
+        {
+          "note": "First sounds for Lunaro and the small enemies",
+          "at": 1798137652,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Adds new enemy attacks and behaviors in enemies.py",
+          "at": 1798122857,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -39,32 +65,6 @@
         {
           "note": "Arena looks: a failed read never wipes looks.json (D3)",
           "at": 1798124351,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798122857,
-      "steps": [
-        {
-          "note": "Adds new enemy attacks and behaviors in enemies.py",
-          "at": 1798122857,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Adds new build scripts for enemies, level types, and loot testing",
-          "at": 1798041013,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before HUB-WORLD-1 | Adds backend and frontend files for managing game enemies with new API routes and HTML views",
-          "at": 1797992755,
           "where": "Cutroom"
         }
       ]
@@ -92,13 +92,8 @@
       "statusLabel": "Building",
       "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
-      "updated": 1797724302,
+      "updated": 1797721878,
       "steps": [
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
-        },
         {
           "note": "Animate: smear frames on fast ticks (cartoon smear / motion blur / both)",
           "at": 1797721878,
@@ -235,13 +230,8 @@
       "statusLabel": "Testing",
       "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
-      "updated": 1797720943,
+      "updated": 1797720942,
       "steps": [
-        {
-          "note": "Sound effects guide, model download and test .bat files, suggestions",
-          "at": 1797720943,
-          "where": "Spooners game"
-        },
         {
           "note": "Sound lab: sound effects (Small-SFX), variations, effect from a song part, layered recipes",
           "at": 1797720942,
@@ -249,8 +239,8 @@
         },
         {
           "note": "before sound effects builder",
-          "at": 1797719650,
-          "where": "Spooners game"
+          "at": 1797719609,
+          "where": "Cutroom"
         }
       ]
     },
@@ -389,11 +379,6 @@
           "note": "Before LEVEL-DELETE-1: delete pieces from level drawings | Adds new crumbling platform body drawings for nightshade arena, changes tint in l",
           "at": 1797803148,
           "where": "Spooners game"
-        },
-        {
-          "note": "Before arena colours in the Look tab | Updates roadmap.json and expands palette checks in levelgen tool",
-          "at": 1797734092,
-          "where": "Spooners game"
         }
       ]
     },
@@ -412,14 +397,9 @@
           "where": "Cutroom"
         },
         {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Before level roads (arena projects in Overview) | Adds animation steps and smear effects for Spooners and bosses in roadmap, updates look se",
-          "at": 1797724302,
-          "where": "Spooners game"
+          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
+          "at": 1797724300,
+          "where": "Cutroom"
         }
       ]
     },
@@ -484,14 +464,35 @@
       "steps": []
     },
     {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Redone emotes with new features.",
+      "watch": "",
+      "updated": 1798148951,
+      "steps": [
+        {
+          "note": "Own sounds for the level pieces that borrowed the emotes'",
+          "at": 1798148951,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1798125382,
+      "updated": 1798142320,
       "steps": [
+        {
+          "note": "Sounds for the fishing pole, the hub's fire and the pub",
+          "at": 1798142320,
+          "where": "Spooners game"
+        },
         {
           "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
           "at": 1798125382,
@@ -500,11 +501,6 @@
         {
           "note": "Clips and captions: refuse network paths and other websites",
           "at": 1798123662,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Video reference: refuse network paths and other websites (D2)",
-          "at": 1798123402,
           "where": "Cutroom"
         }
       ]
@@ -579,38 +575,12 @@
       "statusLabel": "Done",
       "note": "Change all of an arena's colours in one place, and how its painted layers move.",
       "watch": "",
-      "updated": 1797734701,
+      "updated": 1797734700,
       "steps": [
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734701,
-          "where": "Spooners game"
-        },
         {
           "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
           "at": 1797734700,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Motion smears",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Cartoon smear frames and motion blur on fast moves.",
-      "watch": "",
-      "updated": 1797721878,
-      "steps": [
-        {
-          "note": "Motion smears: baked smear frames, live rig smears and drawn-anim trail, check and guide",
-          "at": 1797721878,
-          "where": "Spooners game"
-        },
-        {
-          "note": "before motion smears | Updates roadmap with sound lab features and removes previous notes",
-          "at": 1797721101,
-          "where": "Spooners game"
         }
       ]
     },
@@ -665,6 +635,16 @@
       "steps": []
     },
     {
+      "name": "Motion smears",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Cartoon smear frames and motion blur on fast moves.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Arena effects",
       "area": "Cutroom",
       "status": "done",
@@ -690,16 +670,6 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Tighter, more fun fighting mechanics",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Redone emotes with new features.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -768,5 +738,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 19:37"
+  "updated": "2026-12-24 19:52"
 }
