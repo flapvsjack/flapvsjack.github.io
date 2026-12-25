@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798170400,
+      "steps": [
+        {
+          "note": "Fight 1: room for 40 enemies and the director that keeps everyone busy (server half in game-next)",
+          "at": 1798170400,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Sounds for hits, beaten enemies and Lunaro's steals and kick-off",
+          "at": 1798141221,
+          "where": "Spooners game"
+        },
+        {
+          "note": "First sounds for Lunaro and the small enemies",
+          "at": 1798137652,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Boss Fights",
       "area": "Spooners game",
       "status": "building",
@@ -14,32 +40,6 @@
           "note": "Boss team fights: team stun, new rose attacks and finish (as built 24 Dec, docs/BOSS-TEAM-1.md)",
           "at": 1798158258,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798141221,
-      "steps": [
-        {
-          "note": "Sounds for hits, beaten enemies and Lunaro's steals and kick-off",
-          "at": 1798141221,
-          "where": "Spooners game"
-        },
-        {
-          "note": "First sounds for Lunaro and the small enemies",
-          "at": 1798137652,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Adds new enemy attacks and behaviors in enemies.py",
-          "at": 1798122857,
-          "where": "Cutroom"
         }
       ]
     },
@@ -546,13 +546,13 @@
           "where": "Cutroom"
         },
         {
-          "note": "PLATFORM-ASSETS-6: Fit (scatter, repeat, stretch) on top, body and underneath",
-          "at": 1797811547,
-          "where": "Spooners game"
-        },
-        {
           "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
           "at": 1797772875,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Platform cover: Fit \"Stretch once\" with the platform frame read from the drawing (PLATFORM-ASSETS-4)",
+          "at": 1797771121,
           "where": "Cutroom"
         }
       ]
@@ -727,5 +727,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 21:41"
+  "updated": "2026-12-24 21:47"
 }
