@@ -737,9 +737,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 33,
+      "done": 34,
       "total": 64,
-      "pct": 52
+      "pct": 53
     },
     "groups": [
       {
@@ -750,9 +750,9 @@
       },
       {
         "name": "Queuing up",
-        "done": 27,
+        "done": 28,
         "total": 32,
-        "pct": 84
+        "pct": 88
       },
       {
         "name": "Arena",
@@ -768,5 +768,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 19:31"
+  "updated": "2026-12-24 19:34"
 }
