@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798183981,
+      "updated": 1798223823,
       "steps": [
+        {
+          "note": "Fix batch 25 Dec 11:52: new sounds, a ring in crowds, brighter night buds, fog parts for enemies",
+          "at": 1798223823,
+          "where": "Spooners game"
+        },
         {
           "note": "Fight 2: levels that go up load fast (debris boxes), vines whole in the list, and tests with all eleven enemies",
           "at": 1798183981,
@@ -18,11 +23,6 @@
         {
           "note": "Fight 1: room for 40 enemies and the director that keeps everyone busy (server half in game-next)",
           "at": 1798170400,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Sounds for hits, beaten enemies and Lunaro's steals and kick-off",
-          "at": 1798141221,
           "where": "Spooners game"
         }
       ]
@@ -709,5 +709,5 @@
       }
     ]
   },
-  "updated": "2026-12-25 01:34"
+  "updated": "2026-12-25 12:39"
 }
