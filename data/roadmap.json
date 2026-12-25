@@ -528,11 +528,6 @@
           "note": "Moves Spooners to Godot 4.8",
           "at": 1797906350,
           "where": "Spooners game"
-        },
-        {
-          "note": "Roadmap: Spooner moves ticked list marked made",
-          "at": 1797527877,
-          "where": "Cutroom"
         }
       ]
     },
@@ -732,5 +727,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 20:01"
+  "updated": "2026-12-24 21:41"
 }
