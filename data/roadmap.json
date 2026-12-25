@@ -474,6 +474,16 @@
       "steps": []
     },
     {
+      "name": "Blib's Level Types",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Three new level types for Blib's match",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
