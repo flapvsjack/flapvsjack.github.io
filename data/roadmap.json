@@ -647,6 +647,16 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Fishing in Pub",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Fishing inside the pub without leaving",
+      "watch": "",
+      "updated": 0,
+      "steps": []
     }
   ],
   "game": {
@@ -682,5 +692,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 19:27"
+  "updated": "2026-12-24 19:30"
 }
