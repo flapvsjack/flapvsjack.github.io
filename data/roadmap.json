@@ -70,22 +70,6 @@
       ]
     },
     {
-      "name": "Daily rewards",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Daily rewards for signed-in players, shown in the game.",
-      "watch": "",
-      "updated": 1797955477,
-      "steps": [
-        {
-          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
-          "at": 1797955477,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Animation",
       "area": "Cutroom",
       "status": "building",
@@ -117,6 +101,16 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Daily rewards",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Daily rewards for signed-in players, shown in the game.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -500,22 +494,6 @@
       ]
     },
     {
-      "name": "Funny slaps",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
-      "watch": "",
-      "updated": 1797955477,
-      "steps": [
-        {
-          "note": "Adds new build scripts and roadmap entries for features like funny slaps and daily rewards",
-          "at": 1797955477,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Platform drawings",
       "area": "Cutroom",
       "status": "done",
@@ -563,6 +541,16 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Funny slaps",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -721,5 +709,5 @@
       }
     ]
   },
-  "updated": "2026-12-24 22:06"
+  "updated": "2026-12-25 00:04"
 }
