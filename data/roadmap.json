@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Road Chase",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
+      "watch": "",
+      "updated": 1798326071,
+      "steps": [
+        {
+          "note": "Merge GitHub's master (Road Chase by day or night) into fix/audit-25-dec",
+          "at": 1798326071,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Groups go to Blib, Bob and Road Chase together from the pub's console (docs/WORLDS-TOGETHER-1.md; needs game-next)",
+          "at": 1798320185,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
+          "at": 1798307626,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Enemies",
       "area": "Cutroom",
       "status": "building",
@@ -24,32 +50,6 @@
           "note": "Ryan's colouring of the butterfly and platform drawings; enemies list and roadmap brought up to date",
           "at": 1798317578,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Road Chase",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
-      "watch": "",
-      "updated": 1798320185,
-      "steps": [
-        {
-          "note": "Groups go to Blib, Bob and Road Chase together from the pub's console (docs/WORLDS-TOGETHER-1.md; needs game-next)",
-          "at": 1798320185,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
-          "at": 1798307626,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
         }
       ]
     },
@@ -382,27 +382,6 @@
       ]
     },
     {
-      "name": "Sound effects",
-      "area": "Cutroom",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Make sound effects for the game in Sound lab.",
-      "watch": "",
-      "updated": 1797720942,
-      "steps": [
-        {
-          "note": "Sound lab: sound effects (Small-SFX), variations, effect from a song part, layered recipes",
-          "at": 1797720942,
-          "where": "Cutroom"
-        },
-        {
-          "note": "before sound effects builder",
-          "at": 1797719609,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Slap Contest",
       "area": "Spooners game",
       "status": "testing",
@@ -418,6 +397,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Mini game during queue",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Sound effects",
+      "area": "Cutroom",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -871,5 +860,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 16:53"
+  "updated": "2026-12-26 17:03"
 }
