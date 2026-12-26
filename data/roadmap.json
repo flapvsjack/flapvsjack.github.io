@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798317578,
+      "steps": [
+        {
+          "note": "Ryan's colouring of the butterfly and platform drawings; enemies list and roadmap brought up to date",
+          "at": 1798317578,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Enemies list says which ones a level brings by itself; roadmap order",
+          "at": 1798307509,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Road Chase",
       "area": "Spooners game",
       "status": "building",
@@ -23,32 +49,6 @@
         {
           "note": "Merge Road Chase (4d7a63ae) into main",
           "at": 1798306083,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798307509,
-      "steps": [
-        {
-          "note": "Enemies list says which ones a level brings by itself; roadmap order",
-          "at": 1798307509,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
-          "at": 1798307259,
           "where": "Spooners game"
         }
       ]
@@ -616,6 +616,32 @@
       "steps": []
     },
     {
+      "name": "Platform drawings",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Your own drawings on every platform in the levels, with a live preview.",
+      "watch": "",
+      "updated": 1798317578,
+      "steps": [
+        {
+          "note": "Ryan's colouring of the butterfly and platform drawings; enemies list and roadmap brought up to date",
+          "at": 1798317578,
+          "where": "Spooners game"
+        },
+        {
+          "note": "PLATFORM-ASSETS-6: Fit on every spot of the Platforms panel",
+          "at": 1797811548,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
+          "at": 1797772875,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -637,32 +663,6 @@
         {
           "note": "Clips and captions: refuse network paths and other websites",
           "at": 1798123662,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Platform drawings",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Your own drawings on every platform in the levels, with a live preview.",
-      "watch": "",
-      "updated": 1797811548,
-      "steps": [
-        {
-          "note": "PLATFORM-ASSETS-6: Fit on every spot of the Platforms panel",
-          "at": 1797811548,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
-          "at": 1797772875,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Platform cover: Fit \"Stretch once\" with the platform frame read from the drawing (PLATFORM-ASSETS-4)",
-          "at": 1797771121,
           "where": "Cutroom"
         }
       ]
@@ -871,5 +871,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 13:36"
+  "updated": "2026-12-26 14:40"
 }
