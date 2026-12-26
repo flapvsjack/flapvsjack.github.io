@@ -16,14 +16,14 @@
           "where": "Spooners game"
         },
         {
-          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
-          "at": 1798251206,
+          "note": "Merge constant-fight-2: Bob's arena",
+          "at": 1798251224,
           "where": "Spooners game"
         },
         {
-          "note": "Platforms: texture presets per arena; Spoon Ink lists presets and the pub",
-          "at": 1798224016,
-          "where": "Cutroom"
+          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
+          "at": 1798251206,
+          "where": "Spooners game"
         }
       ]
     },
@@ -34,37 +34,21 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798223823,
+      "updated": 1798237448,
       "steps": [
+        {
+          "note": "Spooners and enemies on the paths further back go behind the floors in front, with its check and picture tool",
+          "at": 1798237448,
+          "where": "Spooners game"
+        },
         {
           "note": "Fix batch 25 Dec 11:52: new sounds, a ring in crowds, brighter night buds, fog parts for enemies",
           "at": 1798223823,
           "where": "Spooners game"
         },
         {
-          "note": "Fight 2: levels that go up load fast (debris boxes), vines whole in the list, and tests with all eleven enemies",
-          "at": 1798183981,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fight 1: room for 40 enemies and the director that keeps everyone busy (server half in game-next)",
-          "at": 1798170400,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Boss Fights",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Improvements, animations, and new attacks for boss fights.",
-      "watch": "",
-      "updated": 1798158258,
-      "steps": [
-        {
-          "note": "Boss team fights: team stun, new rose attacks and finish (as built 24 Dec, docs/BOSS-TEAM-1.md)",
-          "at": 1798158258,
+          "note": "WIP, never run: Spooners and enemies behind the floors in front",
+          "at": 1798221957,
           "where": "Spooners game"
         }
       ]
@@ -156,6 +140,16 @@
       "steps": []
     },
     {
+      "name": "Boss Fights",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Improvements, animations, and new attacks for boss fights.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Loot Crafting System",
       "area": "Spooners game",
       "status": "building",
@@ -190,14 +184,14 @@
           "where": "Spooners game"
         },
         {
-          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
-          "at": 1798251206,
+          "note": "Merge constant-fight-2: Bob's arena",
+          "at": 1798251224,
           "where": "Spooners game"
         },
         {
-          "note": "Platforms: texture presets per arena; Spoon Ink lists presets and the pub",
-          "at": 1798224016,
-          "where": "Cutroom"
+          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
+          "at": 1798251206,
+          "where": "Spooners game"
         }
       ]
     },
@@ -323,14 +317,14 @@
           "where": "Spooners game"
         },
         {
-          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
-          "at": 1798251206,
+          "note": "Merge constant-fight-2: Bob's arena",
+          "at": 1798251224,
           "where": "Spooners game"
         },
         {
-          "note": "Platforms: texture presets per arena; Spoon Ink lists presets and the pub",
-          "at": 1798224016,
-          "where": "Cutroom"
+          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
+          "at": 1798251206,
+          "where": "Spooners game"
         }
       ]
     },
@@ -349,14 +343,14 @@
           "where": "Spooners game"
         },
         {
-          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
-          "at": 1798251206,
+          "note": "Merge constant-fight-2: Bob's arena",
+          "at": 1798251224,
           "where": "Spooners game"
         },
         {
-          "note": "Platforms: texture presets per arena; Spoon Ink lists presets and the pub",
-          "at": 1798224016,
-          "where": "Cutroom"
+          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
+          "at": 1798251206,
+          "where": "Spooners game"
         }
       ]
     },
@@ -452,35 +446,14 @@
       "steps": []
     },
     {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Redone emotes with new features.",
-      "watch": "",
-      "updated": 1798148951,
-      "steps": [
-        {
-          "note": "Own sounds for the level pieces that borrowed the emotes'",
-          "at": 1798148951,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Website",
       "area": "Website",
       "status": "done",
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1798142320,
+      "updated": 1798125382,
       "steps": [
-        {
-          "note": "Sounds for the fishing pole, the hub's fire and the pub",
-          "at": 1798142320,
-          "where": "Spooners game"
-        },
         {
           "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
           "at": 1798125382,
@@ -489,6 +462,11 @@
         {
           "note": "Clips and captions: refuse network paths and other websites",
           "at": 1798123662,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Video reference: refuse network paths and other websites (D2)",
+          "at": 1798123402,
           "where": "Cutroom"
         }
       ]
@@ -646,6 +624,16 @@
       "steps": []
     },
     {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Redone emotes with new features.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Comic look per arena",
       "area": "Spooners game",
       "status": "done",
@@ -709,5 +697,5 @@
       }
     ]
   },
-  "updated": "2026-12-25 22:30"
+  "updated": "2026-12-25 22:45"
 }
