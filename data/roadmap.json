@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Road Chase",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
+      "watch": "",
+      "updated": 1798307626,
+      "steps": [
+        {
+          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
+          "at": 1798307626,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Merge Road Chase (4d7a63ae) into main",
+          "at": 1798306083,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Enemies",
       "area": "Cutroom",
       "status": "building",
@@ -50,32 +76,6 @@
           "note": "Overview list: Levels hold arenas and levels together, future places and Cait Sith taken off, Bob's rooms linked",
           "at": 1798296656,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Road Chase",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
-      "watch": "",
-      "updated": 1798307508,
-      "steps": [
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Merge Road Chase (4d7a63ae) into main",
-          "at": 1798306083,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Overview: Road Chase plays by day or by night from its card, and is in the scene picker",
-          "at": 1798305779,
-          "where": "Cutroom"
         }
       ]
     },
@@ -282,6 +282,32 @@
       "steps": []
     },
     {
+      "name": "Rock monster",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Nightshade's mid boss: a heap of living rock that stomps and throws boulders. Beat it for a chance at its own chest.",
+      "watch": "",
+      "updated": 1798307626,
+      "steps": [
+        {
+          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
+          "at": 1798307626,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Updates rock monster enemy art details and timestamp",
+          "at": 1798305645,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -303,27 +329,6 @@
         {
           "note": "Overview list: Levels hold arenas and levels together, future places and Cait Sith taken off, Bob's rooms linked",
           "at": 1798296656,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Rock monster",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Nightshade's mid boss: a heap of living rock that stomps and throws boulders. Beat it for a chance at its own chest.",
-      "watch": "",
-      "updated": 1798307508,
-      "steps": [
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Updates rock monster enemy art details and timestamp",
-          "at": 1798305645,
           "where": "Spooners game"
         }
       ]
@@ -866,5 +871,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 11:53"
+  "updated": "2026-12-26 11:54"
 }
