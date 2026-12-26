@@ -622,8 +622,13 @@
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1798125382,
+      "updated": 1798313690,
       "steps": [
+        {
+          "note": "Pubs: START is a navigation console with a hologram window per world; ROADMAP, LEADERBOARD, SCHEDULE and EVENTS signs gone (docs/HUB-PUB-6.m",
+          "at": 1798313690,
+          "where": "Spooners game"
+        },
         {
           "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
           "at": 1798125382,
@@ -632,11 +637,6 @@
         {
           "note": "Clips and captions: refuse network paths and other websites",
           "at": 1798123662,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Video reference: refuse network paths and other websites (D2)",
-          "at": 1798123402,
           "where": "Cutroom"
         }
       ]
@@ -871,5 +871,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 11:54"
+  "updated": "2026-12-26 13:36"
 }
