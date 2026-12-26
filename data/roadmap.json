@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798317578,
+      "updated": 1798318305,
       "steps": [
+        {
+          "note": "Updates roadmap.json for enemies management and roadmap order, removes old build scripts",
+          "at": 1798318305,
+          "where": "Spooners game"
+        },
         {
           "note": "Ryan's colouring of the butterfly and platform drawings; enemies list and roadmap brought up to date",
           "at": 1798317578,
@@ -19,11 +24,6 @@
           "note": "Enemies list says which ones a level brings by itself; roadmap order",
           "at": 1798307509,
           "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
         }
       ]
     },
@@ -871,5 +871,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 14:40"
+  "updated": "2026-12-26 14:53"
 }
