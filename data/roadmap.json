@@ -110,7 +110,7 @@
       "steps": []
     },
     {
-      "name": "Rose Bosss",
+      "name": "Rose Boss",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
@@ -697,5 +697,5 @@
       }
     ]
   },
-  "updated": "2026-12-25 22:45"
+  "updated": "2026-12-25 22:53"
 }
