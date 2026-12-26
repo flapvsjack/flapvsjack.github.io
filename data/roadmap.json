@@ -355,6 +355,22 @@
       ]
     },
     {
+      "name": "Broken Spooners",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Add debris and lost parts in levels.",
+      "watch": "",
+      "updated": 1798165890,
+      "steps": [
+        {
+          "note": "Nightshade: plants keep off the broken Spooners, are the same for everyone and quick to make; results",
+          "at": 1798165890,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Level roads",
       "area": "Cutroom",
       "status": "planned",
@@ -691,5 +707,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 10:39"
+  "updated": "2026-12-26 10:47"
 }
