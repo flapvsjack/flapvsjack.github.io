@@ -8,21 +8,21 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798307259,
+      "updated": 1798307509,
       "steps": [
+        {
+          "note": "Enemies list says which ones a level brings by itself; roadmap order",
+          "at": 1798307509,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
         {
           "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
           "at": 1798307259,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Spooners and enemies on the paths further back go behind the floors in front, with its check and picture tool",
-          "at": 1798237448,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix batch 25 Dec 11:52: new sounds, a ring in crowds, brighter night buds, fog parts for enemies",
-          "at": 1798223823,
           "where": "Spooners game"
         }
       ]
@@ -34,8 +34,13 @@
       "statusLabel": "Building",
       "note": "Nightshade - Boss",
       "watch": "",
-      "updated": 1798296656,
+      "updated": 1798307508,
       "steps": [
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
@@ -45,11 +50,32 @@
           "note": "Overview list: Levels hold arenas and levels together, future places and Cait Sith taken off, Bob's rooms linked",
           "at": 1798296656,
           "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Road Chase",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
+      "watch": "",
+      "updated": 1798307508,
+      "steps": [
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
         },
         {
-          "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
-          "at": 1798259223,
+          "note": "Merge Road Chase (4d7a63ae) into main",
+          "at": 1798306083,
           "where": "Spooners game"
+        },
+        {
+          "note": "Overview: Road Chase plays by day or by night from its card, and is in the scene picker",
+          "at": 1798305779,
+          "where": "Cutroom"
         }
       ]
     },
@@ -262,8 +288,13 @@
       "statusLabel": "Testing",
       "note": "Boss arenas with day, dusk and night looks.",
       "watch": "",
-      "updated": 1798296656,
+      "updated": 1798307508,
       "steps": [
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
@@ -273,10 +304,42 @@
           "note": "Overview list: Levels hold arenas and levels together, future places and Cait Sith taken off, Bob's rooms linked",
           "at": 1798296656,
           "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Rock monster",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Nightshade's mid boss: a heap of living rock that stomps and throws boulders. Beat it for a chance at its own chest.",
+      "watch": "",
+      "updated": 1798307508,
+      "steps": [
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
         },
         {
-          "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
-          "at": 1798259223,
+          "note": "Updates rock monster enemy art details and timestamp",
+          "at": 1798305645,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Blib's busier level",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Deeper rings out of focus, sand and neon sea plants, two new enemies, and enough to fight for 24 players.",
+      "watch": "",
+      "updated": 1798307259,
+      "steps": [
+        {
+          "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
+          "at": 1798307259,
           "where": "Spooners game"
         }
       ]
@@ -411,8 +474,13 @@
       "statusLabel": "Planned",
       "note": "Blib - Arean 1-3 sections",
       "watch": "",
-      "updated": 1798296656,
+      "updated": 1798307508,
       "steps": [
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
@@ -421,11 +489,6 @@
         {
           "note": "Overview list: Levels hold arenas and levels together, future places and Cait Sith taken off, Bob's rooms linked",
           "at": 1798296656,
-          "where": "Spooners game"
-        },
-        {
-          "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
-          "at": 1798259223,
           "where": "Spooners game"
         }
       ]
@@ -437,8 +500,13 @@
       "statusLabel": "Planned",
       "note": "Bob the Bot 1-3",
       "watch": "",
-      "updated": 1798296656,
+      "updated": 1798307508,
       "steps": [
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        },
         {
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
@@ -447,11 +515,6 @@
         {
           "note": "Overview list: Levels hold arenas and levels together, future places and Cait Sith taken off, Bob's rooms linked",
           "at": 1798296656,
-          "where": "Spooners game"
-        },
-        {
-          "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
-          "at": 1798259223,
           "where": "Spooners game"
         }
       ]
@@ -803,5 +866,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 11:48"
+  "updated": "2026-12-26 11:53"
 }
