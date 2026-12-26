@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Road Chase",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
+      "watch": "",
+      "updated": 1798320185,
+      "steps": [
+        {
+          "note": "Groups go to Blib, Bob and Road Chase together from the pub's console (docs/WORLDS-TOGETHER-1.md; needs game-next)",
+          "at": 1798320185,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
+          "at": 1798307626,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Enemies",
       "area": "Cutroom",
       "status": "building",
@@ -23,32 +49,6 @@
         {
           "note": "Enemies list says which ones a level brings by itself; roadmap order",
           "at": 1798307509,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Road Chase",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
-      "watch": "",
-      "updated": 1798307626,
-      "steps": [
-        {
-          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
-          "at": 1798307626,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Merge Road Chase (4d7a63ae) into main",
-          "at": 1798306083,
           "where": "Spooners game"
         }
       ]
@@ -871,5 +871,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 14:53"
+  "updated": "2026-12-26 15:23"
 }
