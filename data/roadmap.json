@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798307259,
+      "steps": [
+        {
+          "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
+          "at": 1798307259,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Spooners and enemies on the paths further back go behind the floors in front, with its check and picture tool",
+          "at": 1798237448,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Fix batch 25 Dec 11:52: new sounds, a ring in crowds, brighter night buds, fog parts for enemies",
+          "at": 1798223823,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -39,32 +65,6 @@
         {
           "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
           "at": 1798251206,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798237448,
-      "steps": [
-        {
-          "note": "Spooners and enemies on the paths further back go behind the floors in front, with its check and picture tool",
-          "at": 1798237448,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fix batch 25 Dec 11:52: new sounds, a ring in crowds, brighter night buds, fog parts for enemies",
-          "at": 1798223823,
-          "where": "Spooners game"
-        },
-        {
-          "note": "WIP, never run: Spooners and enemies behind the floors in front",
-          "at": 1798221957,
           "where": "Spooners game"
         }
       ]
@@ -803,5 +803,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 11:29"
+  "updated": "2026-12-26 11:48"
 }
