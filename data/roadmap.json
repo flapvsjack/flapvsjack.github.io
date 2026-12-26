@@ -96,27 +96,21 @@
       ]
     },
     {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "watch": "",
-      "updated": 1797721878,
-      "steps": [
-        {
-          "note": "Animate: smear frames on fast ticks (cartoon smear / motion blur / both)",
-          "at": 1797721878,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Lunaro",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
       "note": "Lunaro",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -860,5 +854,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 17:03"
+  "updated": "2026-12-26 17:37"
 }
