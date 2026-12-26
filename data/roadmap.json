@@ -548,22 +548,6 @@
       "steps": []
     },
     {
-      "name": "Broken Spooners",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Add debris and lost parts in levels.",
-      "watch": "",
-      "updated": 1798165890,
-      "steps": [
-        {
-          "note": "Nightshade: plants keep off the broken Spooners, are the same for everyone and quick to make; results",
-          "at": 1798165890,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -772,6 +756,16 @@
       "steps": []
     },
     {
+      "name": "Broken Spooners",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Add debris and lost parts in levels.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Fishing in Pub",
       "area": "Spooners game",
       "status": "done",
@@ -785,8 +779,8 @@
   "game": {
     "spooners": {
       "done": 39,
-      "total": 54,
-      "pct": 72
+      "total": 59,
+      "pct": 66
     },
     "groups": [
       {
@@ -804,10 +798,10 @@
       {
         "name": "Arena",
         "done": 6,
-        "total": 20,
-        "pct": 30
+        "total": 25,
+        "pct": 24
       }
     ]
   },
-  "updated": "2026-12-26 10:49"
+  "updated": "2026-12-26 11:29"
 }
