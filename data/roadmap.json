@@ -28,6 +28,22 @@
       ]
     },
     {
+      "name": "Bob the Bot's Boss Arena",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A physics-based level with anti-gravity sections and holograms.",
+      "watch": "",
+      "updated": 1798251206,
+      "steps": [
+        {
+          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
+          "at": 1798251206,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Enemies",
       "area": "Cutroom",
       "status": "building",
@@ -170,6 +186,76 @@
       "steps": []
     },
     {
+      "name": "Sounds for the enemy attacks that were still silent",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Sounds for hitting a boss",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "First sounds for Lunaro and the small enemies",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Blib Maze Enhancements",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Adds sea growth, slows vortex ride, shows other players' vortexes.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Boss Sounds",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Sounds for key moments in boss fights",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Sounds for Fishing and Pub",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Add sounds for fishing pole, hub fire, and pub activities",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Nightshade's fight sounds",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Real sounds for Nightshade's fight",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -188,6 +274,22 @@
           "at": 1798296656,
           "where": "Spooners game"
         },
+        {
+          "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
+          "at": 1798259223,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Rose Arena",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Replace Day arena with Rose arena and remove two old night arenas",
+      "watch": "",
+      "updated": 1798259223,
+      "steps": [
         {
           "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
           "at": 1798259223,
@@ -355,22 +457,6 @@
       ]
     },
     {
-      "name": "Broken Spooners",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Add debris and lost parts in levels.",
-      "watch": "",
-      "updated": 1798165890,
-      "steps": [
-        {
-          "note": "Nightshade: plants keep off the broken Spooners, are the same for everyone and quick to make; results",
-          "at": 1798165890,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Level roads",
       "area": "Cutroom",
       "status": "planned",
@@ -460,6 +546,22 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Broken Spooners",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Add debris and lost parts in levels.",
+      "watch": "",
+      "updated": 1798165890,
+      "steps": [
+        {
+          "note": "Nightshade: plants keep off the broken Spooners, are the same for everyone and quick to make; results",
+          "at": 1798165890,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Website",
@@ -707,5 +809,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 10:47"
+  "updated": "2026-12-26 10:49"
 }
