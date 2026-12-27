@@ -520,11 +520,6 @@
           "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
           "at": 1797724675,
           "where": "Cutroom"
-        },
-        {
-          "note": "Before level roads (arena projects in Overview) | Updates test_soundlab.py to properly set up directories and files for testing",
-          "at": 1797724300,
-          "where": "Cutroom"
         }
       ]
     },
@@ -836,8 +831,8 @@
   "game": {
     "spooners": {
       "done": 39,
-      "total": 59,
-      "pct": 66
+      "total": 64,
+      "pct": 61
     },
     "groups": [
       {
@@ -855,10 +850,10 @@
       {
         "name": "Arena",
         "done": 6,
-        "total": 25,
-        "pct": 24
+        "total": 30,
+        "pct": 20
       }
     ]
   },
-  "updated": "2026-12-27 16:20"
+  "updated": "2026-12-27 17:37"
 }
