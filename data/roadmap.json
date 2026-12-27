@@ -599,6 +599,22 @@
       "steps": []
     },
     {
+      "name": "Spooner moves",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "watch": "",
+      "updated": 1798344244,
+      "steps": [
+        {
+          "note": "Overhead Nightshade: every class's moves, picking up, team throw, slaps (stage 3)",
+          "at": 1798344244,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Platform drawings",
       "area": "Cutroom",
       "status": "done",
@@ -665,16 +681,6 @@
           "where": "Cutroom"
         }
       ]
-    },
-    {
-      "name": "Spooner moves",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     },
     {
       "name": "Funny slaps",
@@ -854,5 +860,5 @@
       }
     ]
   },
-  "updated": "2026-12-26 17:37"
+  "updated": "2026-12-26 22:04"
 }
