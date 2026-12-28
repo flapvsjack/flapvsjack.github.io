@@ -287,6 +287,43 @@
       "steps": []
     },
     {
+      "name": "Swimming",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A frog stroke with a bubble trail.",
+      "watch": "",
+      "updated": 1798489466,
+      "steps": [
+        {
+          "note": "Blib's levels in 3D (offline preview): the round maze in its four kinds, swim tunnels, water whirlpools",
+          "at": 1798489466,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Blib's busier level",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Deeper rings out of focus, sand and neon sea plants, two new enemies, and enough to fight for 24 players.",
+      "watch": "",
+      "updated": 1798489466,
+      "steps": [
+        {
+          "note": "Blib's levels in 3D (offline preview): the round maze in its four kinds, swim tunnels, water whirlpools",
+          "at": 1798489466,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
+          "at": 1798307259,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Arenas & lighting",
       "area": "Spooners game",
       "status": "testing",
@@ -335,22 +372,6 @@
           "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
           "at": 1798307508,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Blib's busier level",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Deeper rings out of focus, sand and neon sea plants, two new enemies, and enough to fight for 24 players.",
-      "watch": "",
-      "updated": 1798307259,
-      "steps": [
-        {
-          "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
-          "at": 1798307259,
-          "where": "Spooners game"
         }
       ]
     },
@@ -422,16 +443,6 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Design for levels with three playable lanes.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Swimming",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A frog stroke with a bubble trail.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -854,5 +865,5 @@
       }
     ]
   },
-  "updated": "2026-12-28 11:23"
+  "updated": "2026-12-28 14:26"
 }
