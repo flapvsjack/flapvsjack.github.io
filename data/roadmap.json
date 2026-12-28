@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798418067,
+      "steps": [
+        {
+          "note": "Overhead fights: enemies drawn only when needed, one shared shader for the red warnings",
+          "at": 1798418067,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
+          "at": 1798347315,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Enemies: the attacks of the Giant Clam and the Forkbot; changes summary updated",
+          "at": 1798325525,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Nightshade",
       "area": "Spooners game",
       "status": "building",
@@ -24,32 +50,6 @@
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798347315,
-      "steps": [
-        {
-          "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
-          "at": 1798347315,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Enemies: the attacks of the Giant Clam and the Forkbot; changes summary updated",
-          "at": 1798325525,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Updates roadmap.json for enemies management and roadmap order, removes old build scripts",
-          "at": 1798318305,
-          "where": "Spooners game"
         }
       ]
     },
@@ -855,5 +855,5 @@
       }
     ]
   },
-  "updated": "2026-12-27 17:37"
+  "updated": "2026-12-27 18:36"
 }
