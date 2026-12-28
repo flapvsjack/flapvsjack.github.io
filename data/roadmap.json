@@ -8,22 +8,22 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798423834,
+      "updated": 1798429658,
       "steps": [
+        {
+          "note": "Level maker: snapping, move/size/turn on x, y and z, new pieces, own enemies, Feel tab, new/remove/redo",
+          "at": 1798429658,
+          "where": "Cutroom"
+        },
+        {
+          "note": "One-world test level: x, y, z for every piece, moving and falling floors, flowers, thorns, own enemies, feel settings",
+          "at": 1798429658,
+          "where": "Spooners game"
+        },
         {
           "note": "Level maker: draw mixed 3D and side view levels and set their enemies",
           "at": 1798423834,
           "where": "Cutroom"
-        },
-        {
-          "note": "Overhead fights: enemies drawn only when needed, one shared shader for the red warnings",
-          "at": 1798418067,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
-          "at": 1798347315,
-          "where": "Spooners game"
         }
       ]
     },
@@ -656,22 +656,6 @@
       ]
     },
     {
-      "name": "Arena colours & depth",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Change all of an arena's colours in one place, and how its painted layers move.",
-      "watch": "",
-      "updated": 1797734700,
-      "steps": [
-        {
-          "note": "Arena colours: presets, every colour and level piece in the Look tab, recolour painted art (docs/ARENA-COLOURS-1.md)",
-          "at": 1797734700,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Funny slaps",
       "area": "Spooners game",
       "status": "done",
@@ -737,6 +721,16 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Cartoon smear frames and motion blur on fast moves.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Arena colours & depth",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Change all of an arena's colours in one place, and how its painted layers move.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -849,5 +843,5 @@
       }
     ]
   },
-  "updated": "2026-12-27 20:12"
+  "updated": "2026-12-27 21:48"
 }
