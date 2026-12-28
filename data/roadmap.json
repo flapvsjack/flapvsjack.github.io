@@ -2,6 +2,27 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Boss Fights",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Improvements, animations, and new attacks for boss fights.",
+      "watch": "",
+      "updated": 1798478518,
+      "steps": [
+        {
+          "note": "Level maker: buttons for the Rose and Weed boss fights",
+          "at": 1798478518,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Nightshade boss fights: Rose by day and Weed by night, five rounds in 3D and side view (offline)",
+          "at": 1798478518,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Enemies",
       "area": "Cutroom",
       "status": "building",
@@ -171,16 +192,6 @@
       "status": "building",
       "statusLabel": "Building",
       "note": "Add common loot items like eyes, hands, feet, and color sets.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Boss Fights",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Improvements, animations, and new attacks for boss fights.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -843,5 +854,5 @@
       }
     ]
   },
-  "updated": "2026-12-28 10:14"
+  "updated": "2026-12-28 11:23"
 }
