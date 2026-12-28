@@ -841,8 +841,8 @@
   "game": {
     "spooners": {
       "done": 40,
-      "total": 64,
-      "pct": 62
+      "total": 59,
+      "pct": 68
     },
     "groups": [
       {
@@ -860,10 +860,10 @@
       {
         "name": "Arena",
         "done": 7,
-        "total": 30,
-        "pct": 23
+        "total": 25,
+        "pct": 28
       }
     ]
   },
-  "updated": "2026-12-28 16:37"
+  "updated": "2026-12-28 16:40"
 }
