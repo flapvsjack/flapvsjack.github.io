@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798418067,
+      "updated": 1798423834,
       "steps": [
+        {
+          "note": "Level maker: draw mixed 3D and side view levels and set their enemies",
+          "at": 1798423834,
+          "where": "Cutroom"
+        },
         {
           "note": "Overhead fights: enemies drawn only when needed, one shared shader for the red warnings",
           "at": 1798418067,
@@ -19,11 +24,6 @@
           "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
           "at": 1798347315,
           "where": "Spooners game"
-        },
-        {
-          "note": "Enemies: the attacks of the Giant Clam and the Forkbot; changes summary updated",
-          "at": 1798325525,
-          "where": "Cutroom"
         }
       ]
     },
@@ -508,22 +508,6 @@
       ]
     },
     {
-      "name": "Level roads",
-      "area": "Cutroom",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Each arena gets its own road of levels, and each level is its own small project.",
-      "watch": "",
-      "updated": 1797724675,
-      "steps": [
-        {
-          "note": "Level roads: each arena's levels as projects in the Overview (docs/LEVEL-ROADS-1.md)",
-          "at": 1797724675,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Riding",
       "area": "Spooners game",
       "status": "planned",
@@ -549,6 +533,16 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Break the hidden weak point in a level to unlock a harder boss and a Nightmare chest.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Level roads",
+      "area": "Cutroom",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "Each arena gets its own road of levels, and each level is its own small project.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -855,5 +849,5 @@
       }
     ]
   },
-  "updated": "2026-12-27 18:36"
+  "updated": "2026-12-27 20:12"
 }
