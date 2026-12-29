@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Enemies",
+      "area": "Cutroom",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A new page to manage enemies in Cutroom.",
+      "watch": "",
+      "updated": 1798559187,
+      "steps": [
+        {
+          "note": "3D levels: more Maneki effects for class moves, enemies, Blib's water, weather and rewards",
+          "at": 1798559187,
+          "where": "Spooners game"
+        },
+        {
+          "note": "One-world levels: fast fights, class-only enemies, physics and Nightshade in 3D",
+          "at": 1798474366,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Level maker: snapping, move/size/turn on x, y and z, new pieces, own enemies, Feel tab, new/remove/redo",
+          "at": 1798429658,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Road Chase",
       "area": "Spooners game",
       "status": "building",
@@ -44,32 +70,6 @@
         {
           "note": "Nightshade boss fights: Rose by day and Weed by night, five rounds in 3D and side view (offline)",
           "at": 1798478518,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798474366,
-      "steps": [
-        {
-          "note": "One-world levels: fast fights, class-only enemies, physics and Nightshade in 3D",
-          "at": 1798474366,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Level maker: snapping, move/size/turn on x, y and z, new pieces, own enemies, Feel tab, new/remove/redo",
-          "at": 1798429658,
-          "where": "Cutroom"
-        },
-        {
-          "note": "One-world test level: x, y, z for every piece, moving and falling floors, flowers, thorns, own enemies, feel settings",
-          "at": 1798429658,
           "where": "Spooners game"
         }
       ]
@@ -616,8 +616,13 @@
       "statusLabel": "Done",
       "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
       "watch": "",
-      "updated": 1798556647,
+      "updated": 1798559187,
       "steps": [
+        {
+          "note": "3D levels: more Maneki effects for class moves, enemies, Blib's water, weather and rewards",
+          "at": 1798559187,
+          "where": "Spooners game"
+        },
         {
           "note": "3D levels: Maneki effects for class moves, dashes, running, jumping, landing and big hits",
           "at": 1798556647,
@@ -865,5 +870,5 @@
       }
     ]
   },
-  "updated": "2026-12-29 09:05"
+  "updated": "2026-12-29 09:48"
 }
