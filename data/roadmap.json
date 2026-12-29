@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
       "watch": "",
-      "updated": 1798514434,
+      "updated": 1798519188,
       "steps": [
+        {
+          "note": "3D levels: wet reflecting floors in Bob's building, desert heat and headlights in the Road Chase, blur 10% lower",
+          "at": 1798519188,
+          "where": "Spooners game"
+        },
         {
           "note": "Overview: Play buttons for the 3D levels and bosses, with the new Road Chase",
           "at": 1798514434,
@@ -19,11 +24,6 @@
           "note": "Road Chase in 3D: split roads, train, destruction derby, tanker, mine, war rig and sandworm (offline preview)",
           "at": 1798514433,
           "where": "Spooners game"
-        },
-        {
-          "note": "Merge GitHub's master (Road Chase by day or night) into fix/audit-25-dec",
-          "at": 1798326071,
-          "where": "Cutroom"
         }
       ]
     },
@@ -865,5 +865,5 @@
       }
     ]
   },
-  "updated": "2026-12-28 21:21"
+  "updated": "2026-12-28 22:42"
 }
