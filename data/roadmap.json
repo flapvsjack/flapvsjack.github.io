@@ -616,8 +616,13 @@
       "statusLabel": "Done",
       "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
       "watch": "",
-      "updated": 1798344244,
+      "updated": 1798556647,
       "steps": [
+        {
+          "note": "3D levels: Maneki effects for class moves, dashes, running, jumping, landing and big hits",
+          "at": 1798556647,
+          "where": "Spooners game"
+        },
         {
           "note": "Overhead Nightshade: every class's moves, picking up, team throw, slaps (stage 3)",
           "at": 1798344244,
@@ -860,5 +865,5 @@
       }
     ]
   },
-  "updated": "2026-12-28 22:45"
+  "updated": "2026-12-29 09:05"
 }
