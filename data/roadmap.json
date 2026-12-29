@@ -840,16 +840,16 @@
   ],
   "game": {
     "spooners": {
-      "done": 42,
+      "done": 43,
       "total": 59,
-      "pct": 71
+      "pct": 73
     },
     "groups": [
       {
         "name": "Title",
-        "done": 1,
+        "done": 2,
         "total": 2,
-        "pct": 50
+        "pct": 100
       },
       {
         "name": "Queuing up",
@@ -865,5 +865,5 @@
       }
     ]
   },
-  "updated": "2026-12-29 15:08"
+  "updated": "2026-12-29 15:24"
 }
