@@ -643,11 +643,6 @@
           "note": "PLATFORM-ASSETS-6: Fit on every spot of the Platforms panel",
           "at": 1797811548,
           "where": "Cutroom"
-        },
-        {
-          "note": "Platform drawings: palette swatches in VectorCraft drawings + per-spot palette tint (PLATFORM-ASSETS-5)",
-          "at": 1797772875,
-          "where": "Cutroom"
         }
       ]
     },
@@ -865,5 +860,5 @@
       }
     ]
   },
-  "updated": "2026-12-28 22:42"
+  "updated": "2026-12-28 22:45"
 }
