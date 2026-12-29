@@ -2,6 +2,32 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
+      "name": "Road Chase",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
+      "watch": "",
+      "updated": 1798514434,
+      "steps": [
+        {
+          "note": "Overview: Play buttons for the 3D levels and bosses, with the new Road Chase",
+          "at": 1798514434,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Road Chase in 3D: split roads, train, destruction derby, tanker, mine, war rig and sandworm (offline preview)",
+          "at": 1798514433,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Merge GitHub's master (Road Chase by day or night) into fix/audit-25-dec",
+          "at": 1798326071,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Boss Fights",
       "area": "Spooners game",
       "status": "building",
@@ -71,32 +97,6 @@
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Road Chase",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
-      "watch": "",
-      "updated": 1798326071,
-      "steps": [
-        {
-          "note": "Merge GitHub's master (Road Chase by day or night) into fix/audit-25-dec",
-          "at": 1798326071,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Groups go to Blib, Bob and Road Chase together from the pub's console (docs/WORLDS-TOGETHER-1.md; needs game-next)",
-          "at": 1798320185,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
-          "at": 1798307626,
-          "where": "Spooners game"
         }
       ]
     },
@@ -865,5 +865,5 @@
       }
     ]
   },
-  "updated": "2026-12-28 18:27"
+  "updated": "2026-12-28 21:21"
 }
