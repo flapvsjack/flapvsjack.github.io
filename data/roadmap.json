@@ -8,22 +8,22 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798639329,
+      "updated": 1798641892,
       "steps": [
+        {
+          "note": "Enemies & bosses: the square enemies of every world, with their red ones",
+          "at": 1798641892,
+          "where": "Cutroom"
+        },
+        {
+          "note": "All enemies of the 3D levels are made of squares, in class colours",
+          "at": 1798641891,
+          "where": "Spooners game"
+        },
         {
           "note": "Game tabs show the 3D enemies and bosses; Level maker makes 3D levels by itself",
           "at": 1798639329,
           "where": "Cutroom"
-        },
-        {
-          "note": "Join the main game's fixes (last fight, Blib's song) into the square enemies",
-          "at": 1798611067,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Square enemies in class colours: each colour is hurt only by its class",
-          "at": 1798610442,
-          "where": "Spooners game"
         }
       ]
     },
@@ -858,5 +858,5 @@
       }
     ]
   },
-  "updated": "2026-12-30 08:05"
+  "updated": "2026-12-30 08:45"
 }
