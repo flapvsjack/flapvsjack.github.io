@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798641892,
+      "updated": 1798649420,
       "steps": [
+        {
+          "note": "Damage system, damage numbers, tougher enemies and the Glitchblade's skill tree",
+          "at": 1798649420,
+          "where": "Spooners game"
+        },
         {
           "note": "Enemies & bosses: the square enemies of every world, with their red ones",
           "at": 1798641892,
@@ -19,11 +24,6 @@
           "note": "All enemies of the 3D levels are made of squares, in class colours",
           "at": 1798641891,
           "where": "Spooners game"
-        },
-        {
-          "note": "Game tabs show the 3D enemies and bosses; Level maker makes 3D levels by itself",
-          "at": 1798639329,
-          "where": "Cutroom"
         }
       ]
     },
@@ -852,5 +852,5 @@
       }
     ]
   },
-  "updated": "2026-12-30 09:41"
+  "updated": "2026-12-30 10:52"
 }
