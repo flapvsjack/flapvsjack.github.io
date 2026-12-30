@@ -375,22 +375,6 @@
       ]
     },
     {
-      "name": "Rose Arena",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Replace Day arena with Rose arena and remove two old night arenas",
-      "watch": "",
-      "updated": 1798259223,
-      "steps": [
-        {
-          "note": "The Day rose by day, Nightshade at night in her other arena, and two old arenas removed (docs/ROSE-BY-DAY-1.md)",
-          "at": 1798259223,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Procedurally Generated Maps",
       "area": "Spooners game",
       "status": "testing",
@@ -466,6 +450,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Unified hologram look for various indicators.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Rose Arena",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Replace Day arena with Rose arena and remove two old night arenas",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -858,5 +852,5 @@
       }
     ]
   },
-  "updated": "2026-12-30 08:45"
+  "updated": "2026-12-30 09:41"
 }
