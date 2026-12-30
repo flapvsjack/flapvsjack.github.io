@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798611067,
+      "updated": 1798639329,
       "steps": [
+        {
+          "note": "Game tabs show the 3D enemies and bosses; Level maker makes 3D levels by itself",
+          "at": 1798639329,
+          "where": "Cutroom"
+        },
         {
           "note": "Join the main game's fixes (last fight, Blib's song) into the square enemies",
           "at": 1798611067,
@@ -18,11 +23,6 @@
         {
           "note": "Square enemies in class colours: each colour is hurt only by its class",
           "at": 1798610442,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Coins in the new levels: enemies, finishing a level and beating a boss fill the purse",
-          "at": 1798572195,
           "where": "Spooners game"
         }
       ]
@@ -397,14 +397,8 @@
       "statusLabel": "Testing",
       "note": "",
       "watch": "",
-      "updated": 1798007723,
-      "steps": [
-        {
-          "note": "Before LAYERS-1: editable painted layers | Adds new features and commands for the Faces and Motion labs in addonlab.py",
-          "at": 1798007723,
-          "where": "Cutroom"
-        }
-      ]
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Slap Contest",
@@ -864,5 +858,5 @@
       }
     ]
   },
-  "updated": "2026-12-30 00:13"
+  "updated": "2026-12-30 08:05"
 }
