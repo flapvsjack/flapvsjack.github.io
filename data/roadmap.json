@@ -101,22 +101,6 @@
       ]
     },
     {
-      "name": "Bob the Bot's Boss Arena",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A physics-based level with anti-gravity sections and holograms.",
-      "watch": "",
-      "updated": 1798251206,
-      "steps": [
-        {
-          "note": "Bob's arena: an office tower over a factory, and his fight (docs/BOB-ARENA-1.md)",
-          "at": 1798251206,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Lunaro",
       "area": "Spooners game",
       "status": "building",
@@ -257,6 +241,16 @@
       "steps": []
     },
     {
+      "name": "Bob the Bot's Boss Arena",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "A physics-based level with anti-gravity sections and holograms.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Boss Sounds",
       "area": "Spooners game",
       "status": "building",
@@ -285,6 +279,32 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Rock monster",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Nightshade's mid boss: a heap of living rock that stomps and throws boulders. Beat it for a chance at its own chest.",
+      "watch": "",
+      "updated": 1798599397,
+      "steps": [
+        {
+          "note": "3D levels give Aura, weapon XP, the daily streak and the Rock monster's own chest",
+          "at": 1798599397,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
+          "at": 1798347315,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
+          "at": 1798307626,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Arenas & lighting",
@@ -346,32 +366,6 @@
           "note": "Blib's level: softer deeper rings, flat sand, neon sea plants, Puffer and Twinblob, enough to fight for 24; enemies three times their first ",
           "at": 1798307259,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Rock monster",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Nightshade's mid boss: a heap of living rock that stomps and throws boulders. Beat it for a chance at its own chest.",
-      "watch": "",
-      "updated": 1798347315,
-      "steps": [
-        {
-          "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
-          "at": 1798347315,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
-          "at": 1798307626,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
         }
       ]
     },
@@ -865,5 +859,5 @@
       }
     ]
   },
-  "updated": "2026-12-29 15:24"
+  "updated": "2026-12-29 21:28"
 }
