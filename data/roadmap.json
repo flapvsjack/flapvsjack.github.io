@@ -8,21 +8,21 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798572195,
+      "updated": 1798611067,
       "steps": [
+        {
+          "note": "Join the main game's fixes (last fight, Blib's song) into the square enemies",
+          "at": 1798611067,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Square enemies in class colours: each colour is hurt only by its class",
+          "at": 1798610442,
+          "where": "Spooners game"
+        },
         {
           "note": "Coins in the new levels: enemies, finishing a level and beating a boss fill the purse",
           "at": 1798572195,
-          "where": "Spooners game"
-        },
-        {
-          "note": "3D levels: more Maneki effects for class moves, enemies, Blib's water, weather and rewards",
-          "at": 1798559187,
-          "where": "Spooners game"
-        },
-        {
-          "note": "One-world levels: fast fights, class-only enemies, physics and Nightshade in 3D",
-          "at": 1798474366,
           "where": "Spooners game"
         }
       ]
@@ -864,5 +864,5 @@
       }
     ]
   },
-  "updated": "2026-12-29 23:57"
+  "updated": "2026-12-30 00:13"
 }
