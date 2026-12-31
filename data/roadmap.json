@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798678213,
+      "updated": 1798727679,
       "steps": [
+        {
+          "note": "Admin mode, enemies that fight back, walking into every level, cartoon Spooners",
+          "at": 1798727679,
+          "where": "Spooners game"
+        },
         {
           "note": "Enemies & bosses: how the square enemies dash, flank and slam",
           "at": 1798678213,
@@ -18,11 +23,6 @@
         {
           "note": "Square enemies: 30% smaller, dash and flank as a row of squares, larger ones slam",
           "at": 1798678212,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Damage system, damage numbers, tougher enemies and the Glitchblade's skill tree",
-          "at": 1798649420,
           "where": "Spooners game"
         }
       ]
@@ -321,9 +321,9 @@
           "where": "Spooners game"
         },
         {
-          "note": "Roadmap: Rock monster, Road Chase and Blib's busier level",
-          "at": 1798307626,
-          "where": "Spooners game"
+          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
+          "at": 1798307508,
+          "where": "Cutroom"
         }
       ]
     },
@@ -651,11 +651,6 @@
           "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
           "at": 1798125382,
           "where": "Cutroom"
-        },
-        {
-          "note": "Clips and captions: refuse network paths and other websites",
-          "at": 1798123662,
-          "where": "Cutroom"
         }
       ]
     },
@@ -847,5 +842,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 06:30"
+  "updated": "2026-12-31 08:35"
 }
