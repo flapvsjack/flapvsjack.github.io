@@ -598,8 +598,13 @@
       "statusLabel": "Done",
       "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
       "watch": "",
-      "updated": 1798559187,
+      "updated": 1798755388,
       "steps": [
+        {
+          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
+          "at": 1798755388,
+          "where": "Spooners game"
+        },
         {
           "note": "3D levels: more Maneki effects for class moves, enemies, Blib's water, weather and rewards",
           "at": 1798559187,
@@ -609,10 +614,21 @@
           "note": "3D levels: Maneki effects for class moves, dashes, running, jumping, landing and big hits",
           "at": 1798556647,
           "where": "Spooners game"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Redone emotes with new features.",
+      "watch": "",
+      "updated": 1798755388,
+      "steps": [
         {
-          "note": "Overhead Nightshade: every class's moves, picking up, team throw, slaps (stage 3)",
-          "at": 1798344244,
+          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
+          "at": 1798755388,
           "where": "Spooners game"
         }
       ]
@@ -754,16 +770,6 @@
       "steps": []
     },
     {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Redone emotes with new features.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Comic look per arena",
       "area": "Spooners game",
       "status": "done",
@@ -831,5 +837,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 10:33"
+  "updated": "2026-12-31 16:18"
 }
