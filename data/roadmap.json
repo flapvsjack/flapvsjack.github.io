@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798727679,
+      "updated": 1798734774,
       "steps": [
+        {
+          "note": "3D levels online: the judge refuses made-up enemies, jumps, freezing and other people's health; tests never use the live server",
+          "at": 1798734774,
+          "where": "Spooners game"
+        },
         {
           "note": "Admin mode, enemies that fight back, walking into every level, cartoon Spooners",
           "at": 1798727679,
@@ -19,11 +24,6 @@
           "note": "Enemies & bosses: how the square enemies dash, flank and slam",
           "at": 1798678213,
           "where": "Cutroom"
-        },
-        {
-          "note": "Square enemies: 30% smaller, dash and flank as a row of squares, larger ones slam",
-          "at": 1798678212,
-          "where": "Spooners game"
         }
       ]
     },
@@ -618,22 +618,6 @@
       ]
     },
     {
-      "name": "Platform drawings",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Your own drawings on every platform in the levels, with a live preview.",
-      "watch": "",
-      "updated": 1798317578,
-      "steps": [
-        {
-          "note": "Ryan's colouring of the butterfly and platform drawings; enemies list and roadmap brought up to date",
-          "at": 1798317578,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Website",
       "area": "Website",
       "status": "done",
@@ -715,6 +699,16 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Cartoon smear frames and motion blur on fast moves.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Platform drawings",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Your own drawings on every platform in the levels, with a live preview.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -837,5 +831,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 10:08"
+  "updated": "2026-12-31 10:33"
 }
