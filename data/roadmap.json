@@ -540,6 +540,32 @@
       "steps": []
     },
     {
+      "name": "The visual pass",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "watch": "",
+      "updated": 1798842097,
+      "steps": [
+        {
+          "note": "The finish of the light steps down by itself on a machine that is too slow (half its work, then none); edge smoothing as a switch that start",
+          "at": 1798842097,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Progress list for players brought up to date; finished parts ticked",
+          "at": 1798831483,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Docs: checklist of everything left to finish the Spooners game",
+          "at": 1798220608,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Riding",
       "area": "Spooners game",
       "status": "planned",
@@ -1025,5 +1051,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 16:35"
+  "updated": "2027-01-01 17:52"
 }
