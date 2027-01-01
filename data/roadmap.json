@@ -566,6 +566,22 @@
       ]
     },
     {
+      "name": "Loot in 3D",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "watch": "",
+      "updated": 1798760449,
+      "steps": [
+        {
+          "note": "Loot in 3D: 153 new items, moving capes, auras, stances and dances, new rarities",
+          "at": 1798760449,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Riding",
       "area": "Spooners game",
       "status": "planned",
@@ -591,6 +607,26 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "A bright blue and gold cathedral in the sky. Relics let your group in to earn Sky armor and Sky versions of the classes, as often as you like.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Objectives as holograms, and the supply cart",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "The task display",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "",
       "watch": "",
       "updated": 0,
       "steps": []
