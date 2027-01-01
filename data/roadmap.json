@@ -599,11 +599,6 @@
           "note": "Website loot list: also the 3D loot and the emotes, with the pictures the game shows",
           "at": 1798764779,
           "where": "Spooners game"
-        },
-        {
-          "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
-          "at": 1798125382,
-          "where": "Cutroom"
         }
       ]
     },
@@ -847,5 +842,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 20:00"
+  "updated": "2026-12-31 20:08"
 }
