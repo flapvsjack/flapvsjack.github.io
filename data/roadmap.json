@@ -587,14 +587,40 @@
       "steps": []
     },
     {
+      "name": "Website",
+      "area": "Website",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "This site: the Spooners hub, schedule and community.",
+      "watch": "",
+      "updated": 1798764779,
+      "steps": [
+        {
+          "note": "Website loot list: also the 3D loot and the emotes, with the pictures the game shows",
+          "at": 1798764779,
+          "where": "Spooners game"
+        },
+        {
+          "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
+          "at": 1798125382,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Emotes",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
       "note": "Redone emotes with new features.",
       "watch": "",
-      "updated": 1798764642,
+      "updated": 1798764779,
       "steps": [
+        {
+          "note": "Website loot list: also the 3D loot and the emotes, with the pictures the game shows",
+          "at": 1798764779,
+          "where": "Spooners game"
+        },
         {
           "note": "The 3D loot and emotes are live: notes, and the Play check accepts the live server files",
           "at": 1798764642,
@@ -603,11 +629,6 @@
         {
           "note": "Play the whole game: newest server files, with the 3D loot and the boss emotes",
           "at": 1798761568,
-          "where": "Spooners game"
-        },
-        {
-          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
-          "at": 1798755388,
           "where": "Spooners game"
         }
       ]
@@ -635,22 +656,6 @@
           "note": "3D levels: Maneki effects for class moves, dashes, running, jumping, landing and big hits",
           "at": 1798556647,
           "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Website",
-      "area": "Website",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "This site: the Spooners hub, schedule and community.",
-      "watch": "",
-      "updated": 1798125382,
-      "steps": [
-        {
-          "note": "SeizureGuard follows its hub by the ID saved at pairing, never by name (T10)",
-          "at": 1798125382,
-          "where": "Cutroom"
         }
       ]
     },
@@ -842,5 +847,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 18:52"
+  "updated": "2026-12-31 18:55"
 }
