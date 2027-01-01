@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798768824,
+      "updated": 1798830025,
       "steps": [
+        {
+          "note": "Level maker opens from Drawings again (Enemies from Bosses too); Scheduler and Open items taken out",
+          "at": 1798830025,
+          "where": "Cutroom"
+        },
         {
           "note": "Square enemies: loose squares with signal lines, cartoon attacks, eight new kinds; tilt blur 10% lower; the saved class can't get lost",
           "at": 1798768824,
@@ -19,11 +24,32 @@
           "note": "3D levels online: the judge refuses made-up enemies, jumps, freezing and other people's health; tests never use the live server",
           "at": 1798734774,
           "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Road Chase",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
+      "watch": "",
+      "updated": 1798829600,
+      "steps": [
+        {
+          "note": "Overview: the rescues in Skydive, Road Chase, Bob's building and Blib's maze",
+          "at": 1798829600,
+          "where": "Cutroom"
         },
         {
-          "note": "Admin mode, enemies that fight back, walking into every level, cartoon Spooners",
-          "at": 1798727679,
+          "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
+          "at": 1798829599,
           "where": "Spooners game"
+        },
+        {
+          "note": "Overview: Play buttons for the 3D levels and bosses, with the new Road Chase",
+          "at": 1798514434,
+          "where": "Cutroom"
         }
       ]
     },
@@ -49,32 +75,6 @@
         {
           "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
           "at": 1798296656,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Road Chase",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
-      "watch": "",
-      "updated": 1798519188,
-      "steps": [
-        {
-          "note": "3D levels: wet reflecting floors in Bob's building, desert heat and headlights in the Road Chase, blur 10% lower",
-          "at": 1798519188,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Overview: Play buttons for the 3D levels and bosses, with the new Road Chase",
-          "at": 1798514434,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Merge GitHub's master (Road Chase by day or night) into fix/audit-25-dec",
-          "at": 1798326071,
           "where": "Cutroom"
         }
       ]
@@ -826,5 +826,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 11:41"
+  "updated": "2027-01-01 13:02"
 }
