@@ -92,11 +92,6 @@
           "note": "Level maker: buttons for the Rose and Weed boss fights",
           "at": 1798478518,
           "where": "Cutroom"
-        },
-        {
-          "note": "Nightshade boss fights: Rose by day and Weed by night, five rounds in 3D and side view (offline)",
-          "at": 1798478518,
-          "where": "Spooners game"
         }
       ]
     },
@@ -842,5 +837,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 20:08"
+  "updated": "2027-01-01 08:52"
 }
