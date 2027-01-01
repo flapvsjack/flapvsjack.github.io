@@ -128,6 +128,14 @@
       {
         "name": "Spoon shop",
         "text": "Spend the coins you win in raids on colours, add-ons and companions. Level them up to raise your Aura."
+      },
+      {
+        "name": "3D worlds (being tested)",
+        "text": "Forest, ocean, city and desert, with objectives on the way and a boss at the end of each."
+      },
+      {
+        "name": "Skill trees (being tested)",
+        "text": "A tree for each of the five classes, then Mastery with no last level."
       }
     ]
   },
@@ -249,7 +257,7 @@
         "name": "ROADMAP",
         "tag": "Live",
         "kicker": "WHAT'S BEING BUILT",
-        "desc": "Everything being made for Spooners right now, from planned to done. It updates as the game gets built.",
+        "desc": "Everything being made for Spooners, from planned to done: the 3D worlds, skill trees, loot and more. It updates as the game gets built.",
         "show": true
       }
     ],
@@ -260,7 +268,7 @@
     "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppY2puZmticmhia2lmdnBpY25zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTcwMTksImV4cCI6MjExMDY3MzAxOX0.tkRYZ6wbOUFkCRQje-qIpUJl--xqOb2Sj3qrcJAwD8I",
     "providers": "discord"
   },
-  "updated": "2026-12-23T11:13:53",
+  "updated": "2027-01-01T13:30:00",
   "ytGoal": {
     "show": true,
     "label": "YouTube sub goal",
@@ -322,5 +330,21 @@
     "dc-kick": true,
     "sched-kick": true
   },
-  "textAdd": {}
+  "textAdd": {},
+  "posts": [
+    {
+      "kind": "update",
+      "date": "2027-01-01",
+      "title": "Spooners is going 3D",
+      "text": "The next version of the game is being tested: a forest, an ocean, a city and a desert, joined by one world map, with a boss at the end of each. Open roadblocks, find keys, charge your Final Blow and take your group in with you. It isn't open to everyone yet. You'll hear it here and in the Discord first.",
+      "link": ""
+    },
+    {
+      "kind": "update",
+      "date": "2027-01-01",
+      "title": "New loot, and a long way to climb",
+      "text": "Coming with the 3D version: more than 150 new items, with moving capes, auras, stances and dances, and emotes from bosses. Items are pieces now: collect them, then craft them. Each class gets its own skill tree, Mastery goes on without an end, and six rewards can only be earned.",
+      "link": ""
+    }
+  ]
 }
