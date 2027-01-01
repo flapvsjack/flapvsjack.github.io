@@ -593,8 +593,13 @@
       "statusLabel": "Done",
       "note": "Redone emotes with new features.",
       "watch": "",
-      "updated": 1798761568,
+      "updated": 1798764642,
       "steps": [
+        {
+          "note": "The 3D loot and emotes are live: notes, and the Play check accepts the live server files",
+          "at": 1798764642,
+          "where": "Spooners game"
+        },
         {
           "note": "Play the whole game: newest server files, with the 3D loot and the boss emotes",
           "at": 1798761568,
@@ -837,5 +842,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 18:00"
+  "updated": "2026-12-31 18:52"
 }
