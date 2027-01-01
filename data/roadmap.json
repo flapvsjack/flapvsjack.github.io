@@ -288,11 +288,6 @@
           "note": "3D levels: the last fight no longer stalls, and Blib's levels play Blib's song",
           "at": 1798610182,
           "where": "Spooners game"
-        },
-        {
-          "note": "Blib's levels in 3D (offline preview): the round maze in its four kinds, swim tunnels, water whirlpools",
-          "at": 1798489466,
-          "where": "Spooners game"
         }
       ]
     },
@@ -344,22 +339,6 @@
       ]
     },
     {
-      "name": "Swimming",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A frog stroke with a bubble trail.",
-      "watch": "",
-      "updated": 1798489466,
-      "steps": [
-        {
-          "note": "Blib's levels in 3D (offline preview): the round maze in its four kinds, swim tunnels, water whirlpools",
-          "at": 1798489466,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Procedurally Generated Maps",
       "area": "Spooners game",
       "status": "testing",
@@ -405,6 +384,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Design for levels with three playable lanes.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Swimming",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A frog stroke with a bubble trail.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -837,5 +826,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 08:52"
+  "updated": "2027-01-01 09:01"
 }
