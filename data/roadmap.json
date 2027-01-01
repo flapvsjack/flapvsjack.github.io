@@ -8,8 +8,14 @@
       "statusLabel": "Building",
       "note": "A harder, red and black version of a boss, with its own chest.",
       "watch": "",
-      "updated": 0,
-      "steps": []
+      "updated": 1798842270,
+      "steps": [
+        {
+          "note": "Nightmare Weed, a preview: a 2D fight of red and black squares whose ledges lead left; every class has its own job",
+          "at": 1798842270,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Hologram signs",
@@ -617,38 +623,6 @@
       ]
     },
     {
-      "name": "The pub is the menu",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "No more menu screens: walk up to somebody in the pub to play, shop or change your look.",
-      "watch": "",
-      "updated": 1798579781,
-      "steps": [
-        {
-          "note": "Pub menus on a controller: B goes back and A picks, in every vendor and menu",
-          "at": 1798579781,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Controller support",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "The whole game plays on a controller and on the Steam Deck.",
-      "watch": "",
-      "updated": 1798579781,
-      "steps": [
-        {
-          "note": "Pub menus on a controller: B goes back and A picks, in every vendor and menu",
-          "at": 1798579781,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Levels that change",
       "area": "Spooners game",
       "status": "done",
@@ -739,11 +713,31 @@
       "steps": []
     },
     {
+      "name": "The pub is the menu",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "No more menu screens: walk up to somebody in the pub to play, shop or change your look.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Discord sign in",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
       "note": "Sign in with Discord in the game, so your coins and items follow you.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Controller support",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "The whole game plays on a controller and on the Steam Deck.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -1026,5 +1020,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 15:42"
+  "updated": "2027-01-01 16:25"
 }
