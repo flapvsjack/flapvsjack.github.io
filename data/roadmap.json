@@ -166,26 +166,6 @@
       "steps": []
     },
     {
-      "name": "Common Loot Items",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Add common loot items like eyes, hands, feet, and color sets.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Loot Crafting System",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Enemy coins and crafted items system",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Platform Textures",
       "area": "Spooners game",
       "status": "building",
@@ -256,16 +236,6 @@
       "steps": []
     },
     {
-      "name": "Sounds for Fishing and Pub",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Add sounds for fishing pole, hub fire, and pub activities",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Nightshade's fight sounds",
       "area": "Spooners game",
       "status": "building",
@@ -274,6 +244,53 @@
       "watch": "",
       "updated": 0,
       "steps": []
+    },
+    {
+      "name": "Rescue the Spooners",
+      "area": "Spooners game",
+      "status": "building",
+      "statusLabel": "Building",
+      "note": "Baby Spooners in cages and Spooners made to work: find them in the levels and set them free.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Skill trees & Mastery",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Each class has its own skill tree up to level 30. After that Mastery goes on without a last level.",
+      "watch": "",
+      "updated": 1798782215,
+      "steps": [
+        {
+          "note": "Play the whole game: its small server gets the skills this game has",
+          "at": 1798782215,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Skill trees for Chrome Knight, Hexcoder, Synth Cleric and Drone Ranger",
+          "at": 1798650230,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Life in the sea",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Coral, fish and sand in the ocean levels.",
+      "watch": "",
+      "updated": 1798733257,
+      "steps": [
+        {
+          "note": "Life in the sea: coral on every platform, fish and floating sand in the underwater levels",
+          "at": 1798733257,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Blib's busier level",
@@ -349,21 +366,11 @@
       "steps": []
     },
     {
-      "name": "Slap Contest",
+      "name": "Levels, boss, vote",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Lounge - Spooners slap each other",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Fishing",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Mini game during queue",
+      "note": "Fight through the level, beat the boss, then everyone votes for the next place.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -389,6 +396,16 @@
       "steps": []
     },
     {
+      "name": "Bob the Bot's Levels",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Bob's building: floors to defend, terminals to hold, vaults to find, and Bob in his cell.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Swimming",
       "area": "Spooners game",
       "status": "testing",
@@ -399,11 +416,31 @@
       "steps": []
     },
     {
+      "name": "Common Loot Items",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Add common loot items like eyes, hands, feet, and color sets.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Loot Looks",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Visual effects for loot items like trails, aura rings, titles and motorcycles.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Loot & crafting",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "More than 150 new items. Items are pieces: collect them, then craft them. Six rewards can only be earned.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -434,6 +471,96 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Replace Day arena with Rose arena and remove two old night arenas",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Square enemies",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every enemy is made of loose squares now, in the same comic look as the Spooners.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "World map",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Forest, ocean, city and desert, joined together. Find keys and break seals to open each boss's lair.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "3D levels online",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Up to 24 Spooners in one 3D level, and a vote after the boss picks where to go next.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Desert Canyon and City Mall",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A desert canyon and a city mall to fight through, each with its own rooms and rides.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Map and Fog",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A map in the corner of every level that fills in as you explore.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "No Gates, No Countdowns",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Walk from the pub straight into an adventure: no gates and no timers.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Endless Survival",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Waves that never stop growing. How far you get earns its own loot.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Final Blow",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Combos charge it, a cracked enemy takes it. Dodge at the last moment to slow time.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Update button",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "The title screen gets the newest version of the game with one press.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -501,16 +628,6 @@
       "steps": []
     },
     {
-      "name": "Match loop & arena vote",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Pond, level, gate, boss, then everyone votes for the next arena.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Nightmare mode",
       "area": "Spooners game",
       "status": "planned",
@@ -526,16 +643,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "Each arena gets its own road of levels, and each level is its own small project.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Bob the Bot's Levels",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "A tower of traps and explosions for Bob's levels.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -617,7 +724,7 @@
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
-      "note": "Tick the moves you want made next. ✅ = already made (3D Spooner: art\\view25d\\spooner3d.gd). Preview: tools\\look_preview\\Preview move list.bat",
+      "note": "Rolls, slides, climbs, rope swings and more for your 3D Spooner.",
       "watch": "",
       "updated": 1798755388,
       "steps": [
@@ -787,16 +894,6 @@
       "watch": "",
       "updated": 0,
       "steps": []
-    },
-    {
-      "name": "Fishing in Pub",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Fishing inside the pub without leaving",
-      "watch": "",
-      "updated": 0,
-      "steps": []
     }
   ],
   "game": {
@@ -826,5 +923,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 13:02"
+  "updated": "2027-01-01 13:12"
 }
