@@ -12,6 +12,27 @@
       "steps": []
     },
     {
+      "name": "Hologram signs",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every marker, goal and way out is a hologram in the same style.",
+      "watch": "",
+      "updated": 1798836632,
+      "steps": [
+        {
+          "note": "Hologram signs: a third of the size, short sentences, never covered; a tool that films every class ability, weakest and strongest",
+          "at": 1798836632,
+          "where": "Spooners game"
+        },
+        {
+          "note": "3D levels: objectives are holograms, and what you escort is a supply cart that says ESCORT",
+          "at": 1798756613,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Blib's Maze",
       "area": "Spooners game",
       "status": "testing",
@@ -245,22 +266,6 @@
         {
           "note": "Square enemies in class colours: each colour is hurt only by its class",
           "at": 1798610442,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Hologram signs",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Every marker, goal and way out is a hologram in the same style.",
-      "watch": "",
-      "updated": 1798756613,
-      "steps": [
-        {
-          "note": "3D levels: objectives are holograms, and what you escort is a supply cart that says ESCORT",
-          "at": 1798756613,
           "where": "Spooners game"
         }
       ]
@@ -1011,5 +1016,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 13:16"
+  "updated": "2027-01-01 14:50"
 }
