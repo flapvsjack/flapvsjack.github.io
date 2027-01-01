@@ -2,135 +2,11 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
-      "name": "Enemies",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A new page to manage enemies in Cutroom.",
-      "watch": "",
-      "updated": 1798830025,
-      "steps": [
-        {
-          "note": "Level maker opens from Drawings again (Enemies from Bosses too); Scheduler and Open items taken out",
-          "at": 1798830025,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Square enemies: loose squares with signal lines, cartoon attacks, eight new kinds; tilt blur 10% lower; the saved class can't get lost",
-          "at": 1798768824,
-          "where": "Spooners game"
-        },
-        {
-          "note": "3D levels online: the judge refuses made-up enemies, jumps, freezing and other people's health; tests never use the live server",
-          "at": 1798734774,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Road Chase",
+      "name": "Nightmare mode",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
-      "note": "Vehicle mayhem on three desert roads. By day you ride with the traffic, by night against it, with a boss at the end of each.",
-      "watch": "",
-      "updated": 1798829600,
-      "steps": [
-        {
-          "note": "Overview: the rescues in Skydive, Road Chase, Bob's building and Blib's maze",
-          "at": 1798829600,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
-          "at": 1798829599,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Overview: Play buttons for the 3D levels and bosses, with the new Road Chase",
-          "at": 1798514434,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Nightshade",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Nightshade - Boss",
-      "watch": "",
-      "updated": 1798562789,
-      "steps": [
-        {
-          "note": "Nightmare Rose: offline preview, 2D fight in a 3D red and black arena",
-          "at": 1798562789,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
-          "at": 1798296656,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Boss Fights",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Improvements, animations, and new attacks for boss fights.",
-      "watch": "",
-      "updated": 1798478518,
-      "steps": [
-        {
-          "note": "Level maker: buttons for the Rose and Weed boss fights",
-          "at": 1798478518,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Lunaro",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Lunaro",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Animation",
-      "area": "Cutroom",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Cut, rig and animate Spooners and bosses.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Classes & weapons",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "5 classes with their own special moves and ultimates, and 30 weapons.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Daily rewards",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Daily rewards for signed-in players, shown in the game.",
+      "note": "A harder, red and black version of a boss, with its own chest.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -138,122 +14,103 @@
     {
       "name": "Blib's Maze",
       "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A rotating underwater maze level for up to 24 players.",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "An underwater maze of turning rings for up to 24 players, with swim tunnels and whirlpools.",
       "watch": "",
-      "updated": 0,
-      "steps": []
+      "updated": 1798829599,
+      "steps": [
+        {
+          "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
+          "at": 1798829599,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
-      "name": "Rose Boss",
+      "name": "Bob's building",
       "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Downhill slope and sliding vines",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Floors to defend, terminals to hold and vaults to find, with one group going up and one going down.",
       "watch": "",
-      "updated": 0,
-      "steps": []
+      "updated": 1798829599,
+      "steps": [
+        {
+          "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
+          "at": 1798829599,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
-      "name": "Teamwork Features",
+      "name": "Road Chase",
       "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Introduces cooperative gameplay mechanics in levels.",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Ride through the desert: split roads, a train, a destruction derby, a war rig and a sandworm.",
       "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Platform Textures",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Add consistent texture and colouring to platforms.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Sounds for the enemy attacks that were still silent",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Sounds for hitting a boss",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "First sounds for Lunaro and the small enemies",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Blib Maze Enhancements",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Adds sea growth, slows vortex ride, shows other players' vortexes.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Bob the Bot's Boss Arena",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "A physics-based level with anti-gravity sections and holograms.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Boss Sounds",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Sounds for key moments in boss fights",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Nightshade's fight sounds",
-      "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Real sounds for Nightshade's fight",
-      "watch": "",
-      "updated": 0,
-      "steps": []
+      "updated": 1798829599,
+      "steps": [
+        {
+          "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
+          "at": 1798829599,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Rescue the Spooners",
       "area": "Spooners game",
-      "status": "building",
-      "statusLabel": "Building",
-      "note": "Baby Spooners in cages and Spooners made to work: find them in the levels and set them free.",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Baby Spooners in cages, and Spooners made to work or sing: find them and set them free.",
       "watch": "",
-      "updated": 0,
-      "steps": []
+      "updated": 1798829599,
+      "steps": [
+        {
+          "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
+          "at": 1798829599,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Update button",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "The title screen gets the newest version of the game with one press.",
+      "watch": "",
+      "updated": 1798826527,
+      "steps": [
+        {
+          "note": "Updater: the title's newer-build banner fetches the new game file, swaps it in and starts again",
+          "at": 1798826527,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Loot & crafting",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "More than 150 new items. Items are pieces: collect them, then craft them. Six rewards can only be earned.",
+      "watch": "",
+      "updated": 1798822121,
+      "steps": [
+        {
+          "note": "Shards on the crafting page, earned loot between game and server, \"pieces\" everywhere",
+          "at": 1798822121,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Loot in 3D: 153 new items, moving capes, auras, stances and dances, new rarities",
+          "at": 1798760449,
+          "where": "Spooners game"
+        }
+      ]
     },
     {
       "name": "Skill trees & Mastery",
@@ -262,16 +119,164 @@
       "statusLabel": "Testing",
       "note": "Each class has its own skill tree up to level 30. After that Mastery goes on without a last level.",
       "watch": "",
-      "updated": 1798782215,
+      "updated": 1798820819,
       "steps": [
         {
-          "note": "Play the whole game: its small server gets the skills this game has",
-          "at": 1798782215,
+          "note": "Grind loot, second skill tree, Endless Survival, living world map, title and pub polish",
+          "at": 1798820819,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Mastery: endless levels after 30, points, stars and rewards",
+          "at": 1798651673,
           "where": "Spooners game"
         },
         {
           "note": "Skill trees for Chrome Knight, Hexcoder, Synth Cleric and Drone Ranger",
           "at": 1798650230,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Endless Survival",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Waves that never stop growing. How far you get earns its own loot.",
+      "watch": "",
+      "updated": 1798820819,
+      "steps": [
+        {
+          "note": "Grind loot, second skill tree, Endless Survival, living world map, title and pub polish",
+          "at": 1798820819,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Final Blow",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Combos charge it, a cracked enemy takes it. Dodge at the last moment to slow time.",
+      "watch": "",
+      "updated": 1798782077,
+      "steps": [
+        {
+          "note": "Connected worlds, Final Blow, six enemy kinds, skill branches and the forge",
+          "at": 1798782077,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "The Forge",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Forge weapons that change your Final Blow, and augments from every boss.",
+      "watch": "",
+      "updated": 1798782077,
+      "steps": [
+        {
+          "note": "Connected worlds, Final Blow, six enemy kinds, skill branches and the forge",
+          "at": 1798782077,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Bigger boss fights",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "More attacks, health bars you can read, and more than one way to reach the weak point.",
+      "watch": "",
+      "updated": 1798778067,
+      "steps": [
+        {
+          "note": "World map, roadblocks, mall rooms, animals, boss bars and a day of level fixes",
+          "at": 1798778067,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Objectives & roadblocks",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Long jobs for the whole group, and roadblocks you have to open before you go on.",
+      "watch": "",
+      "updated": 1798778067,
+      "steps": [
+        {
+          "note": "World map, roadblocks, mall rooms, animals, boss bars and a day of level fixes",
+          "at": 1798778067,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Long objectives, secrets and a corner map with fog in every 3D level",
+          "at": 1798682588,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Square enemies",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every enemy is made of loose squares now, in the same comic look as the Spooners.",
+      "watch": "",
+      "updated": 1798768824,
+      "steps": [
+        {
+          "note": "Square enemies: loose squares with signal lines, cartoon attacks, eight new kinds; tilt blur 10% lower; the saved class can't get lost",
+          "at": 1798768824,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Square enemies: 30% smaller, dash and flank as a row of squares, larger ones slam",
+          "at": 1798678212,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Square enemies in class colours: each colour is hurt only by its class",
+          "at": 1798610442,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Hologram signs",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every marker, goal and way out is a hologram in the same style.",
+      "watch": "",
+      "updated": 1798756613,
+      "steps": [
+        {
+          "note": "3D levels: objectives are holograms, and what you escort is a supply cart that says ESCORT",
+          "at": 1798756613,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Class moves in 3D",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Air dash, wall jump, uppercut and perfect block, each for the classes it fits.",
+      "watch": "",
+      "updated": 1798755388,
+      "steps": [
+        {
+          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
+          "at": 1798755388,
           "where": "Spooners game"
         }
       ]
@@ -293,17 +298,81 @@
       ]
     },
     {
-      "name": "Blib's busier level",
+      "name": "The factory",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Deeper rings out of focus, sand and neon sea plants, two new enemies, and enough to fight for 24 players.",
+      "note": "Between the mall and Bob: stamping presses, welding, paint, and belts where robots wake up.",
       "watch": "",
-      "updated": 1798610182,
+      "updated": 1798720095,
       "steps": [
         {
-          "note": "3D levels: the last fight no longer stalls, and Blib's levels play Blib's song",
-          "at": 1798610182,
+          "note": "Levels: canyon walls, desert wind, two wide desert roads, mall and factory",
+          "at": 1798720095,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Secrets",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Hidden chests, keys off the path, and a chest only the night shows.",
+      "watch": "",
+      "updated": 1798682588,
+      "steps": [
+        {
+          "note": "Long objectives, secrets and a corner map with fog in every 3D level",
+          "at": 1798682588,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Map and Fog",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A map in the corner of every level that fills in as you explore.",
+      "watch": "",
+      "updated": 1798682588,
+      "steps": [
+        {
+          "note": "Long objectives, secrets and a corner map with fog in every 3D level",
+          "at": 1798682588,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Waiting places",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Catch fireflies, fish, or dig for treasure. Walk right and the adventure starts.",
+      "watch": "",
+      "updated": 1798670003,
+      "steps": [
+        {
+          "note": "The Pub Bub inside and out, the ocean's beach, and an activity at every pond",
+          "at": 1798670003,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Overload",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A difficulty number without an end. Beat a boss on it to open the next.",
+      "watch": "",
+      "updated": 1798652683,
+      "steps": [
+        {
+          "note": "Overload: a difficulty number without an end, picked on the ENDLESS page",
+          "at": 1798652683,
           "where": "Spooners game"
         }
       ]
@@ -313,7 +382,7 @@
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Nightshade's mid boss: a heap of living rock that stomps and throws boulders. Beat it for a chance at its own chest.",
+      "note": "A heap of living rock on the way to Nightshade that stomps and throws boulders. It has its own chest.",
       "watch": "",
       "updated": 1798599397,
       "steps": [
@@ -321,46 +390,35 @@
           "note": "3D levels give Aura, weapon XP, the daily streak and the Rock monster's own chest",
           "at": 1798599397,
           "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
         }
       ]
     },
     {
-      "name": "Arenas & lighting",
+      "name": "Blib",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Boss arenas with day, dusk and night looks.",
+      "note": "A giant jelly you tear apart piece by piece, in three stages.",
       "watch": "",
-      "updated": 1798562789,
-      "steps": [
-        {
-          "note": "Nightmare Rose: offline preview, 2D fight in a 3D red and black arena",
-          "at": 1798562789,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
-          "at": 1798296656,
-          "where": "Cutroom"
-        }
-      ]
+      "updated": 0,
+      "steps": []
     },
     {
-      "name": "Procedurally Generated Maps",
+      "name": "Nightshade",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "",
+      "note": "Two bosses in the forest: the Rose by day and the Weed by night, five rounds each.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Bob the Bot",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A boss fight in his cell, where up and down change places.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -376,111 +434,51 @@
       "steps": []
     },
     {
-      "name": "Sound effects",
-      "area": "Cutroom",
+      "name": "Forest rides",
+      "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Make sound effects for the game in Sound lab.",
+      "note": "Downhill slopes and sliding vines on the way to Nightshade.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Layered Levels",
+      "name": "Teamwork",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Design for levels with three playable lanes.",
+      "note": "Levers, doors and points that need more than one Spooner, and friends you can pick up and throw.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Bob the Bot's Levels",
+      "name": "Blib's maze changes",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Bob's building: floors to defend, terminals to hold, vaults to find, and Bob in his cell.",
+      "note": "Thieves, a whirlpool, or rings that fill with jelly: the maze is not the same every time.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Swimming",
+      "name": "Blib's busier level",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "A frog stroke with a bubble trail.",
+      "note": "Deeper rings out of focus, sand and neon sea plants, two new enemies, and enough to fight for 24 players.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Common Loot Items",
+      "name": "Play with your group",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Add common loot items like eyes, hands, feet, and color sets.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Loot Looks",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Visual effects for loot items like trails, aura rings, titles and motorcycles.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Loot & crafting",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "More than 150 new items. Items are pieces: collect them, then craft them. Six rewards can only be earned.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Slap Row",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A system for knocking down Spooners after 13 consecutive slaps.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Hologram Indicators",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Unified hologram look for various indicators.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Rose Arena",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Replace Day arena with Rose arena and remove two old night arenas",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Square enemies",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Every enemy is made of loose squares now, in the same comic look as the Spooners.",
+      "note": "Everybody who picks the same world waits in the same place and goes in together.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -516,16 +514,6 @@
       "steps": []
     },
     {
-      "name": "Map and Fog",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A map in the corner of every level that fills in as you explore.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "No Gates, No Countdowns",
       "area": "Spooners game",
       "status": "testing",
@@ -536,143 +524,161 @@
       "steps": []
     },
     {
-      "name": "Endless Survival",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Waves that never stop growing. How far you get earns its own loot.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Final Blow",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Combos charge it, a cracked enemy takes it. Dodge at the last moment to slow time.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Update button",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "The title screen gets the newest version of the game with one press.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Blib",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Blib - Arean 1-3 sections",
-      "watch": "",
-      "updated": 1798562789,
-      "steps": [
-        {
-          "note": "Nightmare Rose: offline preview, 2D fight in a 3D red and black arena",
-          "at": 1798562789,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
-          "at": 1798296656,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Bob the Bot",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Bob the Bot 1-3",
-      "watch": "",
-      "updated": 1798562789,
-      "steps": [
-        {
-          "note": "Nightmare Rose: offline preview, 2D fight in a 3D red and black arena",
-          "at": 1798562789,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
-          "at": 1798307508,
-          "where": "Cutroom"
-        },
-        {
-          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
-          "at": 1798296656,
-          "where": "Cutroom"
-        }
-      ]
-    },
-    {
       "name": "Riding",
       "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
-      "note": "Mini game during queue",
+      "note": "Something to ride while you wait for the others.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Nightmare mode",
+      "name": "Chase levels",
       "area": "Spooners game",
       "status": "planned",
       "statusLabel": "Planned",
-      "note": "Break the hidden weak point in a level to unlock a harder boss and a Nightmare chest.",
+      "note": "The boss hunts you through the level, in the 3D worlds too.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Level roads",
+      "name": "Lost Spooners",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Broken Spooners lie about in the levels. Look closely, they may carry something.",
+      "watch": "",
+      "updated": 1798673155,
+      "steps": [
+        {
+          "note": "Broken, lost Spooners lie in every 3D level again, as 3D models",
+          "at": 1798673155,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "The Pub Bub",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Meet the others in the pub, with a bar, a fire and holograms.",
+      "watch": "",
+      "updated": 1798670003,
+      "steps": [
+        {
+          "note": "The Pub Bub inside and out, the ocean's beach, and an activity at every pond",
+          "at": 1798670003,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Level maker",
       "area": "Cutroom",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Each arena gets its own road of levels, and each level is its own small project.",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Draw a level, place the enemies and play it right away.",
+      "watch": "",
+      "updated": 1798639329,
+      "steps": [
+        {
+          "note": "Game tabs show the 3D enemies and bosses; Level maker makes 3D levels by itself",
+          "at": 1798639329,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Level maker: vine paths, layered side views and Nightshade levels",
+          "at": 1798474366,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Level maker: sliders for plants, clouds, life in the air and effects",
+          "at": 1798432333,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "The pub is the menu",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "No more menu screens: walk up to somebody in the pub to play, shop or change your look.",
+      "watch": "",
+      "updated": 1798579781,
+      "steps": [
+        {
+          "note": "Pub menus on a controller: B goes back and A picks, in every vendor and menu",
+          "at": 1798579781,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Controller support",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "The whole game plays on a controller and on the Steam Deck.",
+      "watch": "",
+      "updated": 1798579781,
+      "steps": [
+        {
+          "note": "Pub menus on a controller: B goes back and A picks, in every vendor and menu",
+          "at": 1798579781,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Levels that change",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Platforms are put together anew from hand-drawn pieces.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Secrets",
+      "name": "Spooner moves",
       "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Secrets show weak point, chest for all",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Rolls, slides, climbs, rope swings and more for your 3D Spooner.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Chase Levels",
+      "name": "Lunaro",
       "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Chase mode where the boss hunts the player.",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "A ball game for two teams, with a goalie in each ring.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Blib's Level Types",
+      "name": "Day, dusk & night",
       "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "Three new level types for Blib's match",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Every place has its own look by day, at dusk and at night.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Animation",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Cut, rig and animate Spooners and bosses.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -684,66 +690,8 @@
       "statusLabel": "Done",
       "note": "This site: the Spooners hub, schedule and community.",
       "watch": "",
-      "updated": 1798764779,
-      "steps": [
-        {
-          "note": "Website loot list: also the 3D loot and the emotes, with the pictures the game shows",
-          "at": 1798764779,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Redone emotes with new features.",
-      "watch": "",
-      "updated": 1798764779,
-      "steps": [
-        {
-          "note": "Website loot list: also the 3D loot and the emotes, with the pictures the game shows",
-          "at": 1798764779,
-          "where": "Spooners game"
-        },
-        {
-          "note": "The 3D loot and emotes are live: notes, and the Play check accepts the live server files",
-          "at": 1798764642,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Play the whole game: newest server files, with the 3D loot and the boss emotes",
-          "at": 1798761568,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Spooner moves",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Rolls, slides, climbs, rope swings and more for your 3D Spooner.",
-      "watch": "",
-      "updated": 1798755388,
-      "steps": [
-        {
-          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
-          "at": 1798755388,
-          "where": "Spooners game"
-        },
-        {
-          "note": "3D levels: more Maneki effects for class moves, enemies, Blib's water, weather and rewards",
-          "at": 1798559187,
-          "where": "Spooners game"
-        },
-        {
-          "note": "3D levels: Maneki effects for class moves, dashes, running, jumping, landing and big hits",
-          "at": 1798556647,
-          "where": "Spooners game"
-        }
-      ]
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Funny slaps",
@@ -751,6 +699,16 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Random slaps with real impact: windmill, giant hand, noodle arm and more, each with its own reaction.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Classes & weapons",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Five classes with their own moves and ultimates, and 30 weapons.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -766,31 +724,11 @@
       "steps": []
     },
     {
-      "name": "Menu",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Play, Character and Shop right from the title screen, no hub.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Discord sign in",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
       "note": "Sign in with Discord in the game, so your coins and items follow you.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Controller support",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Full Xbox layout with dodge, slide, air dash, block and ground pound.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -806,11 +744,31 @@
       "steps": []
     },
     {
+      "name": "Daily rewards",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Come back every day to grow your streak. The first boss win of a day pays extra.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Motion smears",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
       "note": "Cartoon smear frames and motion blur on fast moves.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Level roads",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Each arena gets its own road of levels, and each level is its own small project.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -846,6 +804,16 @@
       "steps": []
     },
     {
+      "name": "Sound effects",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Make sound effects for the game in Sound lab.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Addon lab",
       "area": "Cutroom",
       "status": "done",
@@ -860,37 +828,157 @@
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
-      "note": "Tighter, more fun fighting mechanics",
+      "note": "Faster, tighter fights.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Comic look per arena",
-      "area": "Spooners game",
+      "name": "Enemies & bosses",
+      "area": "Cutroom",
       "status": "done",
       "statusLabel": "Done",
-      "note": "Apply comic look effects to specific arenas.",
+      "note": "A page with every enemy and boss of the game.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Spooner Motion",
+      "name": "Emotes",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
-      "note": "Custom motion settings and sticker faces for 3D Spooners.",
+      "note": "An emote wheel, and new emotes that only bosses drop.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "Broken Spooners",
+      "name": "Comic look",
       "area": "Spooners game",
       "status": "done",
       "statusLabel": "Done",
-      "note": "Add debris and lost parts in levels.",
+      "note": "Ink lines and comic shading, with its own touch for every place.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Layered levels",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Levels with more than one path behind each other.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Spooner faces",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Your Spooner moves and looks the way it feels.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Swimming",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "A frog stroke with a bubble trail.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Common items",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Eyes, hands, feet and color sets for your Spooner.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Trails, auras & motorcycles",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Loot that moves with you: trails, aura rings, titles and motorcycles.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "13 slaps",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Slap somebody 13 times in a row and down they go. A slap back breaks your row.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Platform looks",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "One texture and colour style for every platform.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Fight sounds",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Sounds for every enemy attack, every hit on a boss and the big moments of a fight.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "The Rose's garden",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "The Rose by day, Nightshade at night, each in her own place.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Pearls of light",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Swim past a pearl and the platform around it lights up.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Beam in",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Spooners arrive as a hologram that turns solid from the feet up.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Music everywhere",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Songs for the pub, the levels and every boss fight.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -898,9 +986,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 43,
+      "done": 50,
       "total": 59,
-      "pct": 73
+      "pct": 85
     },
     "groups": [
       {
@@ -917,11 +1005,11 @@
       },
       {
         "name": "Arena",
-        "done": 9,
+        "done": 16,
         "total": 25,
-        "pct": 36
+        "pct": 64
       }
     ]
   },
-  "updated": "2027-01-01 13:12"
+  "updated": "2027-01-01 13:16"
 }
