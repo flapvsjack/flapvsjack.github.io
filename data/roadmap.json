@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A new page to manage enemies in Cutroom.",
       "watch": "",
-      "updated": 1798734774,
+      "updated": 1798768824,
       "steps": [
+        {
+          "note": "Square enemies: loose squares with signal lines, cartoon attacks, eight new kinds; tilt blur 10% lower; the saved class can't get lost",
+          "at": 1798768824,
+          "where": "Spooners game"
+        },
         {
           "note": "3D levels online: the judge refuses made-up enemies, jumps, freezing and other people's health; tests never use the live server",
           "at": 1798734774,
@@ -19,11 +24,6 @@
           "note": "Admin mode, enemies that fight back, walking into every level, cartoon Spooners",
           "at": 1798727679,
           "where": "Spooners game"
-        },
-        {
-          "note": "Enemies & bosses: how the square enemies dash, flank and slam",
-          "at": 1798678213,
-          "where": "Cutroom"
         }
       ]
     },
@@ -42,13 +42,13 @@
           "where": "Spooners game"
         },
         {
-          "note": "Dots on the Spooners' eyes, grass at the pond's edge, slap arena shading, and new sounds",
-          "at": 1798409891,
-          "where": "Spooners game"
-        },
-        {
           "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
           "at": 1798307508,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
+          "at": 1798296656,
           "where": "Cutroom"
         }
       ]
@@ -337,13 +337,13 @@
           "where": "Spooners game"
         },
         {
-          "note": "Dots on the Spooners' eyes, grass at the pond's edge, slap arena shading, and new sounds",
-          "at": 1798409891,
-          "where": "Spooners game"
-        },
-        {
           "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
           "at": 1798307508,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
+          "at": 1798296656,
           "where": "Cutroom"
         }
       ]
@@ -469,13 +469,13 @@
           "where": "Spooners game"
         },
         {
-          "note": "Dots on the Spooners' eyes, grass at the pond's edge, slap arena shading, and new sounds",
-          "at": 1798409891,
-          "where": "Spooners game"
-        },
-        {
           "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
           "at": 1798307508,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
+          "at": 1798296656,
           "where": "Cutroom"
         }
       ]
@@ -495,13 +495,13 @@
           "where": "Spooners game"
         },
         {
-          "note": "Dots on the Spooners' eyes, grass at the pond's edge, slap arena shading, and new sounds",
-          "at": 1798409891,
-          "where": "Spooners game"
-        },
-        {
           "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
           "at": 1798307508,
+          "where": "Cutroom"
+        },
+        {
+          "note": "Overview: arenas and levels are one section, each level shows everything in it, future places and old art left out",
+          "at": 1798296656,
           "where": "Cutroom"
         }
       ]
@@ -847,5 +847,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 18:55"
+  "updated": "2026-12-31 20:00"
 }
