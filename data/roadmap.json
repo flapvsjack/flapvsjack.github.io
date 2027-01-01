@@ -282,6 +282,22 @@
       ]
     },
     {
+      "name": "Loot in 3D",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "",
+      "watch": "",
+      "updated": 1798760449,
+      "steps": [
+        {
+          "note": "Loot in 3D: 153 new items, moving capes, auras, stances and dances, new rarities",
+          "at": 1798760449,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Class moves in 3D",
       "area": "Spooners game",
       "status": "testing",
@@ -540,6 +556,16 @@
       "steps": []
     },
     {
+      "name": "Objectives as holograms, and the supply cart",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "The visual pass",
       "area": "Spooners game",
       "status": "planned",
@@ -562,22 +588,6 @@
           "note": "Docs: checklist of everything left to finish the Spooners game",
           "at": 1798220608,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Loot in 3D",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
-      "watch": "",
-      "updated": 1798760449,
-      "steps": [
-        {
-          "note": "Loot in 3D: 153 new items, moving capes, auras, stances and dances, new rarities",
-          "at": 1798760449,
-          "where": "Spooners game"
         }
       ]
     },
@@ -607,16 +617,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "A bright blue and gold cathedral in the sky. Relics let your group in to earn Sky armor and Sky versions of the classes, as often as you like.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Objectives as holograms, and the supply cart",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -1087,5 +1087,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 17:52"
+  "updated": "2027-01-01 17:53"
 }
