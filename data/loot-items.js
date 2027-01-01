@@ -1060,6 +1060,14 @@ window.SPOONERS_LOOT = {
   "name": "Coral Branches",
   "pic": "assets/loot/loot-ears-gills.png"
  },
+ "loot-face-hollowmask": {
+  "name": "Hollow Mask",
+  "pic": "assets/loot/loot-face-hollowmask.png"
+ },
+ "loot-hat-hollowcrown": {
+  "name": "Hollow Crown",
+  "pic": "assets/loot/loot-hat-hollowcrown.png"
+ },
  "loot-aura-flames": {
   "name": "Blazing Spirit",
   "pic": "assets/loot/loot-aura-flames.png"
@@ -1124,6 +1132,18 @@ window.SPOONERS_LOOT = {
   "name": "School of Fish",
   "pic": "assets/loot/loot-aura-school.png"
  },
+ "loot-aura-might": {
+  "name": "Aura of Might",
+  "pic": "assets/loot/loot-aura-might.png"
+ },
+ "loot-aura-guard": {
+  "name": "Aura of the Guard",
+  "pic": "assets/loot/loot-aura-guard.png"
+ },
+ "loot-aura-fortune": {
+  "name": "Aura of Fortune",
+  "pic": "assets/loot/loot-aura-fortune.png"
+ },
  "loot-trail-flower": {
   "name": "Flower Path",
   "pic": "assets/loot/loot-trail-flower.png"
@@ -1163,6 +1183,10 @@ window.SPOONERS_LOOT = {
  "loot-trail-tyre": {
   "name": "Hot Rubber",
   "pic": "assets/loot/loot-trail-tyre.png"
+ },
+ "loot-trail-gas": {
+  "name": "Hollow Gas",
+  "pic": "assets/loot/loot-trail-gas.png"
  },
  "loot-ring-runes": {
   "name": "Rune Circle",
