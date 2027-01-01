@@ -316,11 +316,6 @@
           "where": "Spooners game"
         },
         {
-          "note": "Overhead game, step 4: all 12 enemies with their own attacks, the Rock monster and its chest",
-          "at": 1798347315,
-          "where": "Spooners game"
-        },
-        {
           "note": "Game: the Rock monster, Blib's new enemies and sea plants, Road Chase and Bob's arena sounds are in Cutroom; the size of all enemies can be ",
           "at": 1798307508,
           "where": "Cutroom"
@@ -592,6 +587,27 @@
       "steps": []
     },
     {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Redone emotes with new features.",
+      "watch": "",
+      "updated": 1798761568,
+      "steps": [
+        {
+          "note": "Play the whole game: newest server files, with the 3D loot and the boss emotes",
+          "at": 1798761568,
+          "where": "Spooners game"
+        },
+        {
+          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
+          "at": 1798755388,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Spooner moves",
       "area": "Spooners game",
       "status": "done",
@@ -613,22 +629,6 @@
         {
           "note": "3D levels: Maneki effects for class moves, dashes, running, jumping, landing and big hits",
           "at": 1798556647,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Redone emotes with new features.",
-      "watch": "",
-      "updated": 1798755388,
-      "steps": [
-        {
-          "note": "3D levels: menu, looks, emotes, class moves, towers, visual pass and task display",
-          "at": 1798755388,
           "where": "Spooners game"
         }
       ]
@@ -837,5 +837,5 @@
       }
     ]
   },
-  "updated": "2026-12-31 16:18"
+  "updated": "2026-12-31 18:00"
 }
