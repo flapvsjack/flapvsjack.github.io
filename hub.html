@@ -291,6 +291,7 @@ footer a { color:#fff; }
   <input type="range" id="mpVol" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
 </div>
 
+<script src="data/loot-items.js"></script>
 <script src="roadmap.js?v=f9238e0a"></script>
 <script src="site-custom.js?v=67bdb9b2"></script>
 <script src="spooner-look.js?v=2561fcd9"></script>
@@ -515,7 +516,9 @@ footer a { color:#fff; }
   function needSignIn(what) { return `<p class="note">Sign in to ${what}.</p>` + cta("SIGN IN", 'data-act="signin"'); }
   function thumb(id) {
     const p = SPD && SPD.parts && SPD.parts[id];
-    return p ? `<img class="th" src="spooners/${esc(p.src)}" alt="" loading="lazy">` : `<span class="th blank" aria-hidden="true">✨</span>`;
+    const l = (window.SPOONERS_LOOT || {})[id];   // loot from chests and crafting (data/loot-items.js)
+    const src = p ? "spooners/" + p.src : l && l.pic;
+    return src ? `<img class="th" src="${esc(src)}" alt="" loading="lazy">` : `<span class="th blank" aria-hidden="true">✨</span>`;
   }
   const TIER_ORDER = ["common", "uncommon", "rare", "legendary", "mythic"];
   function tierOf(it) { return ECON && ECON.tiers && ECON.tiers[it.tier] ? ECON.tiers[it.tier] : null; }
@@ -559,7 +562,7 @@ footer a { color:#fff; }
   }
   function creatorHtml() {
     if (!user) return needSignIn("dress your Spooner");
-    const zones = bodyZones(), mine = shop.filter(it => owned[it.id]).concat(Object.keys(owned).filter(id => !shop.some(s => s.id === id)).map(id => ({ id, name: ((SPD && SPD.items || []).find(i => i.id === id) || {}).name || id, chest: true })));   // from a treasure chest (not sold in the shop)
+    const zones = bodyZones(), mine = shop.filter(it => owned[it.id]).concat(Object.keys(owned).filter(id => !shop.some(s => s.id === id)).map(id => ({ id, name: ((SPD && SPD.items || []).find(i => i.id === id) || (window.SPOONERS_LOOT || {})[id] || {}).name || id, chest: true })));   // from a treasure chest (not sold in the shop)
     let h = "";
     if (zones.length) h += `<div class="kick" style="margin-top:16px">BODY COLOUR</div>` + zones.map(z => `<div class="cz"><span>${esc(z.name)}</span>${swatches("data-paint", z.id, look.paint[z.id])}</div>`).join("");
     h += `<div class="kick" style="margin-top:16px">WEARING</div>`;
