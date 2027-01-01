@@ -549,6 +549,16 @@
       "steps": []
     },
     {
+      "name": "The Sky",
+      "area": "Spooners game",
+      "status": "planned",
+      "statusLabel": "Planned",
+      "note": "A bright blue and gold cathedral in the sky. Relics let your group in to earn Sky armor and Sky versions of the classes, as often as you like.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Lost Spooners",
       "area": "Spooners game",
       "status": "done",
@@ -1016,5 +1026,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 14:50"
+  "updated": "2027-01-01 15:42"
 }
