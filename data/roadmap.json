@@ -34,8 +34,13 @@
       "statusLabel": "Testing",
       "note": "Each class has its own skill tree up to level 30. After that Mastery goes on without a last level.",
       "watch": "",
-      "updated": 1798862122,
+      "updated": 1798863540,
       "steps": [
+        {
+          "note": "Removes skill trees and updates sound effects and music references in Spooners game",
+          "at": 1798863540,
+          "where": "Spooners game"
+        },
         {
           "note": "Removes skill trees and updates sound effects and music references",
           "at": 1798862122,
@@ -389,22 +394,6 @@
       ]
     },
     {
-      "name": "Overload",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A difficulty number without an end. Beat a boss on it to open the next.",
-      "watch": "",
-      "updated": 1798652683,
-      "steps": [
-        {
-          "note": "Overload: a difficulty number without an end, picked on the ENDLESS page",
-          "at": 1798652683,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "testing",
@@ -545,6 +534,16 @@
       "steps": []
     },
     {
+      "name": "Overload",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A difficulty number without an end. Beat a boss on it to open the next.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Objectives as holograms, and the supply cart",
       "area": "Spooners game",
       "status": "testing",
@@ -627,8 +626,13 @@
       "statusLabel": "Done",
       "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
-      "updated": 1798862122,
+      "updated": 1798863540,
       "steps": [
+        {
+          "note": "Removes skill trees and updates sound effects and music references in Spooners game",
+          "at": 1798863540,
+          "where": "Spooners game"
+        },
         {
           "note": "Removes skill trees and updates sound effects and music references",
           "at": 1798862122,
@@ -637,11 +641,6 @@
         {
           "note": "Adds sound effects and updates music references for specific moments",
           "at": 1798861969,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Adds sound effects for specific moments and updates music references",
-          "at": 1798860221,
           "where": "Spooners game"
         }
       ]
@@ -1103,5 +1102,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 21:56"
+  "updated": "2027-01-01 22:22"
 }
