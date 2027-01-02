@@ -1062,9 +1062,9 @@
   ],
   "game": {
     "spooners": {
-      "done": 48,
+      "done": 49,
       "total": 59,
-      "pct": 81
+      "pct": 83
     },
     "groups": [
       {
@@ -1081,9 +1081,9 @@
       },
       {
         "name": "Arena",
-        "done": 14,
+        "done": 15,
         "total": 25,
-        "pct": 56
+        "pct": 60
       },
       {
         "name": "Skydive",
@@ -1093,5 +1093,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 19:09"
+  "updated": "2027-01-01 20:03"
 }
