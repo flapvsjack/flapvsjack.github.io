@@ -383,22 +383,6 @@
       ]
     },
     {
-      "name": "Waiting places",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Catch fireflies, fish, or dig for treasure. Walk right and the adventure starts.",
-      "watch": "",
-      "updated": 1798670003,
-      "steps": [
-        {
-          "note": "The Pub Bub inside and out, the ocean's beach, and an activity at every pond",
-          "at": 1798670003,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "testing",
@@ -524,6 +508,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "A desert canyon and a city mall to fight through, each with its own rooms and rides.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Waiting places",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Catch fireflies, fish, or dig for treasure. Walk right and the adventure starts.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -683,22 +677,6 @@
         {
           "note": "Broken, lost Spooners lie in every 3D level again, as 3D models",
           "at": 1798673155,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "The Pub Bub",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Meet the others in the pub, with a bar, a fire and holograms.",
-      "watch": "",
-      "updated": 1798670003,
-      "steps": [
-        {
-          "note": "The Pub Bub inside and out, the ocean's beach, and an activity at every pond",
-          "at": 1798670003,
           "where": "Spooners game"
         }
       ]
@@ -1000,6 +978,16 @@
       "steps": []
     },
     {
+      "name": "The Pub Bub",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Meet the others in the pub, with a bar, a fire and holograms.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "Trails, auras & motorcycles",
       "area": "Spooners game",
       "status": "done",
@@ -1107,5 +1095,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 00:10"
+  "updated": "2027-01-02 00:44"
 }
