@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A harder, red and black version of a boss, with its own chest.",
       "watch": "",
-      "updated": 1798858960,
+      "updated": 1798859183,
       "steps": [
+        {
+          "note": "Fixes sound effects and updates nightmare levels and songs",
+          "at": 1798859183,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
           "at": 1798858960,
@@ -19,11 +24,6 @@
           "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
           "at": 1798858601,
           "where": "Cutroom"
-        },
-        {
-          "note": "Nightmare Blib (the way leads down) and Nightmare Bob (the way leads up), previews: 2D fights of red and black squares; every class has its ",
-          "at": 1798842839,
-          "where": "Spooners game"
         }
       ]
     },
@@ -626,6 +626,38 @@
       "steps": []
     },
     {
+      "name": "Sound effects",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Make sound effects for the game in Sound lab.",
+      "watch": "",
+      "updated": 1798859183,
+      "steps": [
+        {
+          "note": "Fixes sound effects and updates nightmare levels and songs",
+          "at": 1798859183,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Addon lab",
+      "area": "Cutroom",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Try new game add-ons in a test copy, with sliders and a live preview.",
+      "watch": "",
+      "updated": 1798859178,
+      "steps": [
+        {
+          "note": "Removes addon lab feature and related files",
+          "at": 1798859178,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
       "name": "Lost Spooners",
       "area": "Spooners game",
       "status": "done",
@@ -874,26 +906,6 @@
       "steps": []
     },
     {
-      "name": "Sound effects",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Make sound effects for the game in Sound lab.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Addon lab",
-      "area": "Cutroom",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Try new game add-ons in a test copy, with sliders and a live preview.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Fight feel",
       "area": "Spooners game",
       "status": "done",
@@ -1081,5 +1093,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 21:04"
+  "updated": "2027-01-01 21:08"
 }
