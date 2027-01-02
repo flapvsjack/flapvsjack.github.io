@@ -28,6 +28,27 @@
       ]
     },
     {
+      "name": "The factory",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Between the mall and Bob: stamping presses, welding, paint, and belts where robots wake up.",
+      "watch": "",
+      "updated": 1798870228,
+      "steps": [
+        {
+          "note": "The City's Adventure is a subway with two trains that ride out over the city; first Sky level; Road rig; deeper skyscraper; factory floor",
+          "at": 1798870228,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Levels: canyon walls, desert wind, two wide desert roads, mall and factory",
+          "at": 1798720095,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Skill trees & Mastery",
       "area": "Spooners game",
       "status": "testing",
@@ -325,22 +346,6 @@
         {
           "note": "Life in the sea: coral on every platform, fish and floating sand in the underwater levels",
           "at": 1798733257,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "The factory",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Between the mall and Bob: stamping presses, welding, paint, and belts where robots wake up.",
-      "watch": "",
-      "updated": 1798720095,
-      "steps": [
-        {
-          "note": "Levels: canyon walls, desert wind, two wide desert roads, mall and factory",
-          "at": 1798720095,
           "where": "Spooners game"
         }
       ]
@@ -1102,5 +1107,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 22:52"
+  "updated": "2027-01-02 00:10"
 }
