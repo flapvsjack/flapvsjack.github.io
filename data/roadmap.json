@@ -278,11 +278,6 @@
           "note": "Square enemies: 30% smaller, dash and flank as a row of squares, larger ones slam",
           "at": 1798678212,
           "where": "Spooners game"
-        },
-        {
-          "note": "Square enemies in class colours: each colour is hurt only by its class",
-          "at": 1798610442,
-          "where": "Spooners game"
         }
       ]
     },
@@ -1086,5 +1081,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 20:57"
+  "updated": "2027-01-01 21:01"
 }
