@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A harder, red and black version of a boss, with its own chest.",
       "watch": "",
-      "updated": 1798842839,
+      "updated": 1798858601,
       "steps": [
+        {
+          "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
+          "at": 1798858601,
+          "where": "Cutroom"
+        },
         {
           "note": "Nightmare Blib (the way leads down) and Nightmare Bob (the way leads up), previews: 2D fights of red and black squares; every class has its ",
           "at": 1798842839,
@@ -1081,5 +1086,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 20:48"
+  "updated": "2027-01-01 20:57"
 }
