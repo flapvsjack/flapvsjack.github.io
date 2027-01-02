@@ -28,6 +28,27 @@
       ]
     },
     {
+      "name": "Skill trees & Mastery",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Each class has its own skill tree up to level 30. After that Mastery goes on without a last level.",
+      "watch": "",
+      "updated": 1798862122,
+      "steps": [
+        {
+          "note": "Removes skill trees and updates sound effects and music references",
+          "at": 1798862122,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Grind loot, second skill tree, Endless Survival, living world map, title and pub polish",
+          "at": 1798820819,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Hologram signs",
       "area": "Spooners game",
       "status": "testing",
@@ -145,27 +166,6 @@
         {
           "note": "Loot in 3D: 153 new items, moving capes, auras, stances and dances, new rarities",
           "at": 1798760449,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Skill trees & Mastery",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Each class has its own skill tree up to level 30. After that Mastery goes on without a last level.",
-      "watch": "",
-      "updated": 1798820819,
-      "steps": [
-        {
-          "note": "Grind loot, second skill tree, Endless Survival, living world map, title and pub polish",
-          "at": 1798820819,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Mastery: endless levels after 30, points, stars and rewards",
-          "at": 1798651673,
           "where": "Spooners game"
         }
       ]
@@ -627,8 +627,13 @@
       "statusLabel": "Done",
       "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
-      "updated": 1798861969,
+      "updated": 1798862122,
       "steps": [
+        {
+          "note": "Removes skill trees and updates sound effects and music references",
+          "at": 1798862122,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds sound effects and updates music references for specific moments",
           "at": 1798861969,
@@ -637,11 +642,6 @@
         {
           "note": "Adds sound effects for specific moments and updates music references",
           "at": 1798860221,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Adds sound effects for specific moments in levels and bosses",
-          "at": 1798859709,
           "where": "Spooners game"
         }
       ]
@@ -1103,5 +1103,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 21:52"
+  "updated": "2027-01-01 21:56"
 }
