@@ -592,6 +592,22 @@
       "steps": []
     },
     {
+      "name": "Controller support",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "The whole game plays on a controller and on the Steam Deck.",
+      "watch": "",
+      "updated": 1798878837,
+      "steps": [
+        {
+          "note": "Split screen for up to 4: hold Menu on another controller to join; a picture each while you explore, one for all in boss fights and rides. L",
+          "at": 1798878837,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Sound effects",
       "area": "Cutroom",
       "status": "done",
@@ -770,16 +786,6 @@
       "status": "done",
       "statusLabel": "Done",
       "note": "Sign in with Discord in the game, so your coins and items follow you.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Controller support",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "The whole game plays on a controller and on the Steam Deck.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -1062,5 +1068,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 01:52"
+  "updated": "2027-01-02 02:34"
 }
