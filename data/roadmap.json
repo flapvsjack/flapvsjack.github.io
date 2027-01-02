@@ -289,11 +289,6 @@
           "note": "World map, roadblocks, mall rooms, animals, boss bars and a day of level fixes",
           "at": 1798778067,
           "where": "Spooners game"
-        },
-        {
-          "note": "Long objectives, secrets and a corner map with fog in every 3D level",
-          "at": 1798682588,
-          "where": "Spooners game"
         }
       ]
     },
@@ -362,38 +357,6 @@
       ]
     },
     {
-      "name": "Secrets",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Hidden chests, keys off the path, and a chest only the night shows.",
-      "watch": "",
-      "updated": 1798682588,
-      "steps": [
-        {
-          "note": "Long objectives, secrets and a corner map with fog in every 3D level",
-          "at": 1798682588,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Map and Fog",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A map in the corner of every level that fills in as you explore.",
-      "watch": "",
-      "updated": 1798682588,
-      "steps": [
-        {
-          "note": "Long objectives, secrets and a corner map with fog in every 3D level",
-          "at": 1798682588,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "testing",
@@ -439,6 +402,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Downhill slopes and sliding vines on the way to Nightshade.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Secrets",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Hidden chests, keys off the path, and a chest only the night shows.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -509,6 +482,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "A desert canyon and a city mall to fight through, each with its own rooms and rides.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Map and Fog",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A map in the corner of every level that fills in as you explore.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -626,8 +609,13 @@
       "statusLabel": "Done",
       "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
-      "updated": 1798863540,
+      "updated": 1798873796,
       "steps": [
+        {
+          "note": "Adds new features and updates sound effects for Spooners game",
+          "at": 1798873796,
+          "where": "Spooners game"
+        },
         {
           "note": "Removes skill trees and updates sound effects and music references in Spooners game",
           "at": 1798863540,
@@ -636,11 +624,6 @@
         {
           "note": "Removes skill trees and updates sound effects and music references",
           "at": 1798862122,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Adds sound effects and updates music references for specific moments",
-          "at": 1798861969,
           "where": "Spooners game"
         }
       ]
@@ -1090,5 +1073,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 00:56"
+  "updated": "2027-01-02 01:11"
 }
