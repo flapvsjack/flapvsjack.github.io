@@ -28,6 +28,22 @@
       ]
     },
     {
+      "name": "Rock monster",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A heap of living rock on the way to Nightshade that stomps and throws boulders. It has its own chest.",
+      "watch": "",
+      "updated": 1798872361,
+      "steps": [
+        {
+          "note": "Test: everybody has their own Rock monster chest since 27 December; the old check still looked for the shared one",
+          "at": 1798872361,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "The factory",
       "area": "Spooners game",
       "status": "testing",
@@ -453,16 +469,6 @@
       "steps": []
     },
     {
-      "name": "Rock monster",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A heap of living rock on the way to Nightshade that stomps and throws boulders. It has its own chest.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Blib's busier level",
       "area": "Spooners game",
       "status": "testing",
@@ -662,22 +668,6 @@
           "note": "Removes addon lab feature and related files",
           "at": 1798859178,
           "where": "Cutroom"
-        }
-      ]
-    },
-    {
-      "name": "Lost Spooners",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "Broken Spooners lie about in the levels. Look closely, they may carry something.",
-      "watch": "",
-      "updated": 1798673155,
-      "steps": [
-        {
-          "note": "Broken, lost Spooners lie in every 3D level again, as 3D models",
-          "at": 1798673155,
-          "where": "Spooners game"
         }
       ]
     },
@@ -998,6 +988,16 @@
       "steps": []
     },
     {
+      "name": "Lost Spooners",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "Broken Spooners lie about in the levels. Look closely, they may carry something.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
       "name": "13 slaps",
       "area": "Spooners game",
       "status": "done",
@@ -1095,5 +1095,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 00:44"
+  "updated": "2027-01-02 00:47"
 }
