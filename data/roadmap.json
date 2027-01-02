@@ -12,6 +12,32 @@
       "steps": []
     },
     {
+      "name": "Split screen",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Up to 4 Spooners on one screen in the levels, each with their own class and view. Hold Menu on another controller to join.",
+      "watch": "",
+      "updated": 1798897569,
+      "steps": [
+        {
+          "note": "Godot's id files for the split screen scripts",
+          "at": 1798897569,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Split screen in online levels: each friend on the screen is a player of their own there; slaps between players push again online",
+          "at": 1798897447,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Split screen: twelve fixes from the audit (a friend's View button, being carried, the rides' speed, healing, shields, the emote wheel and mo",
+          "at": 1798879595,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Road Chase",
       "area": "Spooners game",
       "status": "testing",
@@ -28,27 +54,6 @@
         {
           "note": "Rescues in Skydive, Road Chase, Bob's building and Blib's maze",
           "at": 1798829599,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
-      "name": "Split screen",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Up to 4 Spooners on one screen in the levels, each with their own class and view. Hold Menu on another controller to join.",
-      "watch": "",
-      "updated": 1798879595,
-      "steps": [
-        {
-          "note": "Split screen: twelve fixes from the audit (a friend's View button, being carried, the rides' speed, healing, shields, the emote wheel and mo",
-          "at": 1798879595,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Split screen for up to 4: hold Menu on another controller to join; a picture each while you explore, one for all in boss fights and rides. L",
-          "at": 1798878837,
           "where": "Spooners game"
         }
       ]
@@ -1164,5 +1169,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 07:19"
+  "updated": "2027-01-02 07:47"
 }
