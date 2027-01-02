@@ -8,8 +8,13 @@
       "statusLabel": "Building",
       "note": "A harder, red and black version of a boss, with its own chest.",
       "watch": "",
-      "updated": 1798858601,
+      "updated": 1798858960,
       "steps": [
+        {
+          "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
+          "at": 1798858960,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
           "at": 1798858601,
@@ -18,11 +23,6 @@
         {
           "note": "Nightmare Blib (the way leads down) and Nightmare Bob (the way leads up), previews: 2D fights of red and black squares; every class has its ",
           "at": 1798842839,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Nightmare Weed, a preview: a 2D fight of red and black squares whose ledges lead left; every class has its own job",
-          "at": 1798842270,
           "where": "Spooners game"
         }
       ]
@@ -1081,5 +1081,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 21:01"
+  "updated": "2027-01-01 21:04"
 }
