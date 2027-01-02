@@ -310,11 +310,6 @@
           "note": "Square enemies: loose squares with signal lines, cartoon attacks, eight new kinds; tilt blur 10% lower; the saved class can't get lost",
           "at": 1798768824,
           "where": "Spooners game"
-        },
-        {
-          "note": "Square enemies: 30% smaller, dash and flank as a row of squares, larger ones slam",
-          "at": 1798678212,
-          "where": "Spooners game"
         }
       ]
     },
@@ -1095,5 +1090,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 00:47"
+  "updated": "2027-01-02 00:56"
 }
