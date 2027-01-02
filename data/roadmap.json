@@ -632,8 +632,13 @@
       "statusLabel": "Done",
       "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
-      "updated": 1798859507,
+      "updated": 1798859709,
       "steps": [
+        {
+          "note": "Adds sound effects for specific moments in levels and bosses",
+          "at": 1798859709,
+          "where": "Spooners game"
+        },
         {
           "note": "Fixes sound effects and removes addon lab feature",
           "at": 1798859507,
@@ -1103,5 +1108,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 21:14"
+  "updated": "2027-01-01 21:17"
 }
