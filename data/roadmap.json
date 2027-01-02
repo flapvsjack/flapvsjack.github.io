@@ -336,22 +336,6 @@
       ]
     },
     {
-      "name": "Life in the sea",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "Coral, fish and sand in the ocean levels.",
-      "watch": "",
-      "updated": 1798733257,
-      "steps": [
-        {
-          "note": "Life in the sea: coral on every platform, fish and floating sand in the underwater levels",
-          "at": 1798733257,
-          "where": "Spooners game"
-        }
-      ]
-    },
-    {
       "name": "Blib",
       "area": "Spooners game",
       "status": "testing",
@@ -497,6 +481,16 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Catch fireflies, fish, or dig for treasure. Walk right and the adventure starts.",
+      "watch": "",
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Life in the sea",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Coral, fish and sand in the ocean levels.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -1068,5 +1062,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 01:24"
+  "updated": "2027-01-02 01:52"
 }
