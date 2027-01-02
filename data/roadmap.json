@@ -167,11 +167,6 @@
           "note": "Mastery: endless levels after 30, points, stars and rewards",
           "at": 1798651673,
           "where": "Spooners game"
-        },
-        {
-          "note": "Skill trees for Chrome Knight, Hexcoder, Synth Cleric and Drone Ranger",
-          "at": 1798650230,
-          "where": "Spooners game"
         }
       ]
     },
@@ -632,8 +627,13 @@
       "statusLabel": "Done",
       "note": "Make sound effects for the game in Sound lab.",
       "watch": "",
-      "updated": 1798860221,
+      "updated": 1798861969,
       "steps": [
+        {
+          "note": "Adds sound effects and updates music references for specific moments",
+          "at": 1798861969,
+          "where": "Spooners game"
+        },
         {
           "note": "Adds sound effects for specific moments and updates music references",
           "at": 1798860221,
@@ -642,11 +642,6 @@
         {
           "note": "Adds sound effects for specific moments in levels and bosses",
           "at": 1798859709,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Fixes sound effects and removes addon lab feature",
-          "at": 1798859507,
           "where": "Spooners game"
         }
       ]
@@ -1108,5 +1103,5 @@
       }
     ]
   },
-  "updated": "2027-01-01 21:26"
+  "updated": "2027-01-01 21:52"
 }
