@@ -2,28 +2,70 @@
   "by": "Cutroom › Build › Roadmap",
   "features": [
     {
-      "name": "Nightmare mode",
+      "name": "The Sky",
       "area": "Spooners game",
       "status": "building",
       "statusLabel": "Building",
-      "note": "A harder, red and black version of a boss, with its own chest.",
+      "note": "A bright blue and gold cathedral in the sky, with a train between its halls. The first level is built. Later, relics let your group in to earn Sky armor and Sky versions of the classes.",
       "watch": "",
-      "updated": 1798859183,
+      "updated": 0,
+      "steps": []
+    },
+    {
+      "name": "Split screen",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Up to 4 Spooners on one screen in the levels, each with their own class and view. Hold Menu on another controller to join.",
+      "watch": "",
+      "updated": 1798879595,
       "steps": [
         {
-          "note": "Fixes sound effects and updates nightmare levels and songs",
-          "at": 1798859183,
+          "note": "Split screen: twelve fixes from the audit (a friend's View button, being carried, the rides' speed, healing, shields, the emote wheel and mo",
+          "at": 1798879595,
           "where": "Spooners game"
         },
         {
-          "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
-          "at": 1798858960,
+          "note": "Split screen for up to 4: hold Menu on another controller to join; a picture each while you explore, one for all in boss fights and rides. L",
+          "at": 1798878837,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Player chat",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Type to other Spooners in the pub, at the ponds and in the levels. Bad words get filtered out.",
+      "watch": "",
+      "updated": 1798876031,
+      "steps": [
+        {
+          "note": "Players can type to each other: bubbles in the pub, at ponds, in matches and 3D levels; banned words never shown",
+          "at": 1798876031,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Animals in the levels",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Birds, fish and other animals live in the levels and get out of your way.",
+      "watch": "",
+      "updated": 1798872811,
+      "steps": [
+        {
+          "note": "40% fewer animals and fish in every level; the Funnel opens again",
+          "at": 1798872811,
           "where": "Spooners game"
         },
         {
-          "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
-          "at": 1798858601,
-          "where": "Cutroom"
+          "note": "World map, roadblocks, mall rooms, animals, boss bars and a day of level fixes",
+          "at": 1798778067,
+          "where": "Spooners game"
         }
       ]
     },
@@ -44,11 +86,32 @@
       ]
     },
     {
+      "name": "Desert Canyon and City Subway",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A desert canyon to cross, and a city subway with trains that ride out over the city.",
+      "watch": "",
+      "updated": 1798871482,
+      "steps": [
+        {
+          "note": "Game pages: the City's Adventure is a subway, not a mall",
+          "at": 1798871482,
+          "where": "Cutroom"
+        },
+        {
+          "note": "The City's Adventure is a subway with two trains that ride out over the city; first Sky level; Road rig; deeper skyscraper; factory floor",
+          "at": 1798870228,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "The factory",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Between the mall and Bob: stamping presses, welding, paint, and belts where robots wake up.",
+      "note": "Between the subway and Bob: stamping presses, welding, paint, and belts where robots wake up.",
       "watch": "",
       "updated": 1798870228,
       "steps": [
@@ -81,6 +144,74 @@
         {
           "note": "Grind loot, second skill tree, Endless Survival, living world map, title and pub polish",
           "at": 1798820819,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
+      "name": "Nightmare mode",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "A harder, red and black version of every boss, with its own chest.",
+      "watch": "",
+      "updated": 1798859183,
+      "steps": [
+        {
+          "note": "Fixes sound effects and updates nightmare levels and songs",
+          "at": 1798859183,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
+          "at": 1798858960,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Adds new nightmare levels and songs, updates sound handling and overview display",
+          "at": 1798858601,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "The visual pass",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "New light, richer ground and more to see in every level.",
+      "watch": "",
+      "updated": 1798842097,
+      "steps": [
+        {
+          "note": "The finish of the light steps down by itself on a machine that is too slow (half its work, then none); edge smoothing as a switch that start",
+          "at": 1798842097,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Progress list for players brought up to date; finished parts ticked",
+          "at": 1798831483,
+          "where": "Spooners game"
+        },
+        {
+          "note": "Docs: checklist of everything left to finish the Spooners game",
+          "at": 1798220608,
+          "where": "Cutroom"
+        }
+      ]
+    },
+    {
+      "name": "Boss intros",
+      "area": "Spooners game",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "Every boss makes an entrance of its own before the fight, seen from the side.",
+      "watch": "",
+      "updated": 1798838905,
+      "steps": [
+        {
+          "note": "Boss intros: a 2D camera and each boss's own entrance, instead of a flat drawing",
+          "at": 1798838905,
           "where": "Spooners game"
         }
       ]
@@ -308,7 +439,7 @@
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "",
+      "note": "Chests and the items in them, made for the 3D levels.",
       "watch": "",
       "updated": 1798760449,
       "steps": [
@@ -376,11 +507,11 @@
       "steps": []
     },
     {
-      "name": "Forest rides",
+      "name": "Coaster rides",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Downhill slopes and sliding vines on the way to Nightshade.",
+      "note": "Vines in the forest and mine carts in the desert carry you along like a roller coaster.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -440,7 +571,7 @@
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Forest, ocean, city and desert, joined together. Find keys and break seals to open each boss's lair.",
+      "note": "Forest, ocean, city and desert, joined together. Find keys and break seals to open each boss's lair, and travel to places you've found.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -451,16 +582,6 @@
       "status": "testing",
       "statusLabel": "Testing",
       "note": "Up to 24 Spooners in one 3D level, and a vote after the boss picks where to go next.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "Desert Canyon and City Mall",
-      "area": "Spooners game",
-      "status": "testing",
-      "statusLabel": "Testing",
-      "note": "A desert canyon and a city mall to fight through, each with its own rooms and rides.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -500,7 +621,7 @@
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "Walk from the pub straight into an adventure: no gates and no timers.",
+      "note": "Walk from the pub straight into an adventure: no gates, no timers and no stop in between.",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -516,40 +637,24 @@
       "steps": []
     },
     {
-      "name": "Objectives as holograms, and the supply cart",
+      "name": "Hologram goals & supply cart",
       "area": "Spooners game",
       "status": "testing",
       "statusLabel": "Testing",
-      "note": "",
+      "note": "Every goal is a hologram you can read from afar, and a supply cart needs you to bring it home.",
       "watch": "",
       "updated": 0,
       "steps": []
     },
     {
-      "name": "The visual pass",
+      "name": "The task display",
       "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
+      "status": "testing",
+      "statusLabel": "Testing",
+      "note": "What to do next and what you get for it, on one small card.",
       "watch": "",
-      "updated": 1798842097,
-      "steps": [
-        {
-          "note": "The finish of the light steps down by itself on a machine that is too slow (half its work, then none); edge smoothing as a switch that start",
-          "at": 1798842097,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Progress list for players brought up to date; finished parts ticked",
-          "at": 1798831483,
-          "where": "Spooners game"
-        },
-        {
-          "note": "Docs: checklist of everything left to finish the Spooners game",
-          "at": 1798220608,
-          "where": "Cutroom"
-        }
-      ]
+      "updated": 0,
+      "steps": []
     },
     {
       "name": "Riding",
@@ -567,26 +672,6 @@
       "status": "planned",
       "statusLabel": "Planned",
       "note": "The boss hunts you through the level, in the 3D worlds too.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "The Sky",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "A bright blue and gold cathedral in the sky. Relics let your group in to earn Sky armor and Sky versions of the classes, as often as you like.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
-      "name": "The task display",
-      "area": "Spooners game",
-      "status": "planned",
-      "statusLabel": "Planned",
-      "note": "",
       "watch": "",
       "updated": 0,
       "steps": []
@@ -1074,5 +1159,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 02:49"
+  "updated": "2027-01-02 06:54"
 }
