@@ -334,6 +334,20 @@
   "posts": [
     {
       "kind": "update",
+      "date": "2027-01-02",
+      "title": "Split screen and player chat",
+      "text": "Now being tested: up to 4 Spooners on one screen. Hold Menu on another controller in a level to jump in, each with your own class and your own view. You share one picture for boss fights and rides. It works offline in the levels for now.\n\nYou can also type to other Spooners in the pub, at the ponds and in the levels. Bad words get filtered out.",
+      "link": ""
+    },
+    {
+      "kind": "update",
+      "date": "2027-01-02",
+      "title": "Ride the subway, reach the Sky",
+      "text": "The City has a whole subway to fight through, with trains that ride out over the city. The first Sky level is being tested too, and every boss gets a red and black nightmare version. Walking from the pub to the ponds and into a level is smoother, with no stop in between.",
+      "link": ""
+    },
+    {
+      "kind": "update",
       "date": "2027-01-01",
       "title": "Spooners is going 3D",
       "text": "The next version of the game is being tested: a forest, an ocean, a city and a desert, joined by one world map, with a boss at the end of each. Open roadblocks, find keys, charge your Final Blow and take your group in with you. It isn't open to everyone yet. You'll hear it here and in the Discord first.",
@@ -345,6 +359,16 @@
       "title": "New loot, and a long way to climb",
       "text": "Coming with the 3D version: more than 150 new items, with moving capes, auras, stances and dances, and emotes from bosses. Items are pieces now: collect them, then craft them. Each class gets its own skill tree, Mastery goes on without an end, and six rewards can only be earned.",
       "link": ""
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/gallery/split-screen-4-players.webp",
+      "title": "Four Spooners on one screen, in the ocean"
+    },
+    {
+      "src": "assets/gallery/split-screen-2-players.webp",
+      "title": "Two Spooners in the forest"
     }
   ]
 }
