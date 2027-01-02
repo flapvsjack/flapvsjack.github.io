@@ -56,11 +56,6 @@
           "note": "The City's Adventure is a subway with two trains that ride out over the city; first Sky level; Road rig; deeper skyscraper; factory floor",
           "at": 1798870228,
           "where": "Spooners game"
-        },
-        {
-          "note": "Levels: canyon walls, desert wind, two wide desert roads, mall and factory",
-          "at": 1798720095,
-          "where": "Spooners game"
         }
       ]
     },
@@ -1073,5 +1068,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 01:11"
+  "updated": "2027-01-02 01:24"
 }
