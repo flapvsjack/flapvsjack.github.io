@@ -592,6 +592,22 @@
       "steps": []
     },
     {
+      "name": "Emotes",
+      "area": "Spooners game",
+      "status": "done",
+      "statusLabel": "Done",
+      "note": "An emote wheel, and new emotes that only bosses drop.",
+      "watch": "",
+      "updated": 1798879595,
+      "steps": [
+        {
+          "note": "Split screen: twelve fixes from the audit (a friend's View button, being carried, the rides' speed, healing, shields, the emote wheel and mo",
+          "at": 1798879595,
+          "where": "Spooners game"
+        }
+      ]
+    },
+    {
       "name": "Controller support",
       "area": "Spooners game",
       "status": "done",
@@ -881,16 +897,6 @@
       "steps": []
     },
     {
-      "name": "Emotes",
-      "area": "Spooners game",
-      "status": "done",
-      "statusLabel": "Done",
-      "note": "An emote wheel, and new emotes that only bosses drop.",
-      "watch": "",
-      "updated": 0,
-      "steps": []
-    },
-    {
       "name": "Comic look",
       "area": "Spooners game",
       "status": "done",
@@ -1068,5 +1074,5 @@
       }
     ]
   },
-  "updated": "2027-01-02 02:34"
+  "updated": "2027-01-02 02:49"
 }
